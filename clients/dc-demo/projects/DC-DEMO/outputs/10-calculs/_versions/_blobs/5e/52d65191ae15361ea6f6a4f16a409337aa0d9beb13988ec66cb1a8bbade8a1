@@ -1,0 +1,59 @@
+{
+  "requirements": {
+    "autonomy_standby_hours": 12,
+    "autonomy_standby_hours_source": "NF S 61-940 — CCTP non fourni",
+    "autonomy_alarm_minutes": 5,
+    "autonomy_alarm_minutes_source": "NF S 61-940",
+    "nominal_voltage_v": 24
+  },
+  "calculation_method": {
+    "formula_battery_capacity_ah": "((I_veille × T_veille) + (I_alarme × T_alarme)) × coefficient",
+    "reference_standards": [
+      "NF S 61-940"
+    ],
+    "additional_considerations": [
+      "Vieillissement batterie sur 4 ans intégré au coefficient 1,25",
+      "Température du local AES à vérifier (< 25 °C recommandé)",
+      "Chute de tension en bout de boucle à vérifier avec les longueurs de l'Agent 6"
+    ]
+  },
+  "constructor_aes_catalog": [
+    {
+      "model": "AES-DEMO-07",
+      "capacity_ah": 7
+    },
+    {
+      "model": "AES-DEMO-12",
+      "capacity_ah": 12
+    },
+    {
+      "model": "AES-DEMO-17",
+      "capacity_ah": 17
+    },
+    {
+      "model": "AES-DEMO-24",
+      "capacity_ah": 24
+    },
+    {
+      "model": "AES-DEMO-38",
+      "capacity_ah": 38
+    }
+  ],
+  "computation": {
+    "battery_capacity_ah_required": 9.923,
+    "battery_capacity_ah_selected": 12,
+    "aes_model_recommended": "AES-DEMO-12",
+    "computed_by": "script de calcul aval (platform/src/lib/calculator.ts)"
+  },
+  "downstream_script_contract": {
+    "input": "requirements + totals du bilan de puissance + constructor_aes_catalog",
+    "expected_output": "capacité batterie + référence du modèle AES"
+  },
+  "warnings": [
+    {
+      "statement": "Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas.",
+      "impact": "Une exigence à 24 h doublerait la part veille de la capacité et imposerait l'AES de rang supérieur."
+    },
+    "Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre."
+  ]
+}

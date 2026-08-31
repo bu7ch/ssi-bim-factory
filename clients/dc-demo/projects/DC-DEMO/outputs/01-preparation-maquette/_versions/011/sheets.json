@@ -1,0 +1,79 @@
+{
+  "sheets": [
+    {
+      "id": "SH-ZON-00",
+      "number": "XXXXX",
+      "title": "Plan de zoning — Niveau 00",
+      "views": [
+        "V-ZON-00"
+      ],
+      "source_deliverable": "deliverables-list.json#ZON-00"
+    },
+    {
+      "id": "SH-ZON-01",
+      "number": "XXXXX",
+      "title": "Plan de zoning — Niveau 01",
+      "views": [
+        "V-ZON-01"
+      ],
+      "source_deliverable": "deliverables-list.json#ZON-01"
+    },
+    {
+      "id": "SH-SDI-00",
+      "number": "XXXXX",
+      "title": "Plan SDI — Niveau 00",
+      "views": [
+        "V-SDI-00"
+      ],
+      "source_deliverable": "deliverables-list.json#SDI-00"
+    },
+    {
+      "id": "SH-SDI-01",
+      "number": "XXXXX",
+      "title": "Plan SDI — Niveau 01",
+      "views": [
+        "V-SDI-01"
+      ],
+      "source_deliverable": "deliverables-list.json#SDI-01"
+    },
+    {
+      "id": "SH-SMSI-00",
+      "number": "XXXXX",
+      "title": "Plan SMSI — Niveau 00",
+      "views": [
+        "V-SMSI-00"
+      ],
+      "source_deliverable": "deliverables-list.json#SMSI-00"
+    },
+    {
+      "id": "SH-EXT-00",
+      "number": "XXXXX",
+      "title": "Plan extinction — Niveau 00",
+      "views": [
+        "V-EXT-00"
+      ],
+      "source_deliverable": "deliverables-list.json#EXT-00"
+    },
+    {
+      "id": "SH-ASP-00",
+      "number": "XXXXX",
+      "title": "Plan détection par aspiration — Niveau 00",
+      "views": [
+        "V-ASP-00"
+      ],
+      "source_deliverable": "deliverables-list.json#ASP-00"
+    },
+    {
+      "id": "SH-CAB-00",
+      "number": "XXXXX",
+      "title": "Plan de câblage — Niveau 00",
+      "views": [
+        "V-CAB-00"
+      ],
+      "source_deliverable": "deliverables-list.json#CAB-00"
+    }
+  ],
+  "warnings": [
+    "Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion."
+  ]
+}

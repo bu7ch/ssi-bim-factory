@@ -1,0 +1,107 @@
+{
+  "scope": "project_DC_DEMO",
+  "calculation_method": {
+    "formula_standby_ma": "SUM(quantity_i × standby_current_ma_i) pour tous les équipements SMSI",
+    "formula_alarm_ma": "SUM(quantity_i × alarm_current_ma_i) pour tous les équipements SMSI",
+    "reference_standards": [
+      "NF S 61-940 (AES)",
+      "NF EN 54-4 (alimentations SDI)"
+    ],
+    "safety_coefficient": 1.25,
+    "safety_coefficient_source": "règle projet par défaut — à confirmer via CCTP"
+  },
+  "equipment_inventory": [
+    {
+      "equipment_type": "smoke_detector_optical",
+      "revit_type": "DO_STD",
+      "constructor_reference": "DEMO-DO-ADR-01",
+      "standby_current_ma_unit": 0.35,
+      "alarm_current_ma_unit": 6.5,
+      "quantity": 20,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-DO-ADR-01 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 7,
+      "subtotal_alarm_ma": 130
+    },
+    {
+      "equipment_type": "heat_detector",
+      "revit_type": "DT_STD",
+      "constructor_reference": "DEMO-DT-ADR-01",
+      "standby_current_ma_unit": 0.35,
+      "alarm_current_ma_unit": 6.5,
+      "quantity": 4,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-DT-ADR-01 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 1.4,
+      "subtotal_alarm_ma": 26
+    },
+    {
+      "equipment_type": "manual_call_point",
+      "revit_type": "DM_STD",
+      "constructor_reference": "DEMO-DM-ADR-01",
+      "standby_current_ma_unit": 0.2,
+      "alarm_current_ma_unit": 2.5,
+      "quantity": 16,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-DM-ADR-01 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 3.2,
+      "subtotal_alarm_ma": 40
+    },
+    {
+      "equipment_type": "action_indicator",
+      "revit_type": "IA_STD",
+      "constructor_reference": "DEMO-IA-ADR-01",
+      "standby_current_ma_unit": 0.15,
+      "alarm_current_ma_unit": 12,
+      "quantity": 10,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-IA-ADR-01 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 1.5,
+      "subtotal_alarm_ma": 120
+    },
+    {
+      "equipment_type": "aspiration_network",
+      "revit_type": "ASP_HS_A10",
+      "constructor_reference": "DEMO-ASP-A10",
+      "standby_current_ma_unit": 320,
+      "alarm_current_ma_unit": 450,
+      "quantity": 2,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-ASP-A10 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 640,
+      "subtotal_alarm_ma": 900
+    },
+    {
+      "equipment_type": "extinction_nozzle",
+      "revit_type": "BUSE_STD",
+      "constructor_reference": "DEMO-BUSE-01",
+      "standby_current_ma_unit": 0,
+      "alarm_current_ma_unit": 0,
+      "quantity": 12,
+      "quantity_source": "Agent 5 — filtré par equipment_type",
+      "current_source": "Fiche technique DEMO-BUSE-01 (dossier de démonstration — valeurs fictives)",
+      "subtotal_standby_ma": 0,
+      "subtotal_alarm_ma": 0,
+      "note": "Équipement passif : aucune consommation propre. Présent dans l'inventaire pour la cohérence quantitative avec l'Agent 5."
+    }
+  ],
+  "totals": {
+    "total_standby_ma_raw": 653.1,
+    "total_alarm_ma_raw": 1216,
+    "total_standby_ma_with_safety": 816.38,
+    "total_alarm_ma_with_safety": 1520,
+    "computed_by": "script de calcul aval (platform/src/lib/calculator.ts)",
+    "computed_at": "2026-08-13T13:24:37.744Z"
+  },
+  "downstream_script_contract": {
+    "input": "equipment_inventory[]",
+    "expected_output": "totals[] avec les valeurs calculées",
+    "validation": "la somme des sous-totaux doit égaler les totaux ; coefficient de sécurité appliqué de façon homogène"
+  },
+  "warnings": [
+    {
+      "statement": "Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur.",
+      "impact": "Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah et pourrait changer le modèle d'AES retenu."
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "agent": "agent10-calculs",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:49.136Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:51.423Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "power_balance_smsi.json",
+    "aes_dimensioning.json",
+    "aspire_exports/SP-00-101_aspiration.json",
+    "aspire_exports/SP-00-102_aspiration.json",
+    "technical_notes/note_power_balance.md",
+    "technical_notes/note_aes.md",
+    "technical_notes/note_aspiration.md",
+    "calculation_results.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:46:23.205Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel."
+    },
+    {
+      "at": "2026-08-10T15:46:25.025Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM)."
+    },
+    {
+      "at": "2026-08-10T15:46:27.870Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:23:13.408Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:29:21.114Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — sous-étape passe-1 — mode réel — # Agent 10 — Calculs"
+    },
+    {
+      "at": "2026-08-13T08:29:21.402Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:35:01.457Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:58.820Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel."
+    },
+    {
+      "at": "2026-08-13T09:36:59.055Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM)."
+    },
+    {
+      "at": "2026-08-13T09:36:59.307Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:24.683Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel."
+    },
+    {
+      "at": "2026-08-13T10:06:24.947Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM)."
+    },
+    {
+      "at": "2026-08-13T10:06:25.206Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — aucun point de vigilance signalé"
+    },
+    {
+      "at": "2026-08-13T10:07:30.495Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:30.775Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:31.096Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T10:07:31.364Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T10:07:31.638Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T10:07:31.915Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:53.897Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:54.184Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:54.472Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T12:51:54.755Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T12:51:55.041Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T12:51:55.342Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:48.705Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:49.005Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:49.305Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T13:14:49.600Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T13:14:49.898Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T13:14:50.202Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:04.695Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:17.061Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:17.365Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:17.657Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T13:17:17.961Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T13:17:18.265Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T13:17:18.577Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:05.561Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:18.737Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:19.084Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:19.395Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T13:23:19.707Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T13:23:20.022Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T13:23:20.343Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:24.252Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:37.423Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:37.752Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:38.075Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T13:24:38.400Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T13:24:38.728Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T13:24:39.060Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:07.698Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:28.694Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:29.038Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:29.382Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T13:43:29.728Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T13:43:30.078Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T13:43:30.426Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:24.112Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:41.589Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:41.939Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:42.311Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T14:47:42.660Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T14:47:43.013Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T14:47:43.366Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:41.464Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:56.727Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:57.096Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:57.464Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T14:48:57.830Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T14:48:58.196Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T14:48:58.569Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:37.782Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:53.811Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:54.205Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:54.587Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-13T14:50:54.982Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-13T14:50:55.372Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-13T14:50:55.769Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:41.863Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:11:00.493Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:11:00.889Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:11:01.285Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T08:11:01.678Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T08:11:02.075Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T08:11:02.482Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:51.199Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:12.458Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 28 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:12.885Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 29 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:13.448Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T12:03:13.860Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T12:03:14.271Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T12:03:14.685Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:00.801Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:23.166Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 30 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:23.622Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 31 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:24.235Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T13:01:24.692Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T13:01:25.158Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T13:01:25.623Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:05.078Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:27.833Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 32 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:28.447Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 33 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:28.889Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T13:02:29.327Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T13:02:29.764Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T13:02:30.217Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:25.548Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:50.223Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 34 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:50.736Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 35 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:51.314Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T13:04:52.354Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T13:04:52.824Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T13:04:53.282Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:42.735Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:52:08.775Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 36 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:09.689Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 37 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:10.162Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-14T14:52:10.630Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-14T14:52:11.104Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-14T14:52:11.582Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:20.841Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:56.498Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:21.902Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 38 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:22.432Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 39 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:22.927Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-17T09:21:23.419Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-17T09:21:23.913Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-17T09:21:24.413Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:21.074Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:47.658Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 40 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:48.177Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 41 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:48.741Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-17T09:26:49.254Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-17T09:26:49.767Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-17T09:26:50.281Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:39.144Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:30:06.920Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 42 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:07.456Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 43 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:08.033Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-17T10:30:08.603Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-17T10:30:09.152Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-17T10:30:09.690Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:08.640Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:37.188Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 44 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:37.759Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 45 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:38.294Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-17T12:50:38.827Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-17T12:50:39.394Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-17T12:50:39.938Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:19.205Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:48.569Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 46 — sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel. — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:49.136Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 47 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:49.711Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah »"
+    },
+    {
+      "at": "2026-08-17T15:13:50.277Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait  »"
+    },
+    {
+      "at": "2026-08-17T15:13:50.855Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre. »"
+    },
+    {
+      "at": "2026-08-17T15:13:51.423Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

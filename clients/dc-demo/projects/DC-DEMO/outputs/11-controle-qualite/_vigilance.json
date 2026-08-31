@@ -1,0 +1,23 @@
+{
+  "version": 34,
+  "points": [
+    {
+      "id": "302dbe28",
+      "statement": "Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contrôles n'ont pas tourné n'est pas prêt à être livré.",
+      "source": "audit_report.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:52.916Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "176da604",
+      "statement": "Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en texte libre. La comparaison porte sur deux pieds sur trois.",
+      "source": "audit_report.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:53.346Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

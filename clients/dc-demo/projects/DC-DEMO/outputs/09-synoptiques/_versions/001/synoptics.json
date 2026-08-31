@@ -1,0 +1,29 @@
+{
+  "synoptic_id": "SYN-SDI-DT01",
+  "type": "SDI",
+  "target_drafting_view": "DV_SYN_SDI_DT01",
+  "graph": {
+    "nodes": [
+      {
+        "node_id": "N-ECS-DT01",
+        "symbol_id": "SYM_ECS_STD",
+        "label": "ECS DT01",
+        "role": "root"
+      },
+      {
+        "node_id": "N-EQ-xxx",
+        "symbol_id": "SYM_DETECTOR_xxx",
+        "label": "L01-011",
+        "role": "endpoint"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E-xxx",
+        "from": "N-ECS-DT01",
+        "to": "N-EQ-xxx",
+        "type": "boucle_aller"
+      }
+    ]
+  }
+}

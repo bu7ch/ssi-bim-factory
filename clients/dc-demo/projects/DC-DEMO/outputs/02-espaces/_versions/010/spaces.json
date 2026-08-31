@@ -1,0 +1,300 @@
+{
+  "spaces": [
+    {
+      "id": "SP-00-101",
+      "room_number": "101",
+      "room_name": "Salle serveurs A",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "data_hall",
+      "surface_m2": 245.3,
+      "volume_m3": 981.2,
+      "height_m": 4,
+      "usable_height_m": 3.4,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond technique",
+      "raised_floor": true,
+      "gas_extinction_zone": true,
+      "it_power_kw": 500,
+      "completion_source": "rule:Data hall — hauteur brute − 0.60 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-102",
+      "room_number": "102",
+      "room_name": "Salle serveurs B",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "data_hall",
+      "surface_m2": 245.3,
+      "volume_m3": 981.2,
+      "height_m": 4,
+      "usable_height_m": 3.4,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond technique",
+      "raised_floor": true,
+      "gas_extinction_zone": true,
+      "it_power_kw": 500,
+      "completion_source": "rule:Data hall — hauteur brute − 0.60 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-103",
+      "room_number": "103",
+      "room_name": "Local onduleurs",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "electrical",
+      "surface_m2": 62,
+      "volume_m3": 217,
+      "height_m": 3.5,
+      "usable_height_m": 3.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Local technique — hauteur brute",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-104",
+      "room_number": "104",
+      "room_name": "Local TGBT",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "electrical",
+      "surface_m2": 48,
+      "volume_m3": 168,
+      "height_m": 3.5,
+      "usable_height_m": 3.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Local technique — hauteur brute",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-105",
+      "room_number": "105",
+      "room_name": "Local télécom",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "it_support",
+      "surface_m2": 24,
+      "volume_m3": 84,
+      "height_m": 3.5,
+      "usable_height_m": 3.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Local technique — hauteur brute",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-106",
+      "room_number": "106",
+      "room_name": "Circulation technique",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "circulation",
+      "surface_m2": 86,
+      "volume_m3": 292.4,
+      "height_m": 3.4,
+      "usable_height_m": 3.1,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Circulation — hauteur brute − 0.30 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-107",
+      "room_number": "107",
+      "room_name": "Local de stockage",
+      "level": "00",
+      "building": "DT01",
+      "room_category": "technical",
+      "surface_m2": 35,
+      "volume_m3": 119,
+      "height_m": 3.4,
+      "usable_height_m": null,
+      "ceiling_slope_deg": null,
+      "ceiling_type": null,
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": null,
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-00-108",
+      "room_number": "108",
+      "room_name": "Accueil",
+      "level": "00",
+      "building": "FOH",
+      "room_category": "office",
+      "surface_m2": 95,
+      "volume_m3": 275.5,
+      "height_m": 2.9,
+      "usable_height_m": 2.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Bureau — 2.50 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.02"
+      }
+    },
+    {
+      "id": "SP-01-201",
+      "room_number": "201",
+      "room_name": "Bureau exploitation",
+      "level": "01",
+      "building": "FOH",
+      "room_category": "office",
+      "surface_m2": 54,
+      "volume_m3": 156.6,
+      "height_m": 2.9,
+      "usable_height_m": 2.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Bureau — 2.50 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.02"
+      }
+    },
+    {
+      "id": "SP-01-202",
+      "room_number": "202",
+      "room_name": "Local CTA",
+      "level": "01",
+      "building": "DT01",
+      "room_category": "mechanical",
+      "surface_m2": 78,
+      "volume_m3": 296.4,
+      "height_m": 3.8,
+      "usable_height_m": 3.8,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Local technique — hauteur brute",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    },
+    {
+      "id": "SP-01-203",
+      "room_number": "203",
+      "room_name": "Circulation étage",
+      "level": "01",
+      "building": "FOH",
+      "room_category": "circulation",
+      "surface_m2": 62,
+      "volume_m3": 179.8,
+      "height_m": 2.9,
+      "usable_height_m": 2.6,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Circulation — hauteur brute − 0.30 m",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.02"
+      }
+    },
+    {
+      "id": "SP-01-204",
+      "room_number": "204",
+      "room_name": "Local ECS / SSI",
+      "level": "01",
+      "building": "DT01",
+      "room_category": "technical",
+      "surface_m2": 28,
+      "volume_m3": 98,
+      "height_m": 3.5,
+      "usable_height_m": 3.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "it_power_kw": null,
+      "completion_source": "rule:Local technique — hauteur brute",
+      "shared_parameters": {
+        "DEMO_Phase": "DEMO.01"
+      }
+    }
+  ],
+  "excluded_rooms": [
+    {
+      "room_number": "G01",
+      "room_name": "Gaine technique",
+      "reason": "mot-clé 'gaine' — règle d'exclusion par défaut"
+    },
+    {
+      "room_number": "G02",
+      "room_name": "Trémie ascenseur",
+      "reason": "mot-clé 'trémie' — règle d'exclusion par défaut"
+    }
+  ],
+  "qa_report": {
+    "total_spaces": 12,
+    "warnings_blocking": 0,
+    "warnings_non_blocking": 2,
+    "checks": [
+      {
+        "check": "duplicate_room_numbers",
+        "passed": true
+      },
+      {
+        "check": "invalid_levels",
+        "passed": true
+      },
+      {
+        "check": "aberrant_surfaces",
+        "passed": true
+      },
+      {
+        "check": "inconsistent_volumes",
+        "passed": true
+      },
+      {
+        "check": "orphan_spaces",
+        "passed": true
+      }
+    ],
+    "ready_for_next_agent": true
+  },
+  "warnings": [
+    "SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null.",
+    "Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur."
+  ]
+}

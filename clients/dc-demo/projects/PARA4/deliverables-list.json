@@ -1,0 +1,35 @@
+{
+  "_comment": [
+    "Liste des livrables attendus. Lue par l'Agent 1 pour créer les contenants vides,",
+    "puis par l'Agent 8 pour les peupler. Chaque feuille produite doit être rattachée",
+    "à une entrée de cette liste — l'Agent 1 ne crée jamais de feuille par anticipation.",
+    "Le README de référence mentionne un .xlsx ; ce prototype lit du JSON pour éviter",
+    "une dépendance de parsing Excel. Exportez votre tableur vers ce format."
+  ],
+  "sheets": [
+    {
+      "id": "TODO-ID",
+      "theme": "TODO — Zoning | SDI | SMSI | Extinction | Aspiration | Cablage | Synthese",
+      "level": "TODO — abréviation de niveau de la convention BIM",
+      "building": "TODO",
+      "phase": "TODO",
+      "title": "TODO",
+      "scale": "1:100"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "TODO-ID",
+      "name": "TODO",
+      "category": "TODO",
+      "scope": "TODO — par bâtiment, par phase, par thème"
+    }
+  ],
+  "codification_tables": [
+    {
+      "id": "TODO-ID",
+      "title": "TODO",
+      "scope": "TODO"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 48,
+  "points": [
+    {
+      "id": "370766d0",
+      "statement": "Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche.",
+      "source": "topology_scenarios.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:35.745Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "e8488767",
+      "statement": "Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site.",
+      "source": "topology_scenarios.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:36.310Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "37c0d700",
+      "statement": "Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur.",
+      "source": "networks.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:36.873Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "02758cbd",
+      "statement": "Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION).",
+      "source": "networks.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:37.440Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

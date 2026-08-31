@@ -1,0 +1,23 @@
+{
+  "version": 24,
+  "points": [
+    {
+      "id": "e9035789",
+      "statement": "SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null.",
+      "source": "spaces.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:26.928Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "ba24ce65",
+      "statement": "Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur.",
+      "source": "spaces.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:27.295Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

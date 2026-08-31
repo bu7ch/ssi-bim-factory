@@ -1,0 +1,939 @@
+{
+  "agent": "agent9-synoptiques",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:46.378Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:48.063Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "synoptics.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:46:12.825Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des"
+    },
+    {
+      "at": "2026-08-10T15:46:13.875Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:55.495Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:28:01.108Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 9 — Génération des synoptiques"
+    },
+    {
+      "at": "2026-08-13T08:28:01.254Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:35:00.811Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:58.474Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des"
+    },
+    {
+      "at": "2026-08-13T09:36:58.649Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:22.391Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 10 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:22.572Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:06:22.753Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T10:06:22.935Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T10:06:23.122Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible de grouper les équipements par zone. »"
+    },
+    {
+      "at": "2026-08-13T10:06:23.307Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — pas d'équipements à représenter. »"
+    },
+    {
+      "at": "2026-08-13T10:06:23.492Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée (dépend des Agents 3/5 + données manquantes) — pas de topologie de câblage. »"
+    },
+    {
+      "at": "2026-08-13T10:06:23.680Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 7 bloquée (dépend de l'Agent 6) — pas d'adresses pour les labels. »"
+    },
+    {
+      "at": "2026-08-13T10:06:23.874Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Bibliothèque de familles de détail 2D SSI non fournie — mapping symboles impossible. »"
+    },
+    {
+      "at": "2026-08-13T10:06:24.063Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Vues de dessin cibles (Agent 1) non vérifiées — à confirmer avant exécution. »"
+    },
+    {
+      "at": "2026-08-13T10:06:24.255Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI absents — les règles de mise en page seront des valeurs par défaut marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T10:06:24.450Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 10 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:27.936Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 10 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:28.137Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:07:28.345Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T10:07:28.550Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T10:07:28.758Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible de grouper les équipements par zone. »"
+    },
+    {
+      "at": "2026-08-13T10:07:28.964Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — pas d'équipements à représenter. »"
+    },
+    {
+      "at": "2026-08-13T10:07:29.176Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée (dépend des Agents 3/5 + données manquantes) — pas de topologie de câblage. »"
+    },
+    {
+      "at": "2026-08-13T10:07:29.387Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 7 bloquée (dépend de l'Agent 6) — pas d'adresses pour les labels. »"
+    },
+    {
+      "at": "2026-08-13T10:07:29.602Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Bibliothèque de familles de détail 2D SSI non fournie — mapping symboles impossible. »"
+    },
+    {
+      "at": "2026-08-13T10:07:29.814Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Vues de dessin cibles (Agent 1) non vérifiées — à confirmer avant exécution. »"
+    },
+    {
+      "at": "2026-08-13T10:07:30.027Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI absents — les règles de mise en page seront des valeurs par défaut marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T10:07:30.244Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 10 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:49:02.792Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T12:49:03.013Z",
+      "action": "skipped",
+      "by": "projeteur",
+      "detail": "Déclaré sans objet — motif : Synoptiques non demandés au marché sur cette tranche."
+    },
+    {
+      "at": "2026-08-13T12:51:40.901Z",
+      "action": "unskipped",
+      "by": "projeteur",
+      "detail": "Remis au périmètre du projet"
+    },
+    {
+      "at": "2026-08-13T12:51:52.726Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:52.951Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T12:51:53.175Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T12:51:53.400Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T12:51:53.627Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:47.545Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:47.763Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:14:47.988Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T13:14:48.211Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T13:14:48.436Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:04.950Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:15.906Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:16.127Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:17:16.348Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T13:17:16.572Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T13:17:16.794Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:05.832Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:17.533Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:17.766Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:23:18.002Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T13:23:18.241Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T13:23:18.470Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:24.530Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:36.201Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:36.432Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:24:36.667Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T13:24:36.901Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T13:24:37.141Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:08.033Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:27.230Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:27.486Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:43:27.883Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T13:43:28.139Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T13:43:28.393Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:24.512Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:40.232Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:40.490Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:47:40.751Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T14:47:41.015Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T14:47:41.279Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:41.786Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:55.314Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:55.582Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:48:55.851Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T14:48:56.128Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T14:48:56.404Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:38.112Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:52.327Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:52.613Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:50:52.898Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-13T14:50:53.193Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-13T14:50:53.481Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:42.219Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:58.971Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:59.262Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T08:10:59.558Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T08:10:59.857Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T08:11:00.150Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:51.631Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:10.865Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:11.168Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T12:03:11.479Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T12:03:11.787Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T12:03:12.095Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:01.194Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:21.487Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:21.810Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:01:22.126Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T13:01:22.445Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T13:01:22.776Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:05.449Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:26.140Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:26.465Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:02:26.789Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T13:02:27.115Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T13:02:27.448Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:25.950Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:48.332Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:48.695Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:04:49.044Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T13:04:49.414Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T13:04:49.806Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:43.168Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:52:06.941Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:07.291Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T14:52:07.642Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-14T14:52:08.003Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-14T14:52:08.362Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:21.262Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:56.905Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:19.987Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:20.355Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:21:20.722Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-17T09:21:21.091Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-17T09:21:21.460Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:21.525Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:45.651Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:46.033Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:26:46.416Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-17T09:26:46.802Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-17T09:26:47.194Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:39.620Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:30:04.872Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:05.264Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T10:30:05.661Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-17T10:30:06.055Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-17T10:30:06.448Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:09.101Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:35.075Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:35.475Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T12:50:35.882Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-17T12:50:36.312Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-17T12:50:36.720Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:19.684Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:46.378Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:46.796Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T15:13:47.214Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local. »"
+    },
+    {
+      "at": "2026-08-17T15:13:47.637Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10). »"
+    },
+    {
+      "at": "2026-08-17T15:13:48.063Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

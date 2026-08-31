@@ -1,0 +1,1044 @@
+{
+  "agent": "agent1-preparation-maquette",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:23.961Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:26.163Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "project_tree.json",
+    "views.json",
+    "sheets.json",
+    "schedules.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:40:03.120Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de "
+    },
+    {
+      "at": "2026-08-10T15:40:44.131Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de "
+    },
+    {
+      "at": "2026-08-10T15:41:21.348Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-10T16:12:13.570Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de "
+    },
+    {
+      "at": "2026-08-10T16:16:51.245Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:05:24.544Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de l'analyse et proposition"
+    },
+    {
+      "at": "2026-08-12T14:06:02.896Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:07:27.272Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-12T14:08:45.470Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de la proposition"
+    },
+    {
+      "at": "2026-08-12T14:09:00.203Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:10:01.658Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-12T14:11:23.255Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-12T14:22:37.032Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:21:04.660Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-13T08:21:04.809Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:33:12.839Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-13T08:33:14.092Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:44:23.687Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de "
+    },
+    {
+      "at": "2026-08-13T09:36:54.546Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de "
+    },
+    {
+      "at": "2026-08-13T09:36:54.731Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:12.293Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:12.502Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T10:06:12.710Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T10:06:12.914Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T10:06:13.119Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T10:06:13.324Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:17.131Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:17.371Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T10:07:17.591Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T10:07:17.808Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T10:07:18.024Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T10:07:18.239Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:41.211Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:41.450Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T12:51:41.680Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T12:51:41.906Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T12:51:42.140Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T12:51:42.372Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:35.660Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:35.883Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T13:14:36.112Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T13:14:36.339Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T13:14:36.585Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:14:36.822Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:06.560Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:06.760Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:06.972Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T13:17:07.181Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T13:17:07.392Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T13:17:07.608Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:17:07.827Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:07.586Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:07.807Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:08.039Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T13:23:08.267Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T13:23:08.503Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T13:23:08.744Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:23:08.976Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:26.284Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:26.510Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:26.742Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T13:24:26.971Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T13:24:27.208Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T13:24:27.441Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe BYES_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:24:27.677Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:09.903Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:10.144Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:10.515Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T13:43:10.879Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T13:43:11.247Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T13:43:11.613Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:43:11.999Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:28.182Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:28.550Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:28.813Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T14:47:29.092Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T14:47:29.359Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T14:47:29.621Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T14:47:29.884Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:43.901Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:44.156Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:44.423Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T14:48:44.691Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T14:48:44.964Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T14:48:45.227Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T14:48:45.501Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:40.301Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:40.569Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:40.849Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-13T14:50:41.134Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-13T14:50:41.415Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-13T14:50:41.697Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-13T14:50:41.988Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:44.502Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:44.786Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:45.078Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T08:10:45.370Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T08:10:45.665Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T08:10:45.957Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T08:10:46.249Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:54.345Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:02:54.660Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:02:54.962Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T12:02:55.271Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T12:02:55.581Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T12:02:55.886Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T12:02:56.194Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:04.249Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:04.562Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:04.888Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T13:01:05.209Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T13:01:05.532Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T13:01:05.860Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T13:01:06.190Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:08.477Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:08.795Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:09.123Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T13:02:09.455Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T13:02:09.783Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T13:02:10.117Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T13:02:10.454Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:29.078Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:29.410Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:29.756Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T13:04:30.096Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T13:04:30.447Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T13:04:30.799Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T13:04:31.142Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:46.748Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:47.100Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:47.454Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-14T14:51:47.855Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-14T14:51:48.267Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-14T14:51:49.007Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-14T14:51:49.389Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:24.493Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:00.094Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:00.464Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:00.841Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-17T09:21:01.216Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-17T09:21:01.593Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-17T09:21:01.981Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-17T09:21:02.376Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:25.014Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:25.406Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:25.802Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-17T09:26:26.206Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-17T09:26:26.601Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-17T09:26:27.010Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-17T09:26:27.420Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:43.241Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:43.666Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:44.070Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-17T10:29:44.506Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-17T10:29:44.919Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-17T10:29:45.338Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-17T10:29:45.763Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:12.797Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:13.227Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:13.645Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-17T12:50:14.067Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-17T12:50:14.510Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-17T12:50:14.931Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-17T12:50:15.355Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:23.532Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:23.961Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de  — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:24.396Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12). »"
+    },
+    {
+      "at": "2026-08-17T15:13:24.828Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion. »"
+    },
+    {
+      "at": "2026-08-17T15:13:25.290Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers. »"
+    },
+    {
+      "at": "2026-08-17T15:13:25.727Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer. »"
+    },
+    {
+      "at": "2026-08-17T15:13:26.163Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

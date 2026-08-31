@@ -1,0 +1,32 @@
+{
+  "version": 35,
+  "points": [
+    {
+      "id": "60aecaea",
+      "statement": "Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée.",
+      "source": "addressing.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:40.292Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "4c657d09",
+      "statement": "Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle.",
+      "source": "addressing.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:41.053Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "9b3d595c",
+      "statement": "Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucle SDI.",
+      "source": "addressing.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:41.826Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

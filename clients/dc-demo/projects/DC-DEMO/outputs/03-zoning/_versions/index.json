@@ -1,0 +1,443 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:21:47.748Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Agent 3 — Création du zoning",
+    "files": [
+      "_agent_response.md",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T08:21:47.881Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T08:34:55.180Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Analyse et création du zoning SSI — Projet DC-DEMO",
+    "files": [
+      "_agent_response.md",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T08:34:55.696Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T09:36:55.511Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T09:36:55.858Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T09:59:00.418Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T09:59:28.476Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T10:05:43.105Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T10:06:14.620Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T10:06:15.402Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T10:07:19.612Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T10:07:20.466Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T12:51:43.848Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T12:51:44.718Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T13:14:38.285Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "_agent_response.md",
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T13:14:39.177Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:17:08.851Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T13:17:09.677Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T13:23:10.008Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T13:23:10.985Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T13:24:28.700Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T13:24:29.649Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T13:43:13.400Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "validated_at": "2026-08-13T13:43:14.780Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-13T14:47:31.327Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-13T14:47:32.319Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-13T14:48:46.670Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-13T14:48:47.698Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 16,
+    "at": "2026-08-13T14:50:43.221Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-13T14:50:44.296Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-14T08:10:47.514Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T08:10:48.627Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 18,
+    "at": "2026-08-14T12:02:57.526Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T12:02:58.700Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-14T13:01:07.580Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T13:01:08.797Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 20,
+    "at": "2026-08-14T13:02:11.884Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T13:02:13.140Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-14T13:04:32.762Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T13:04:34.297Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 22,
+    "at": "2026-08-14T14:51:50.936Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-14T14:51:52.278Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-17T09:21:03.982Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-17T09:21:05.398Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 24,
+    "at": "2026-08-17T09:26:29.098Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-17T09:26:30.579Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 25,
+    "at": "2026-08-17T10:29:47.529Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-17T10:29:49.094Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 26,
+    "at": "2026-08-17T12:50:17.180Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-17T12:50:18.764Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 27,
+    "at": "2026-08-17T15:13:28.054Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser",
+    "files": [
+      "space_zone_mapping.json",
+      "zones.json"
+    ],
+    "blobs": {
+      "space_zone_mapping.json": "ed4b5376b0a301efee9ea6e8e249d79341633aefda2d0f4b4d9f572e73c1c01d",
+      "zones.json": "c041cc6c104242da6c055bd47834cf48cd95a446b3187ade99fefcbcfaebbbda"
+    },
+    "validated_at": "2026-08-17T15:13:29.688Z",
+    "validated_by": "projeteur"
+  }
+]

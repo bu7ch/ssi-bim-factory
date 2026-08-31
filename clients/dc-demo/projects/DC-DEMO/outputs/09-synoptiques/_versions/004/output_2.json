@@ -1,0 +1,32 @@
+{
+  "agent": "Agent 9 - Génération des synoptiques",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 3, 5, 6 et 7 disponible",
+  "required_inputs": [
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true",
+    "Agent 5 placement_specifications[] avec ready_for_next_agent: true",
+    "Agent 6 networks[] avec points_sequence et ready_for_next_agent: true",
+    "Agent 7 addressing[] avec ready_for_next_agent: true",
+    "Agent 1 : vues de dessin (Drafting Views) créées pour les synoptiques",
+    "Bibliothèque de familles de détail 2D SSI"
+  ],
+  "synoptics": [],
+  "warnings": [
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible de grouper les équipements par zone.",
+    "Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — pas d'équipements à représenter.",
+    "Sortie Agent 6 bloquée (dépend des Agents 3/5 + données manquantes) — pas de topologie de câblage.",
+    "Sortie Agent 7 bloquée (dépend de l'Agent 6) — pas d'adresses pour les labels.",
+    "Bibliothèque de familles de détail 2D SSI non fournie — mapping symboles impossible.",
+    "Vues de dessin cibles (Agent 1) non vérifiées — à confirmer avant exécution.",
+    "CCTP et CCFSSI absents — les règles de mise en page seront des valeurs par défaut marquées 'à valider'."
+  ],
+  "qa_report": {
+    "total_synoptics_produced": 0,
+    "total_synoptics_expected": 6,
+    "total_endpoints_across_synoptics": 0,
+    "cross_check_with_agent5": "N/A",
+    "cross_check_with_agent6": "N/A",
+    "cross_check_with_agent7": "N/A",
+    "ready_for_next_agent": false
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schedules_populated": [
+    {
+      "schedule_id": "NOM-SDI-EQUIPEMENTS",
+      "created_by_agent1": true,
+      "scope": {
+        "addressable_only": true
+      },
+      "content_specification": {
+        "filter": "DEMO_Adresse renseignée",
+        "displayed_fields": [
+          "equipment_type",
+          "revit_type",
+          "DEMO_Adresse",
+          "DEMO_Boucle",
+          "DEMO_Zone_Detection",
+          "space_ref",
+          "level"
+        ],
+        "sort_by": [
+          "DEMO_Boucle",
+          "DEMO_Adresse"
+        ],
+        "grouping": "DEMO_Boucle",
+        "subtotals": true
+      },
+      "row_count": "computed_by_downstream_script"
+    },
+    {
+      "schedule_id": "NOM-EXT-EQUIPEMENTS",
+      "created_by_agent1": true,
+      "scope": {
+        "equipment_types": [
+          "extinction_nozzle"
+        ]
+      },
+      "content_specification": {
+        "filter": "DEMO_Extinction_Zone renseignée",
+        "displayed_fields": [
+          "equipment_type",
+          "DEMO_Extinction_Zone",
+          "space_ref",
+          "level"
+        ],
+        "sort_by": [
+          "DEMO_Extinction_Zone"
+        ],
+        "grouping": "DEMO_Extinction_Zone",
+        "subtotals": true
+      },
+      "row_count": "computed_by_downstream_script"
+    },
+    {
+      "schedule_id": "NOM-ESPACES",
+      "created_by_agent1": true,
+      "content_specification": {
+        "filter": "espaces SSI validés par l'Agent 2",
+        "displayed_fields": [
+          "room_number",
+          "room_name",
+          "surface_m2",
+          "volume_m3",
+          "DEMO_Zone_Detection"
+        ],
+        "sort_by": [
+          "level",
+          "room_number"
+        ],
+        "grouping": "level",
+        "subtotals": false
+      },
+      "row_count": 12
+    }
+  ]
+}

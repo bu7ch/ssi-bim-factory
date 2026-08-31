@@ -1,0 +1,364 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:28:01.108Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Agent 9 — Génération des synoptiques",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T08:35:00.810Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T09:36:58.474Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T09:36:58.649Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T10:06:22.389Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T10:06:24.450Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T10:07:27.934Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T10:07:30.244Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T12:51:52.725Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T12:51:53.626Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T13:14:47.543Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T13:14:48.436Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T13:17:15.905Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T13:17:16.794Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T13:23:17.532Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T13:23:18.469Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T13:24:36.199Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T13:24:37.141Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:43:27.228Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "validated_at": "2026-08-13T13:43:28.393Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T14:47:40.231Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-13T14:47:41.278Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T14:48:55.313Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-13T14:48:56.404Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T14:50:52.325Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-13T14:50:53.481Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-14T08:10:58.970Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T08:11:00.150Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-14T12:03:10.864Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T12:03:12.094Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 16,
+    "at": "2026-08-14T13:01:21.485Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T13:01:22.776Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-14T13:02:26.139Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T13:02:27.447Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 18,
+    "at": "2026-08-14T13:04:48.331Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T13:04:49.805Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-14T14:52:06.940Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-14T14:52:08.361Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 20,
+    "at": "2026-08-17T09:21:19.985Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-17T09:21:21.459Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-17T09:26:45.650Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-17T09:26:47.193Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 22,
+    "at": "2026-08-17T10:30:04.870Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-17T10:30:06.448Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-17T12:50:35.074Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-17T12:50:36.719Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 24,
+    "at": "2026-08-17T15:13:46.376Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 4 synoptiques produits : SDI (51 points sur 2 boucles), SMSI (3 dispositifs de mise en sécurité), extinction (2 zones gaz, 12 buses) et aspiration (2 réseaux). Les graphes sont dérivés des sorties des",
+    "files": [
+      "synoptics.json"
+    ],
+    "blobs": {
+      "synoptics.json": "c94d5051a1c8f0cd0df8195ac62e96ad6d0fff0437366b2764715cdb71dd2942"
+    },
+    "validated_at": "2026-08-17T15:13:48.063Z",
+    "validated_by": "projeteur"
+  }
+]

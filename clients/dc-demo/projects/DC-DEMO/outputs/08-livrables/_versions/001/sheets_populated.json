@@ -1,0 +1,122 @@
+{
+  "agent": "Agent 8 - Production des livrables",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 3, 5, 6 et 7 disponible",
+  "required_inputs": [
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true",
+    "Agent 5 placement_specifications[] avec ready_for_next_agent: true",
+    "Agent 6 networks[] avec ready_for_next_agent: true",
+    "Agent 7 addressing[] avec ready_for_next_agent: true",
+    "Bibliothèque de légendes SSI (fichier .rvt ou export)",
+    "Métadonnées de publication (indice, date, désignateurs)"
+  ],
+  "containers_from_agent1": {
+    "sheets": [
+      {
+        "id": "SH-ZON-00",
+        "number": "ZON-00",
+        "title": "Plan de zoning — Niveau 00",
+        "view": "V-ZON-00",
+        "status": "empty"
+      },
+      {
+        "id": "SH-ZON-01",
+        "number": "ZON-01",
+        "title": "Plan de zoning — Niveau 01",
+        "view": "V-ZON-01",
+        "status": "empty"
+      },
+      {
+        "id": "SH-SDI-00",
+        "number": "SDI-00",
+        "title": "Plan SDI — Niveau 00",
+        "view": "V-SDI-00",
+        "status": "empty"
+      },
+      {
+        "id": "SH-SDI-01",
+        "number": "SDI-01",
+        "title": "Plan SDI — Niveau 01",
+        "view": "V-SDI-01",
+        "status": "empty"
+      },
+      {
+        "id": "SH-SMSI-00",
+        "number": "SMSI-00",
+        "title": "Plan SMSI — Niveau 00",
+        "view": "V-SMSI-00",
+        "status": "empty"
+      },
+      {
+        "id": "SH-EXT-00",
+        "number": "EXT-00",
+        "title": "Plan extinction — Niveau 00",
+        "view": "V-EXT-00",
+        "status": "empty"
+      },
+      {
+        "id": "SH-ASP-00",
+        "number": "ASP-00",
+        "title": "Plan détection par aspiration — Niveau 00",
+        "view": "V-ASP-00",
+        "status": "empty"
+      },
+      {
+        "id": "SH-CAB-00",
+        "number": "CAB-00",
+        "title": "Plan de câblage — Niveau 00",
+        "view": "V-CAB-00",
+        "status": "empty"
+      }
+    ],
+    "schedules": [
+      {
+        "id": "NOM-SDI-EQUIPEMENTS",
+        "name": "Nomenclature équipements SDI",
+        "status": "empty"
+      },
+      {
+        "id": "NOM-EXT-EQUIPEMENTS",
+        "name": "Nomenclature équipements extinction",
+        "status": "empty"
+      },
+      {
+        "id": "NOM-ESPACES",
+        "name": "Nomenclature des espaces SSI",
+        "status": "empty"
+      }
+    ],
+    "codification_tables": [
+      {
+        "id": "CODIF-SSI-DEMO",
+        "title": "Tableau de codification SSI",
+        "status": "empty"
+      }
+    ],
+    "total_sheets": 8,
+    "total_schedules": 3,
+    "total_codification_tables": 1
+  },
+  "sheets_populated": [],
+  "schedules_populated": [],
+  "codification_tables": [],
+  "quantitatives": [],
+  "warnings": [
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible de produire les plans de zoning et les filtres par zone.",
+    "Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de vérifier le nombre d'équipements par vue et d'alimenter les nomenclatures.",
+    "Sortie Agent 6 bloquée — impossible de produire les plans de câblage et le groupement par boucle.",
+    "Sortie Agent 7 bloquée — impossible de produire le tableau de codification avec les adresses.",
+    "Bibliothèque de légendes non fournie — aucune légende ne sera posée sur les feuilles. Warning bloquant.",
+    "Métadonnées de publication non fournies — indice C01 et date du jour seront utilisés par défaut. À valider.",
+    "Convention BIM absente — format de cartouche par défaut appliqué. À valider."
+  ],
+  "qa_report": {
+    "total_sheets_expected_from_deliverables_list": 8,
+    "total_sheets_populated": 0,
+    "total_schedules_populated": 0,
+    "total_codification_tables_populated": 0,
+    "unmapped_equipment_in_sheets": "N/A",
+    "cross_check_quantities_with_agent5": "N/A",
+    "ready_for_next_agent": false
+  }
+}

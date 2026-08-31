@@ -1,0 +1,976 @@
+{
+  "agent": "agent7-adressage",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:39.531Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:42.601Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "addressing.json",
+    "addressing_results.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:45:06.289Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d"
+    },
+    {
+      "at": "2026-08-10T15:45:10.406Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:53.511Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:25:45.912Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 7 — Adressage"
+    },
+    {
+      "at": "2026-08-13T08:25:46.060Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:59.733Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:57.729Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d"
+    },
+    {
+      "at": "2026-08-13T09:36:57.908Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:20.099Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 6 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:20.280Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T10:06:20.462Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T10:06:20.644Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T10:06:20.845Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée — impossible d'adresser sans équipements répartis en boucles. »"
+    },
+    {
+      "at": "2026-08-13T10:06:21.032Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les têtes d'aspiration seront comptées comme 1 point. Si le constructeur les compte différemment, la charge réelle des boucles sera sous-estimée. À confirmer. »"
+    },
+    {
+      "at": "2026-08-13T10:06:21.226Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règles constructeur marquées comme 'valeurs de démonstration' — à valider avec documentation officielle sur projet réel. »"
+    },
+    {
+      "at": "2026-08-13T10:06:21.416Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 6 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:25.569Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 6 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:25.763Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T10:07:25.961Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T10:07:26.157Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T10:07:26.350Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée — impossible d'adresser sans équipements répartis en boucles. »"
+    },
+    {
+      "at": "2026-08-13T10:07:26.548Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les têtes d'aspiration seront comptées comme 1 point. Si le constructeur les compte différemment, la charge réelle des boucles sera sous-estimée. À confirmer. »"
+    },
+    {
+      "at": "2026-08-13T10:07:26.752Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règles constructeur marquées comme 'valeurs de démonstration' — à valider avec documentation officielle sur projet réel. »"
+    },
+    {
+      "at": "2026-08-13T10:07:26.959Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 6 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:50.171Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 6 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:50.383Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T12:51:50.595Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T12:51:50.813Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T12:51:51.024Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée — impossible d'adresser sans équipements répartis en boucles. »"
+    },
+    {
+      "at": "2026-08-13T12:51:51.248Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les têtes d'aspiration seront comptées comme 1 point. Si le constructeur les compte différemment, la charge réelle des boucles sera sous-estimée. À confirmer. »"
+    },
+    {
+      "at": "2026-08-13T12:51:51.467Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règles constructeur marquées comme 'valeurs de démonstration' — à valider avec documentation officielle sur projet réel. »"
+    },
+    {
+      "at": "2026-08-13T12:51:51.693Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 6 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:44.946Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 6 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:45.164Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T13:14:45.384Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T13:14:45.607Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T13:14:45.827Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 6 bloquée — impossible d'adresser sans équipements répartis en boucles. »"
+    },
+    {
+      "at": "2026-08-13T13:14:46.047Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les têtes d'aspiration seront comptées comme 1 point. Si le constructeur les compte différemment, la charge réelle des boucles sera sous-estimée. À confirmer. »"
+    },
+    {
+      "at": "2026-08-13T13:14:46.273Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règles constructeur marquées comme 'valeurs de démonstration' — à valider avec documentation officielle sur projet réel. »"
+    },
+    {
+      "at": "2026-08-13T13:14:46.502Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 6 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:05.350Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:14.030Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:14.253Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T13:17:14.465Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T13:17:14.672Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T13:17:14.887Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:06.258Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:15.545Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:15.776Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T13:23:16.007Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T13:23:16.232Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T13:23:16.458Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:24.982Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:34.241Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:34.463Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T13:24:34.685Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T13:24:34.912Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T13:24:35.138Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:08.483Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:22.226Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:23.080Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T13:43:23.931Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T13:43:24.785Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T13:43:25.653Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:25.558Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:38.005Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:38.252Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T14:47:38.521Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T14:47:38.781Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T14:47:39.040Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:42.313Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:53.082Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:53.336Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T14:48:53.588Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T14:48:53.848Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T14:48:54.107Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:38.688Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:49.970Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 52 équipements adressés sur 2 boucles : L01-011 à L01-045 pour SDI-DEMO-L01 (35 points, bâtiment DT01) et L02-011 à L02-027 pour SDI-DEMO-L02 (17 points, bâtiment FOH). Aucun doublon, aucune adresse d — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:50.244Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-13T14:50:50.515Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-13T14:50:50.801Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction ne sont pas adressées : équipements non adressables, commandés par la centrale d'extinction. »"
+    },
+    {
+      "at": "2026-08-13T14:50:51.075Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:42.829Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:54.515Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:55.123Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:55.711Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T08:10:56.304Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T08:10:56.912Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T08:10:57.516Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:52.418Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:05.091Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:05.708Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:06.319Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T12:03:06.930Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T12:03:07.545Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T12:03:08.157Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:02.230Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:15.473Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:16.091Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:16.708Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T13:01:17.343Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T13:01:17.971Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T13:01:18.608Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:06.319Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:20.048Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:20.684Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:21.316Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T13:02:21.968Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T13:02:22.614Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T13:02:23.252Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:26.846Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:41.878Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:42.547Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:43.212Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T13:04:43.877Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T13:04:44.562Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T13:04:45.236Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:44.108Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:52:00.421Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:01.096Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:01.786Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-14T14:52:02.462Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-14T14:52:03.144Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-14T14:52:03.825Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:22.211Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:57.826Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:13.177Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:13.895Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:14.597Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-17T09:21:15.298Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-17T09:21:16.002Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-17T09:21:16.701Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:22.538Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:38.676Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 28 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:39.392Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 29 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:40.114Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-17T09:26:40.869Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-17T09:26:41.583Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-17T09:26:42.298Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:40.690Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:57.574Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 30 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:58.317Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 31 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:59.060Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-17T10:29:59.829Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-17T10:30:00.570Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-17T10:30:01.305Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:10.181Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:27.606Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 32 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:28.362Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 33 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:29.137Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-17T12:50:29.886Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-17T12:50:30.669Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-17T12:50:31.420Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:20.804Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:38.769Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 34 — sous-étape passe-1 — mode démonstration — Plan d'adressage pour 52 points sur 2 boucles. Règles traduites : format L{loop:02d}-{point:03d}, 200 points maximum par boucle, numéros 1 à 10 réservés aux modules système sur toutes les boucles, cad — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:39.531Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 35 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script d'attribution aval (aucune adresse attribuée par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:40.293Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée. »"
+    },
+    {
+      "at": "2026-08-17T15:13:41.054Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle. »"
+    },
+    {
+      "at": "2026-08-17T15:13:41.827Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucl »"
+    },
+    {
+      "at": "2026-08-17T15:13:42.601Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

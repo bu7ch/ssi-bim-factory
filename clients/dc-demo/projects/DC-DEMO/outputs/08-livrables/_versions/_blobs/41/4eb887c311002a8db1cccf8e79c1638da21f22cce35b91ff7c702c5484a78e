@@ -1,0 +1,21 @@
+{
+  "quantitatives": [
+    {
+      "scope": "project_total",
+      "selector": {},
+      "by_type": "computed_by_downstream_script",
+      "by_building": "computed_by_downstream_script",
+      "by_phase": "computed_by_downstream_script",
+      "total_equipment": "computed_by_downstream_script"
+    }
+  ],
+  "warnings": [
+    "Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts.",
+    "Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones.",
+    "Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI vide signale une implantation incomplète en Agent 5."
+  ],
+  "qa_report": {
+    "total_sheets_expected_from_deliverables_list": 8,
+    "ready_for_next_agent": false
+  }
+}

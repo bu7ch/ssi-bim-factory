@@ -1,0 +1,30 @@
+{
+  "aspire_export_id": "ASPIRE-SP-00-102",
+  "space_id": "SP-00-102",
+  "equipment_ref": "EQ-SP-00-102-ASP-1",
+  "network_specification": {
+    "detector_unit": {
+      "model": "ASP_HS_A10",
+      "location": "Local technique adjacent à SP-00-102",
+      "sensitivity_class": "class_A"
+    },
+    "sampling_points": {
+      "count": "computed_by_ASPIRE_after_import",
+      "layout": "grid_regular_under_ceiling + reprise_CTA",
+      "spacing_m": 12,
+      "hole_diameter_mm": "computed_by_ASPIRE_after_import"
+    },
+    "pipe_network": {
+      "material": "ABS Cl 3",
+      "diameter_mm": 25,
+      "total_length_m_estimated": 42,
+      "branches": "topology_derived_from_layout_rules"
+    },
+    "environmental_conditions": {
+      "temperature_c": 22,
+      "airflow_ms": ">1",
+      "airflow_source": "hypothèse salle serveurs — à confirmer avec le lot CVC"
+    }
+  },
+  "aspire_target_schema_version": "à confirmer"
+}

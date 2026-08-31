@@ -1,0 +1,232 @@
+{
+  "ready_for_next_agent": true,
+  "spaces": [
+    {
+      "id": "SP-00-001",
+      "room_number": "001",
+      "room_name": "Salle serveurs A",
+      "level": "00",
+      "building": "DT01",
+      "surface_m2": 245.5,
+      "volume_m3": 1030.1,
+      "height_m": 4.2,
+      "usable_height_m": 3.6,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond technique",
+      "room_category": "data_hall",
+      "raised_floor": true,
+      "gas_extinction_zone": true,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 3.6,
+        "BYES_Type_Plafond": "Faux-plafond technique"
+      },
+      "completion_source": "rule:Salle serveurs → hauteur brute − 0.60 m, Faux-plafond technique"
+    },
+    {
+      "id": "SP-00-002",
+      "room_number": "002",
+      "room_name": "Salle serveurs B",
+      "level": "00",
+      "building": "DT01",
+      "surface_m2": 248.2,
+      "volume_m3": 1041.4,
+      "height_m": 4.2,
+      "usable_height_m": 3.6,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond technique",
+      "room_category": "data_hall",
+      "raised_floor": true,
+      "gas_extinction_zone": true,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 3.6,
+        "BYES_Type_Plafond": "Faux-plafond technique"
+      },
+      "completion_source": "rule:Salle serveurs → hauteur brute − 0.60 m, Faux-plafond technique"
+    },
+    {
+      "id": "SP-00-003",
+      "room_number": "003",
+      "room_name": "Local électrique TGBT",
+      "level": "00",
+      "building": "DT01",
+      "surface_m2": 85,
+      "volume_m3": 357,
+      "height_m": 4.2,
+      "usable_height_m": 4.2,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "room_category": "electrical",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 4.2,
+        "BYES_Type_Plafond": "Dalle brute"
+      },
+      "completion_source": "rule:Local → hauteur brute, Dalle brute"
+    },
+    {
+      "id": "SP-00-004",
+      "room_number": "004",
+      "room_name": "Circulation principale",
+      "level": "00",
+      "building": "DT01",
+      "surface_m2": 62.3,
+      "volume_m3": 242.97,
+      "height_m": 4.2,
+      "usable_height_m": 3.9,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "room_category": "circulation",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 3.9,
+        "BYES_Type_Plafond": "Faux-plafond acoustique"
+      },
+      "completion_source": "rule:Circulation → hauteur brute − 0.30 m, Faux-plafond acoustique"
+    },
+    {
+      "id": "SP-01-101",
+      "room_number": "101",
+      "room_name": "Local CVC",
+      "level": "01",
+      "building": "DT01",
+      "surface_m2": 120,
+      "volume_m3": 504,
+      "height_m": 4.2,
+      "usable_height_m": 4.2,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Dalle brute",
+      "room_category": "mechanical",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 4.2,
+        "BYES_Type_Plafond": "Dalle brute"
+      },
+      "completion_source": "rule:Local → hauteur brute, Dalle brute"
+    },
+    {
+      "id": "SP-01-102",
+      "room_number": "102",
+      "room_name": "Bureau supervision",
+      "level": "01",
+      "building": "DT01",
+      "surface_m2": 35,
+      "volume_m3": 87.5,
+      "height_m": 3,
+      "usable_height_m": 2.5,
+      "ceiling_slope_deg": 0,
+      "ceiling_type": "Faux-plafond acoustique",
+      "room_category": "office",
+      "raised_floor": false,
+      "gas_extinction_zone": false,
+      "boundary_source": "architectural_model_room_geometry",
+      "boundary_adjustment": "auto_snap_to_walls",
+      "tag": {
+        "position": "centroid",
+        "displayed_parameters": [
+          "room_number",
+          "room_name",
+          "surface_m2"
+        ]
+      },
+      "shared_parameters": {
+        "BYES_Phase_Projet": "DEMO.01",
+        "BYES_Hauteur_Utile": 2.5,
+        "BYES_Type_Plafond": "Faux-plafond acoustique"
+      },
+      "completion_source": "rule:Bureau → 2.50 m fixe, Faux-plafond acoustique"
+    }
+  ],
+  "excluded_rooms": [
+    {
+      "room_number": "005",
+      "room_name": "Gaine technique GT1",
+      "level": "00",
+      "exclusion_reason": "Mot-clé 'Gaine' détecté — exclu par règle par défaut (gaines techniques)"
+    }
+  ],
+  "qa_report": {
+    "total_spaces": 6,
+    "warnings_blocking": 0,
+    "warnings_non_blocking": 2,
+    "checks": [
+      {
+        "check": "duplicate_room_numbers",
+        "passed": true
+      },
+      {
+        "check": "invalid_levels",
+        "passed": true
+      },
+      {
+        "check": "aberrant_surfaces",
+        "passed": true
+      },
+      {
+        "check": "orphan_spaces",
+        "passed": true
+      }
+    ]
+  },
+  "warnings": [
+    "Espace 'SP-00-001' (Salle serveurs A) : champ raised_floor déduit à true car le nom contient 'Salle serveurs' — à confirmer avec les données architecturales réelles.",
+    "Espace 'SP-00-002' (Salle serveurs B) : champ gas_extinction_zone déduit à true selon fiche projet (2 salles serveurs sous extinction gaz) — agent extincteur non arrêté, à définir."
+  ]
+}

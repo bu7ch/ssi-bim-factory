@@ -1,0 +1,37 @@
+{
+  "quantitatives": [
+    {
+      "scope": "project_total",
+      "by_type": {
+        "aspiration_network": 2,
+        "manual_call_point": 16,
+        "action_indicator": 10,
+        "extinction_nozzle": 12,
+        "smoke_detector_optical": 20,
+        "heat_detector": 4
+      },
+      "by_building": {
+        "DT01": 47,
+        "FOH": 17
+      },
+      "by_phase": {
+        "DEMO.01": 47,
+        "DEMO.02": 17
+      },
+      "total_equipment": 64
+    }
+  ],
+  "warnings": [
+    "Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts.",
+    "Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones."
+  ],
+  "qa_report": {
+    "total_sheets_expected_from_deliverables_list": 8,
+    "total_sheets_populated": 8,
+    "total_schedules_populated": 3,
+    "total_codification_tables": 1,
+    "unmapped_equipment_in_sheets": 0,
+    "cross_check_quantities_with_agent5": "match",
+    "ready_for_next_agent": true
+  }
+}

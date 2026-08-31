@@ -1,0 +1,215 @@
+{
+  "views": [
+    {
+      "id": "V-ZON-00",
+      "name": "SHA_SSI_00_XXXXX_100_Zoning",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "Zoning",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan Zoning 00",
+      "filters": [
+        "BYES_SSI_ZoneDetection"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-ZON-01",
+      "name": "SHA_SSI_01_XXXXX_100_Zoning",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "Zoning",
+      "level": "01",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan Zoning 01",
+      "filters": [
+        "BYES_SSI_ZoneDetection"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-SDI-00",
+      "name": "SHA_SSI_00_XXXXX_100_SDI_Detection",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "SDI",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan SDI 00",
+      "filters": [
+        "BYES_SSI_Detection"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-SDI-01",
+      "name": "SHA_SSI_01_XXXXX_100_SDI_Detection",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "SDI",
+      "level": "01",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan SDI 01",
+      "filters": [
+        "BYES_SSI_Detection"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-SMSI-00",
+      "name": "SHA_SSI_00_XXXXX_100_SMSI",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "SMSI",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan SMSI 00",
+      "filters": [
+        "BYES_SSI_MiseEnSecurite"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-EXT-00",
+      "name": "SHA_SSI_00_XXXXX_100_Extinction",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "Extinction",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan Extinction 00",
+      "filters": [
+        "BYES_SSI_Extinction"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-ASP-00",
+      "name": "SHA_SSI_00_XXXXX_100_Aspiration",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "Aspiration",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan Aspiration 00",
+      "filters": [
+        "BYES_SSI_Aspiration"
+      ],
+      "scale": "1:100"
+    },
+    {
+      "id": "V-CAB-00",
+      "name": "SHA_SSI_00_XXXXX_100_Cablage",
+      "state": "SHA",
+      "discipline": "SSI",
+      "theme": "Cablage",
+      "level": "00",
+      "drawing_number": "XXXXX",
+      "view_template": "BYES_SSI_Plan Cablage 00",
+      "filters": [
+        "BYES_SSI_Cablage"
+      ],
+      "scale": "1:100"
+    }
+  ],
+  "drafting_views": [
+    {
+      "id": "DV_SYN_SDI_DEMO",
+      "name": "DV_SYN_SDI_DEMO_C01",
+      "purpose": "Synoptique SDI"
+    },
+    {
+      "id": "DV_SYN_SMSI_DEMO",
+      "name": "DV_SYN_SMSI_DEMO_C01",
+      "purpose": "Synoptique SMSI"
+    },
+    {
+      "id": "DV_SYN_EXT_DEMO",
+      "name": "DV_SYN_EXT_DEMO_C01",
+      "purpose": "Synoptique extinction"
+    },
+    {
+      "id": "DV_SYN_ASP_DEMO",
+      "name": "DV_SYN_ASP_DEMO_C01",
+      "purpose": "Synoptique aspiration"
+    }
+  ],
+  "view_templates": [
+    {
+      "id": "BYES_SSI_Plan Zoning 00",
+      "applies_to": [
+        "Zoning"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    },
+    {
+      "id": "BYES_SSI_Plan SDI 00",
+      "applies_to": [
+        "SDI"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    },
+    {
+      "id": "BYES_SSI_Plan SMSI 00",
+      "applies_to": [
+        "SMSI"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    },
+    {
+      "id": "BYES_SSI_Plan Extinction 00",
+      "applies_to": [
+        "Extinction"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    },
+    {
+      "id": "BYES_SSI_Plan Aspiration 00",
+      "applies_to": [
+        "Aspiration"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    },
+    {
+      "id": "BYES_SSI_Plan Cablage 00",
+      "applies_to": [
+        "Cablage"
+      ],
+      "graphic_overrides_source": "convention_bim"
+    }
+  ],
+  "filters": [
+    {
+      "id": "BYES_SSI_ZoneDetection",
+      "rule": "parameter=BYES_Zone_Detection",
+      "description": "Filtre par zone de détection"
+    },
+    {
+      "id": "BYES_SSI_Detection",
+      "rule": "category=Détecteurs OR category=Déclencheurs manuels",
+      "description": "Équipements de détection incendie"
+    },
+    {
+      "id": "BYES_SSI_MiseEnSecurite",
+      "rule": "parameter=BYES_Zone_MiseEnSecurite",
+      "description": "Dispositifs de mise en sécurité"
+    },
+    {
+      "id": "BYES_SSI_Extinction",
+      "rule": "parameter=BYES_Extinction_Zone",
+      "description": "Équipements d'extinction automatique"
+    },
+    {
+      "id": "BYES_SSI_Aspiration",
+      "rule": "category=Détection par aspiration",
+      "description": "Réseaux et points d'échantillonnage"
+    },
+    {
+      "id": "BYES_SSI_Cablage",
+      "rule": "parameter=BYES_Boucle",
+      "description": "Câbles et boucles SSI"
+    }
+  ],
+  "warnings": []
+}

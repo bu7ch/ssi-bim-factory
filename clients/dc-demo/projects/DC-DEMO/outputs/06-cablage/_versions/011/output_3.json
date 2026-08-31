@@ -1,0 +1,40 @@
+{
+  "cable_trays": [
+    {
+      "id": "CDC-DT01-N00-01",
+      "type": "Cable Tray",
+      "level": "00",
+      "building": "DT01",
+      "start_point": {
+        "x": 0,
+        "y": 0,
+        "z": 3.2
+      },
+      "end_point": {
+        "x": 12.5,
+        "y": 0,
+        "z": 3.2
+      },
+      "length_m": 12.5,
+      "width_mm": 300,
+      "usage": "courants_faibles",
+      "connected_to": [
+        "CDC-DT01-N00-02",
+        "CDC-DT01-N00-07"
+      ],
+      "estimated_fill_ratio": 0.25
+    }
+  ],
+  "technical_rooms": [
+    {
+      "space_id": "SP-00-001",
+      "name": "Local ECS DT01",
+      "building": "DT01",
+      "level": "00",
+      "contains": [
+        "ECS",
+        "CMSI"
+      ]
+    }
+  ]
+}

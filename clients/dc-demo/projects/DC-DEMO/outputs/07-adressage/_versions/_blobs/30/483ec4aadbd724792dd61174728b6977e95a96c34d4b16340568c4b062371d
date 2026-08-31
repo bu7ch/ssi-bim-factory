@@ -1,0 +1,38 @@
+{
+  "trace": [
+    "SDI-DEMO-L01 : 35 point(s) à traiter, cadence 1, limite 200 points, 10 numéro(s) réservé(s)",
+    "SDI-DEMO-L01 : numéros 1–10 sautés (plage réservée).",
+    "SDI-DEMO-L01 : 35 adresse(s) attribuée(s), de L01-011 à L01-045, prochaine libre L01-046",
+    "SDI-DEMO-L02 : 17 point(s) à traiter, cadence 1, limite 200 points, 10 numéro(s) réservé(s)",
+    "SDI-DEMO-L02 : numéros 1–10 sautés (plage réservée).",
+    "SDI-DEMO-L02 : 17 adresse(s) attribuée(s), de L02-011 à L02-027, prochaine libre L02-028"
+  ],
+  "validation": [
+    {
+      "check": "all_addressable_points_addressed",
+      "passed": true,
+      "detail": "52 adressé(s) + 0 non adressable(s) sur 52 point(s) du plan"
+    },
+    {
+      "check": "addresses_unique_globally",
+      "passed": true,
+      "detail": "52 adresse(s), aucun doublon"
+    },
+    {
+      "check": "reserved_ranges_respected",
+      "passed": true,
+      "detail": "1 plage(s) réservée(s) déclarée(s)"
+    },
+    {
+      "check": "loops_within_limits",
+      "passed": true,
+      "detail": "Limite de 200 points par boucle"
+    },
+    {
+      "check": "address_format_resolved",
+      "passed": true,
+      "detail": "Format appliqué : L{loop:02d}-{point:03d}"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "agent": "Agent 3 - Création du zoning",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée de l'Agent 2 disponible",
+  "required_input": "Agent 2 spaces[] avec ready_for_next_agent: true",
+  "zones": [],
+  "space_zone_mapping": {},
+  "warnings": [
+    "Sortie Agent 2 absente — impossible de créer le zoning sans liste d'espaces validée.",
+    "CCTP, CCFSSI et convention BIM absents — les règles de zoning seront des valeurs par défaut marquées 'à valider' une fois l'Agent 2 complété."
+  ],
+  "qa_report": {
+    "total_zones": {
+      "ZD": 0,
+      "ZMS": 0,
+      "ZE": 0,
+      "ZDA": 0
+    },
+    "spaces_without_zd": "N/A",
+    "spaces_without_zms": "N/A",
+    "ready_for_next_agent": false
+  }
+}

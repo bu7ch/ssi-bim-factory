@@ -1,0 +1,1194 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:29:21.114Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode réel — # Agent 10 — Calculs",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "power_balance_smsi.json"
+    ],
+    "validated_at": "2026-08-13T08:35:01.456Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T09:36:58.819Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T09:36:59.054Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T09:36:59.306Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T10:06:24.680Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T10:06:24.944Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T10:06:25.206Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T10:07:30.492Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T10:07:30.772Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T10:07:31.915Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T12:51:53.894Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T12:51:54.181Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T12:51:55.341Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:14:48.702Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T13:14:49.002Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "_agent_response.md",
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T13:14:50.201Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T13:17:17.058Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T13:17:17.362Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T13:17:18.576Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-13T13:23:18.735Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 15,
+    "at": "2026-08-13T13:23:19.081Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T13:23:20.342Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 16,
+    "at": "2026-08-13T13:24:37.421Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 17,
+    "at": "2026-08-13T13:24:37.749Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T13:24:39.060Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 18,
+    "at": "2026-08-13T13:43:28.691Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 19,
+    "at": "2026-08-13T13:43:29.035Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "validated_at": "2026-08-13T13:43:30.425Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 20,
+    "at": "2026-08-13T14:47:41.586Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 21,
+    "at": "2026-08-13T14:47:41.937Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "14bf7cb0a53442d4d51e2d1e8555559bdbd05ccaa15b57ed2c4ce479ffe43c51",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-13T14:47:43.365Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 22,
+    "at": "2026-08-13T14:48:56.724Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 23,
+    "at": "2026-08-13T14:48:57.094Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "76a0894f3cc3cfdfe5e2c5907b02516812e1abb0f6f48df08373d711c1226dc7",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-13T14:48:58.568Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 24,
+    "at": "2026-08-13T14:50:53.809Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 25,
+    "at": "2026-08-13T14:50:54.202Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "58457120c3624b9fb4d1334621a1febc9e285f00986ec8610baa0342df31d8bf",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-13T14:50:55.768Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 26,
+    "at": "2026-08-14T08:11:00.491Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 27,
+    "at": "2026-08-14T08:11:00.887Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "cc972d9b363810f19824a0e988250c3ac886366856a7c15f1bec8947035fa206",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T08:11:02.481Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 28,
+    "at": "2026-08-14T12:03:12.455Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 29,
+    "at": "2026-08-14T12:03:12.882Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "7b81f73236e9b37e94b648e13349309b93a69462d64738fa0a4e3504ecfb187e",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T12:03:14.684Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 30,
+    "at": "2026-08-14T13:01:23.163Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 31,
+    "at": "2026-08-14T13:01:23.617Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "4c300e17fad22498f1d4306d9d62d9a8f9d86aa473202ed9e8e0be661a58ffe8",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T13:01:25.622Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 32,
+    "at": "2026-08-14T13:02:27.827Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 33,
+    "at": "2026-08-14T13:02:28.444Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "0a6229217188d8b39d4f3c74ba6dc9d16601a473883e6cb9df3d49716aa1a9a0",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T13:02:30.216Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 34,
+    "at": "2026-08-14T13:04:50.220Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 35,
+    "at": "2026-08-14T13:04:50.733Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "aa7216e771826d7cd35ec5a2a069a2e299637775c6ab901977b1ede22b0d65a8",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T13:04:53.282Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 36,
+    "at": "2026-08-14T14:52:08.773Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 37,
+    "at": "2026-08-14T14:52:09.687Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "a045c2e0c4013f7f3ba84ca56211ce7a2cd355419d962aeebe8a387354739d54",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-14T14:52:11.581Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 38,
+    "at": "2026-08-17T09:21:21.899Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 39,
+    "at": "2026-08-17T09:21:22.428Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "174bf0b45c126740c2a4d63585e4760ebf7c71ec22e6e6a499596fbff4fe8433",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-17T09:21:24.413Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 40,
+    "at": "2026-08-17T09:26:47.655Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 41,
+    "at": "2026-08-17T09:26:48.174Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "5c494c53a7d46ab745c214625653c660dc4b6eb2259d1552970b8a94eb3dd97d",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-17T09:26:50.280Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 42,
+    "at": "2026-08-17T10:30:06.917Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 43,
+    "at": "2026-08-17T10:30:07.454Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "882240bf858edbd59209323f791b4ef2712e2d1ce9aafb3a3e27735785486810",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-17T10:30:09.689Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 44,
+    "at": "2026-08-17T12:50:37.185Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 45,
+    "at": "2026-08-17T12:50:37.756Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "bdf942c37c352d82904526afefc680a2aef858064c3e39303a2376185005dbe7",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-17T12:50:39.938Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 46,
+    "at": "2026-08-17T15:13:48.566Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Passe 1 : spécification complète du calcul. Tous les totaux portent le marqueur computed_by_downstream_script. Notes techniques rédigées en statut partiel.",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "3b29953c5fef5fa1b31ad9323e6a7cfa9643cbffaf58accdaa8aed7aa30a673f",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "power_balance_smsi.json": "32208d285e7b2dba5e54e2809d56051c9a05da1653f5bd439f5c0f14248fff85",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 47,
+    "at": "2026-08-17T15:13:49.133Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de calcul aval (aucune arithmétique faite par le LLM).",
+    "files": [
+      "aes_dimensioning.json",
+      "aspire_exports/SP-00-101_aspiration.json",
+      "aspire_exports/SP-00-102_aspiration.json",
+      "calculation_results.json",
+      "power_balance_smsi.json",
+      "technical_notes/note_aes.md",
+      "technical_notes/note_aspiration.md",
+      "technical_notes/note_power_balance.md"
+    ],
+    "blobs": {
+      "aes_dimensioning.json": "5e52d65191ae15361ea6f6a4f16a409337aa0d9beb13988ec66cb1a8bbade8a1",
+      "aspire_exports/SP-00-101_aspiration.json": "b74c39f0ba16dd2ef7b703083d6b0f6cbcb7ec31b2b7732069f6ebf507a337db",
+      "aspire_exports/SP-00-102_aspiration.json": "bcfc70ef72c0862e531b2bb3c6a9af7cd9603d1b2e2cb5f1ada6d7d1b8b1b523",
+      "calculation_results.json": "ddd64f5c5a4e3f92ac5126faa899994e833d48f1e2980dada759feda1190526f",
+      "power_balance_smsi.json": "07b89c239903573e3d6cc775463f7647fe6d6f6e77fbb45a87129f04c673be5f",
+      "technical_notes/note_aes.md": "82180b21d1e19f8760a3c8e01e41ac026c7bf8b82cc218e6642468d8133eb964",
+      "technical_notes/note_aspiration.md": "9bedc74552022fd9c7bb8d45f74588b7df908f3d3cbebcd041f4deeae8018b60",
+      "technical_notes/note_power_balance.md": "3b5d06977d47befd22dbb097db2bbc79881bf71456937b76e7cd86524a424cad"
+    },
+    "validated_at": "2026-08-17T15:13:51.422Z",
+    "validated_by": "projeteur"
+  }
+]

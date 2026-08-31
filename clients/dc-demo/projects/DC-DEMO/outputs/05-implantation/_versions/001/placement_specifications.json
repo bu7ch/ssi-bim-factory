@@ -1,0 +1,7 @@
+{
+  "smoke_detector_optical": "FAMILY_TO_DEFINE_smoke_detector_optical",
+  "aspiration_network": "FAMILY_TO_DEFINE_aspiration_network",
+  "manual_call_point": "FAMILY_TO_DEFINE_manual_call_point",
+  "action_indicator": "FAMILY_TO_DEFINE_action_indicator",
+  "extinction_nozzle": "FAMILY_TO_DEFINE_extinction_nozzle"
+}

@@ -1,0 +1,34 @@
+{
+  "agent": "Agent 6 - Câblage",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 3 et 5 disponible, inventaire des chemins de câbles et position des locaux techniques non fournis",
+  "required_inputs": [
+    "Agent 5 placement_specifications[] avec ready_for_next_agent: true",
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true",
+    "Inventaire des chemins de câbles existants (export Dynamo)",
+    "Position des locaux techniques ECS/CMSI"
+  ],
+  "topology_scenarios": [],
+  "selected_scenario": null,
+  "networks": [],
+  "cable_inventory": {
+    "total_cables": 0,
+    "total_length_m": 0,
+    "by_type": {}
+  },
+  "path_utilization": {},
+  "warnings": [
+    "Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de câbler sans équipements à raccorder.",
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'organiser les boucles par zone.",
+    "Inventaire des chemins de câbles non fourni — impossible de router sans infrastructure existante.",
+    "Position des locaux techniques ECS/CMSI non fournie — impossible de définir les origines des boucles.",
+    "CCTP absent — les types de câbles seront des valeurs par défaut (CR1) marquées 'à valider'."
+  ],
+  "qa_report": {
+    "total_equipment_wired": 0,
+    "unwired_equipment_count": "N/A",
+    "loops_within_constructor_limits": "N/A",
+    "paths_over_capacity": "N/A",
+    "ready_for_next_agent": false
+  }
+}

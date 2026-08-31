@@ -1,0 +1,27 @@
+# Dépendances et build
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets
+.env
+.env.local
+.env*.local
+
+# Documents projet confidentiels — CCTP, CCFSSI, conventions BIM, fiches constructeur.
+# Décommentez si votre dépôt est partagé au-delà de l'équipe projet.
+# clients/*/projects/*/*.pdf
+# clients/*/projects/*/constructor-datasheets/
+
+# Exports Revit volumineux
+*.rvt
+*.rfa
+*.ifc
+*.nwd
+
+# Système
+.DS_Store
+Thumbs.db

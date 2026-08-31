@@ -1,0 +1,1258 @@
+{
+  "agent": "agent6-cablage",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:35.189Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:38.009Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "topology_scenarios.json",
+    "networks.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:43:58.058Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2"
+    },
+    {
+      "at": "2026-08-10T15:44:00.574Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape phase-b — scénario S1 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange"
+    },
+    {
+      "at": "2026-08-10T15:44:05.667Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange"
+    },
+    {
+      "at": "2026-08-10T15:44:11.208Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange"
+    },
+    {
+      "at": "2026-08-10T15:44:15.259Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "sous-étape phase-b — scénario S3 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange"
+    },
+    {
+      "at": "2026-08-10T15:44:17.448Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:50.487Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:23:58.355Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — sous-étape phase-a — mode réel — # Agent 6 — Câblage"
+    },
+    {
+      "at": "2026-08-13T08:25:00.064Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — sous-étape phase-b — scénario S2 — mode réel — # Agent 6 — Câblage"
+    },
+    {
+      "at": "2026-08-13T08:25:00.669Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:58.995Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:57.152Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2"
+    },
+    {
+      "at": "2026-08-13T09:36:57.346Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange"
+    },
+    {
+      "at": "2026-08-13T09:36:57.551Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:17.599Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:17.799Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:18.003Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T10:06:18.207Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T10:06:18.415Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:06:18.620Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T10:06:18.825Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de câbler sans équipements à raccorder. »"
+    },
+    {
+      "at": "2026-08-13T10:06:19.038Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'organiser les boucles par zone. »"
+    },
+    {
+      "at": "2026-08-13T10:06:19.250Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Inventaire des chemins de câbles non fourni — impossible de router sans infrastructure existante. »"
+    },
+    {
+      "at": "2026-08-13T10:06:19.461Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Position des locaux techniques ECS/CMSI non fournie — impossible de définir les origines des boucles. »"
+    },
+    {
+      "at": "2026-08-13T10:06:19.671Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP absent — les types de câbles seront des valeurs par défaut (CR1) marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T10:06:19.887Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 9 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:22.787Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:23.012Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:23.263Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T10:07:23.498Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T10:07:23.722Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:07:23.953Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T10:07:24.180Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de câbler sans équipements à raccorder. »"
+    },
+    {
+      "at": "2026-08-13T10:07:24.409Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'organiser les boucles par zone. »"
+    },
+    {
+      "at": "2026-08-13T10:07:24.641Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Inventaire des chemins de câbles non fourni — impossible de router sans infrastructure existante. »"
+    },
+    {
+      "at": "2026-08-13T10:07:24.871Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Position des locaux techniques ECS/CMSI non fournie — impossible de définir les origines des boucles. »"
+    },
+    {
+      "at": "2026-08-13T10:07:25.107Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP absent — les types de câbles seront des valeurs par défaut (CR1) marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T10:07:25.348Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 9 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:47.139Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:47.393Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:47.641Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T12:51:47.890Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T12:51:48.145Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T12:51:48.395Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T12:51:48.651Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de câbler sans équipements à raccorder. »"
+    },
+    {
+      "at": "2026-08-13T12:51:48.905Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'organiser les boucles par zone. »"
+    },
+    {
+      "at": "2026-08-13T12:51:49.161Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Inventaire des chemins de câbles non fourni — impossible de router sans infrastructure existante. »"
+    },
+    {
+      "at": "2026-08-13T12:51:49.414Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Position des locaux techniques ECS/CMSI non fournie — impossible de définir les origines des boucles. »"
+    },
+    {
+      "at": "2026-08-13T12:51:49.673Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP absent — les types de câbles seront des valeurs par défaut (CR1) marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T12:51:49.933Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 9 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:41.687Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:41.953Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 9 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:42.218Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T13:14:42.485Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T13:14:42.756Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:14:43.030Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T13:14:43.303Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — impossible de câbler sans équipements à raccorder. »"
+    },
+    {
+      "at": "2026-08-13T13:14:43.576Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'organiser les boucles par zone. »"
+    },
+    {
+      "at": "2026-08-13T13:14:43.852Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Inventaire des chemins de câbles non fourni — impossible de router sans infrastructure existante. »"
+    },
+    {
+      "at": "2026-08-13T13:14:44.132Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Position des locaux techniques ECS/CMSI non fournie — impossible de définir les origines des boucles. »"
+    },
+    {
+      "at": "2026-08-13T13:14:44.410Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP absent — les types de câbles seront des valeurs par défaut (CR1) marquées 'à valider'. »"
+    },
+    {
+      "at": "2026-08-13T13:14:44.690Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 9 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:05.583Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:12.009Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:12.276Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:12.561Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T13:17:12.982Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T13:17:13.249Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:17:13.506Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T13:17:13.766Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:06.508Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:13.550Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:13.847Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:14.136Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T13:23:14.435Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T13:23:14.718Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:23:14.997Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T13:23:15.291Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:25.228Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:32.191Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:32.477Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:32.762Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T13:24:33.052Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T13:24:33.339Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:24:33.629Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T13:24:33.923Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:08.753Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:20.036Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:20.344Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:20.660Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T13:43:20.993Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T13:43:21.311Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:43:21.627Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T13:43:21.955Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:26.152Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:35.454Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:35.777Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:36.103Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T14:47:36.431Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T14:47:36.753Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:47:37.079Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T14:47:37.406Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:42.648Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:50.746Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:51.081Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:51.420Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T14:48:51.757Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T14:48:52.103Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:48:52.442Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T14:48:52.786Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:39.001Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:47.522Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:47.873Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:48.231Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-13T14:50:48.586Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-13T14:50:48.946Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:50:49.300Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-13T14:50:49.660Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:43.151Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:51.952Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:52.324Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 28 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:52.695Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T08:10:53.068Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T08:10:53.439Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T08:10:53.813Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T08:10:54.193Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:52.918Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:02.244Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 29 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:02.630Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 30 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:03.022Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T12:03:03.417Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T12:03:03.810Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T12:03:04.195Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T12:03:04.588Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:02.746Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:12.494Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 31 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:12.899Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 32 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:13.313Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T13:01:13.726Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T13:01:14.138Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:01:14.550Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T13:01:14.962Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:06.887Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:16.967Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 33 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:17.384Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 34 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:17.812Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T13:02:18.238Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T13:02:18.666Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:02:19.090Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T13:02:19.517Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:27.463Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:38.546Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 35 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:38.987Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 36 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:39.428Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T13:04:39.943Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T13:04:40.419Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:04:40.873Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T13:04:41.326Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:45.074Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:56.478Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 37 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:56.948Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 38 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:57.668Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-14T14:51:58.263Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-14T14:51:58.914Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T14:51:59.387Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-14T14:51:59.857Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:22.794Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:58.388Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:09.682Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 39 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:10.156Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 40 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:10.636Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-17T09:21:11.125Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-17T09:21:11.607Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:21:12.090Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-17T09:21:12.576Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:23.153Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:35.042Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 41 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:35.540Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 42 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:36.040Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-17T09:26:36.546Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-17T09:26:37.060Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:26:37.563Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-17T09:26:38.069Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:41.318Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:53.785Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 43 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:54.304Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 44 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:54.829Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-17T10:29:55.345Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-17T10:29:55.881Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T10:29:56.401Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-17T10:29:56.939Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:10.830Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:23.584Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 45 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:24.123Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 46 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:24.662Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-17T12:50:25.223Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-17T12:50:25.761Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T12:50:26.371Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-17T12:50:26.940Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:21.458Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:34.635Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 47 — sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2 — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:35.189Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 48 — sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:35.746Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche. »"
+    },
+    {
+      "at": "2026-08-17T15:13:36.310Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site. »"
+    },
+    {
+      "at": "2026-08-17T15:13:36.873Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T15:13:37.440Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION). »"
+    },
+    {
+      "at": "2026-08-17T15:13:38.009Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

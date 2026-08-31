@@ -1,0 +1,104 @@
+{
+  "audit_metadata": {
+    "project": "DC-DEMO",
+    "audit_date": null,
+    "audit_scope": "full_project",
+    "revit_export_snapshot_date": null,
+    "agents_versions": {
+      "Agent1": "executed",
+      "Agent2": "NOT_EXECUTED",
+      "Agent3": "blocked",
+      "Agent4": "blocked",
+      "Agent5": "blocked",
+      "Agent6": "blocked",
+      "Agent7": "blocked",
+      "Agent8": "blocked",
+      "Agent9": "blocked",
+      "Agent10": "blocked"
+    }
+  },
+  "status": "blocked",
+  "blocking_reason": "Chaîne d'agents incomplète : Agent 2 non exécuté, Agents 3-10 en statut blocked. Export de contrôle Revit non fourni.",
+  "required_inputs": [
+    "Sortie validée Agent 2 (spaces[] avec ready_for_next_agent: true)",
+    "Sortie validée Agent 3 (zones[] avec ready_for_next_agent: true)",
+    "Sortie validée Agent 4 (risk_analysis[] avec tous les to_validate: false)",
+    "Sortie validée Agent 5 (placement_specifications[] avec ready_for_next_agent: true)",
+    "Sortie validée Agent 6 (networks[] avec ready_for_next_agent: true)",
+    "Sortie validée Agent 7 (addressing[] avec ready_for_next_agent: true)",
+    "Sortie validée Agent 8 (sheets_populated[] + quantitatives avec ready_for_next_agent: true)",
+    "Sortie validée Agent 9 (synoptics[] avec ready_for_next_agent: true)",
+    "Sortie Agent 10 passe 2 (calculs avec résultats injectés)",
+    "Export de contrôle Revit (inventaire réel de la maquette)"
+  ],
+  "checks": [],
+  "summary": {
+    "total_checks_executed": 0,
+    "checks_passed": 0,
+    "checks_failed_blocking": 0,
+    "checks_failed_non_blocking": 0,
+    "central_triangular_check": {
+      "status": "not_executed",
+      "reason": "Quantitatifs plans (Agent 8), analyse de risques (Agent 4) et synoptiques (Agent 9) non disponibles"
+    },
+    "delivery_readiness": "NOT_READY",
+    "delivery_readiness_reason": "Chaîne d'agents incomplète. Aucun contrôle n'a pu être exécuté. L'Agent 2 doit être exécuté en priorité pour débloquer la cascade."
+  },
+  "correction_plan": {
+    "priority_0_prerequisite": [
+      {
+        "step": 0,
+        "action": "Exécuter l'Agent 2 sur le modèle Revit DC-DEMO pour extraire la liste des espaces",
+        "responsible": "Projeteur / Script Dynamo d'extraction",
+        "estimated_effort": "medium",
+        "impact": "Débloque la totalité de la chaîne"
+      }
+    ],
+    "priority_1_chain_execution": [
+      {
+        "step": 1,
+        "action": "Exécuter et valider les Agents 3 à 10 dans l'ordre, en fournissant les données manquantes à chaque étape",
+        "responsible": "Projeteur",
+        "estimated_effort": "high",
+        "details": {
+          "Agent5": "Fournir liste des familles Revit SSI",
+          "Agent6": "Fournir inventaire chemins de câbles + position locaux techniques",
+          "Agent8": "Fournir bibliothèque légendes + métadonnées publication",
+          "Agent9": "Fournir bibliothèque familles de détail 2D",
+          "Agent10": "Définir autonomie AES cible (12h ou 24h) + format ASPIRE"
+        }
+      }
+    ],
+    "priority_2_revit_export": [
+      {
+        "step": 2,
+        "action": "Produire l'export de contrôle Revit après placement des équipements et écriture des paramètres partagés",
+        "responsible": "Script Dynamo de contrôle",
+        "estimated_effort": "low"
+      }
+    ],
+    "priority_3_rerun_audit": [
+      {
+        "step": 3,
+        "action": "Relancer l'Agent 11 avec toutes les entrées validées",
+        "responsible": "Projeteur",
+        "estimated_effort": "low"
+      }
+    ]
+  },
+  "warnings": [
+    "Agent 2 non exécuté — c'est le point de départ obligatoire de la chaîne. Sans extraction des espaces, aucun agent en aval ne peut fonctionner.",
+    "Export de contrôle Revit non fourni — impossible de vérifier la cohérence entre les sorties JSON des agents et la maquette réelle.",
+    "Contrôle triangulaire central (§14) impossible — les trois sources de quantitatifs sont vides ou bloquées.",
+    "Convention BIM, CCTP et CCFSSI absents — les règles appliquées sont des propositions par défaut marquées 'à valider'. L'audit vérifiera la cohérence des données, pas leur conformité à des prescriptions non fournies.",
+    "Les valeurs constructeur (constructor-rules.md) sont marquées comme 'valeurs de démonstration' — sur un projet réel, vérifier avec la documentation officielle."
+  ],
+  "qa_report": {
+    "agents_with_valid_output": 1,
+    "agents_blocked": 9,
+    "agents_not_executed": 1,
+    "export_revit_provided": false,
+    "central_triangular_check_executable": false,
+    "ready_for_delivery": false
+  }
+}

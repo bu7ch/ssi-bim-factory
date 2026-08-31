@@ -1,0 +1,41 @@
+{
+  "version": 24,
+  "points": [
+    {
+      "id": "90a80fb6",
+      "statement": "CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales.",
+      "source": "risk_analysis.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:30.511Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "f5f645ac",
+      "statement": "SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection.",
+      "source": "risk_analysis.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:30.931Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "46ee483c",
+      "statement": "SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées.",
+      "source": "risk_analysis.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:31.354Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "cf33d2d8",
+      "statement": "Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes.",
+      "source": "risk_analysis.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:31.769Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

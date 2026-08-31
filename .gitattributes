@@ -1,0 +1,10 @@
+# Les prompts d'agents et les sorties JSON circulent entre macOS et Windows.
+# Un checkout en CRLF ne casse rien aujourd'hui — le lecteur de front-matter
+# accepte les deux — mais le figer évite que la question se repose.
+* text=auto eol=lf
+
+*.rvt binary
+*.rfa binary
+*.ifc binary
+*.nwd binary
+*.pdf binary

@@ -1,0 +1,25 @@
+{
+  "constructor_datasheets": [
+    {
+      "reference": "CHUBB-DET-OPTIQUE-01",
+      "equipment_type": "smoke_detector_optical",
+      "standby_current_ma": 0.2,
+      "alarm_current_ma": 2.5,
+      "source": "Fiche technique CHUBB v3.2 p.4"
+    },
+    {
+      "reference": "CHUBB-DM-ADR-01",
+      "equipment_type": "manual_call_point",
+      "standby_current_ma": 0.15,
+      "alarm_current_ma": 2,
+      "source": "Fiche technique CHUBB v3.2 p.6"
+    },
+    {
+      "reference": "VESDA-VEP-A10",
+      "equipment_type": "aspiration_network",
+      "standby_current_ma": 480,
+      "alarm_current_ma": 650,
+      "source": "Fiche technique VESDA VEP-A10 rev 2024"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "agent": "Agent 6 - Câblage",
+  "phase": "A",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 3 et 5 disponible, inventaire des chemins de câbles et position des ECS/CMSI non fournis",
+  "required_inputs": [
+    "Agent 5 placement_specifications[] avec ready_for_next_agent: true",
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true",
+    "Inventaire des chemins de câbles existants (export Dynamo)",
+    "Position des locaux techniques ECS/CMSI (JSON)"
+  ],
+  "topology_scenarios": [],
+  "recommendation": null,
+  "warnings": [
+    "Sortie Agent 5 bloquée (dépend des Agents 3 et 4) — aucun équipement à câbler.",
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — pas de contexte de zonage.",
+    "Inventaire des chemins de câbles non fourni — routing impossible sans connaissance des chemins existants.",
+    "Position des ECS/CMSI non fournie — point de départ des boucles inconnu.",
+    "CCTP et CCFSSI absents — les types de câble et contraintes de câblage seront des valeurs par défaut marquées 'à valider' une fois l'analyse possible."
+  ],
+  "qa_report": {
+    "total_equipment_to_wire": 0,
+    "total_scenarios_proposed": 0,
+    "constructor_limits_checked": false,
+    "phase_separation_validated": false,
+    "ready_for_phase_b": false,
+    "ready_for_next_agent": false
+  }
+}

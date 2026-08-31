@@ -1,0 +1,693 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:26:59.906Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Agent 8 — Production des livrables",
+    "files": [
+      "_agent_response.md",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T08:35:00.313Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T09:36:58.082Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "_agent_response.md",
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T09:36:58.292Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T10:06:21.660Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "_agent_response.md",
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T10:06:22.202Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T10:07:27.160Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "_agent_response.md",
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T10:07:27.734Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T12:51:51.910Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "_agent_response.md",
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T12:51:52.515Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T13:14:46.721Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "_agent_response.md",
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T13:14:47.329Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T13:17:15.096Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T13:17:15.700Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T13:23:16.676Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T13:23:17.315Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T13:24:35.355Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T13:24:35.982Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:43:26.193Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "validated_at": "2026-08-13T13:43:26.971Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T14:47:39.303Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "25d31a4490a01a9c9c0b2e577e1df9a09054b1a7f64bb181decb80a693d1ab39",
+      "quantitatives.json": "d82a580909ab299cb60d1262800686f2b72f5ac54f32a0b471025091235a7c91",
+      "schedules_populated.json": "708756097d49d92f955c54ac623481d4d807d75c5a9a563f77b146e093b5d40b",
+      "sheets_populated.json": "a493611d6ca6bc206994eaddf77508a4eb719686d35f840fd6d903f512ed8d87"
+    },
+    "validated_at": "2026-08-13T14:47:39.984Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T14:48:54.354Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "25d31a4490a01a9c9c0b2e577e1df9a09054b1a7f64bb181decb80a693d1ab39",
+      "quantitatives.json": "d82a580909ab299cb60d1262800686f2b72f5ac54f32a0b471025091235a7c91",
+      "schedules_populated.json": "708756097d49d92f955c54ac623481d4d807d75c5a9a563f77b146e093b5d40b",
+      "sheets_populated.json": "a493611d6ca6bc206994eaddf77508a4eb719686d35f840fd6d903f512ed8d87"
+    },
+    "validated_at": "2026-08-13T14:48:55.057Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T14:50:51.327Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "25d31a4490a01a9c9c0b2e577e1df9a09054b1a7f64bb181decb80a693d1ab39",
+      "quantitatives.json": "d82a580909ab299cb60d1262800686f2b72f5ac54f32a0b471025091235a7c91",
+      "schedules_populated.json": "708756097d49d92f955c54ac623481d4d807d75c5a9a563f77b146e093b5d40b",
+      "sheets_populated.json": "a493611d6ca6bc206994eaddf77508a4eb719686d35f840fd6d903f512ed8d87"
+    },
+    "validated_at": "2026-08-13T14:50:52.061Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-14T08:10:57.935Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "25d31a4490a01a9c9c0b2e577e1df9a09054b1a7f64bb181decb80a693d1ab39",
+      "quantitatives.json": "d82a580909ab299cb60d1262800686f2b72f5ac54f32a0b471025091235a7c91",
+      "schedules_populated.json": "708756097d49d92f955c54ac623481d4d807d75c5a9a563f77b146e093b5d40b",
+      "sheets_populated.json": "a493611d6ca6bc206994eaddf77508a4eb719686d35f840fd6d903f512ed8d87"
+    },
+    "validated_at": "2026-08-14T08:10:58.701Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-14T12:03:08.596Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 16,
+    "at": "2026-08-14T12:03:09.019Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "0011d9eea1b92ec0616512b60692f6c4202ad706f66bd8be8bf316b44f0b6ed5",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-14T12:03:10.509Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-14T13:01:19.119Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 18,
+    "at": "2026-08-14T13:01:19.505Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "66e42749dfd4bedf8a43934291ea826bd6aa60ce863d3f79f64e9914f78d24f8",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-14T13:01:21.135Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-14T13:02:23.767Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 20,
+    "at": "2026-08-14T13:02:24.169Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "cbcb1cd0d64d0df279b162e3c843d36a24ffc85cf28ce7fef19baba813b44269",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-14T13:02:25.776Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-14T13:04:45.774Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 22,
+    "at": "2026-08-14T13:04:46.205Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "6b2bf0aeee9e6281aacfb94ba6d9e5d95e35bd51c4d65179e2279c750a04daa2",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-14T13:04:47.906Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-14T14:52:04.378Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 24,
+    "at": "2026-08-14T14:52:04.818Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "dade5e33fefe46c24df30463ac37fcba29d79dddb3077546eb12752e98ce0764",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-14T14:52:06.552Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 25,
+    "at": "2026-08-17T09:21:17.287Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 26,
+    "at": "2026-08-17T09:21:17.781Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "68d3c97e052c6d151c721f4fdbe6be159c7ce5116a379f7a829940f474ee67af",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-17T09:21:19.577Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 27,
+    "at": "2026-08-17T09:26:42.882Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 28,
+    "at": "2026-08-17T09:26:43.352Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "aa02556933dca9440c3ff75b928e1a2f1304502e7722f481f651cdb09c1a2fc2",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-17T09:26:45.225Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 29,
+    "at": "2026-08-17T10:30:02.020Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 30,
+    "at": "2026-08-17T10:30:02.506Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "93333125ae4901b0d818fce26dbfe0655ada0f177d279effc1abfed0378a8d8a",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-17T10:30:04.435Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 31,
+    "at": "2026-08-17T12:50:32.070Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 32,
+    "at": "2026-08-17T12:50:32.573Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "4a232e9f74a85e09911576353e5e5a5006d601769b7b0271c85de6eff512506d",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-17T12:50:34.603Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 33,
+    "at": "2026-08-17T15:13:43.243Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-1",
+    "detail": "sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "fb12826263fb7b10d16a53c354ef1a58c90716d6156413da3874f1402cb18ba9",
+      "quantitatives.json": "414eb887c311002a8db1cccf8e79c1638da21f22cce35b91ff7c702c5484a78e",
+      "schedules_populated.json": "ffb2b9c24e0af0a6472e3f600713060a29d7af05e225ca8e1b0f2260e47eae77",
+      "sheets_populated.json": "147a91bc60130645e782c87a0f6609c11c7e9c49037a4031df029fa58a74d18d"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 34,
+    "at": "2026-08-17T15:13:43.765Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "passe-2",
+    "detail": "sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM).",
+    "files": [
+      "codification_tables.json",
+      "quantitatives.json",
+      "schedules_populated.json",
+      "sheets_populated.json"
+    ],
+    "blobs": {
+      "codification_tables.json": "d38c59cfe554a97d7aff12a31d742baef63d111808343929f0a8f5b903f69b3b",
+      "quantitatives.json": "137b1d8ebcca063c7db4799ada2c8efcf81c1dbbc76630734a33a8bbf55fc3d4",
+      "schedules_populated.json": "0f9c9c04a90366df1a8ddf17d0a5312c7326f79a9ee2cb528382962ae5d509a0",
+      "sheets_populated.json": "fd30991224b8b9cb09541926e5a057cb65f284f3085e3cfd6176be54bd666ca6"
+    },
+    "validated_at": "2026-08-17T15:13:45.905Z",
+    "validated_by": "projeteur"
+  }
+]

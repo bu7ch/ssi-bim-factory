@@ -1,0 +1,50 @@
+{
+  "schedules": [
+    {
+      "id": "NOM-SDI-EQUIPEMENTS",
+      "name": "Nomenclature équipements SDI",
+      "category": "Détecteurs",
+      "fields": [
+        "Type",
+        "DEMO_Zone_Detection",
+        "DEMO_Adresse",
+        "DEMO_Boucle",
+        "Niveau"
+      ]
+    },
+    {
+      "id": "NOM-EXT-EQUIPEMENTS",
+      "name": "Nomenclature équipements extinction",
+      "category": "Extinction",
+      "fields": [
+        "Type",
+        "DEMO_Extinction_Zone",
+        "Niveau",
+        "Volume protégé"
+      ]
+    },
+    {
+      "id": "NOM-ESPACES",
+      "name": "Nomenclature des espaces SSI",
+      "category": "Espaces",
+      "fields": [
+        "Numéro",
+        "Nom",
+        "Surface",
+        "Volume",
+        "DEMO_Zone_Detection"
+      ]
+    }
+  ],
+  "qa_report": {
+    "total_views": 8,
+    "total_drafting_views": 4,
+    "total_sheets": 8,
+    "total_schedules": 3,
+    "ready_for_next_agent": true
+  },
+  "warnings": [
+    "Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers.",
+    "Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer."
+  ]
+}

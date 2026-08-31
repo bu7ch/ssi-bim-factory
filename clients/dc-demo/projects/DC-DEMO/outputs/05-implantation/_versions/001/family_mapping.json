@@ -1,0 +1,25 @@
+{
+  "agent": "Agent 5 - Implantation automatique",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 3 et 4 disponible",
+  "required_inputs": [
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true",
+    "Agent 4 risk_analysis[] avec tous les champs to_validate: false",
+    "Liste des familles Revit SSI chargées dans le projet"
+  ],
+  "placement_specifications": [],
+  "family_mapping": {},
+  "warnings": [
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'associer les équipements aux zones.",
+    "Sortie Agent 4 bloquée (dépend des Agents 2 et 3) — impossible de déterminer les équipements à placer.",
+    "Liste des familles Revit non fournie — mapping famille impossible, Dynamo ne pourra pas exécuter.",
+    "CCTP et CCFSSI absents — les règles de placement seront des règles générales SSI marquées 'à valider' une fois l'analyse possible."
+  ],
+  "qa_report": {
+    "total_spaces_processed": 0,
+    "total_equipment_specified": 0,
+    "families_missing_in_project": "N/A",
+    "spaces_with_incomplete_placement": 0,
+    "ready_for_next_agent": false
+  }
+}

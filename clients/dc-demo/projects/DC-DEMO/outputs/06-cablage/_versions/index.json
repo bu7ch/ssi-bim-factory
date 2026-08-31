@@ -1,0 +1,789 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:23:58.355Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode réel — # Agent 6 — Câblage",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T08:25:00.064Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode réel — # Agent 6 — Câblage",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T08:34:58.994Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T09:36:57.152Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T09:36:57.346Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T09:36:57.551Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T10:06:17.597Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T10:06:17.797Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T10:06:19.886Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T10:07:22.784Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T10:07:23.010Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T10:07:25.347Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T12:51:47.137Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T12:51:47.391Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T12:51:49.932Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T13:14:41.683Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T13:14:41.950Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "_agent_response.md",
+      "networks.json",
+      "output_3.json",
+      "output_4.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T13:14:44.690Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T13:17:12.008Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 14,
+    "at": "2026-08-13T13:17:12.275Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T13:17:13.765Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-13T13:23:13.549Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 16,
+    "at": "2026-08-13T13:23:13.845Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T13:23:15.290Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-13T13:24:32.189Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 18,
+    "at": "2026-08-13T13:24:32.476Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T13:24:33.922Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-13T13:43:20.034Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 20,
+    "at": "2026-08-13T13:43:20.342Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "validated_at": "2026-08-13T13:43:21.954Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-13T14:47:35.452Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 22,
+    "at": "2026-08-13T14:47:35.775Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-13T14:47:37.405Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-13T14:48:50.744Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 24,
+    "at": "2026-08-13T14:48:51.080Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-13T14:48:52.786Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 25,
+    "at": "2026-08-13T14:50:47.520Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 26,
+    "at": "2026-08-13T14:50:47.872Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-13T14:50:49.660Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 27,
+    "at": "2026-08-14T08:10:51.951Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 28,
+    "at": "2026-08-14T08:10:52.322Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T08:10:54.192Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 29,
+    "at": "2026-08-14T12:03:02.243Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 30,
+    "at": "2026-08-14T12:03:02.628Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T12:03:04.587Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 31,
+    "at": "2026-08-14T13:01:12.493Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 32,
+    "at": "2026-08-14T13:01:12.897Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T13:01:14.962Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 33,
+    "at": "2026-08-14T13:02:16.966Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 34,
+    "at": "2026-08-14T13:02:17.382Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T13:02:19.517Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 35,
+    "at": "2026-08-14T13:04:38.545Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 36,
+    "at": "2026-08-14T13:04:38.985Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T13:04:41.325Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 37,
+    "at": "2026-08-14T14:51:56.477Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 38,
+    "at": "2026-08-14T14:51:56.946Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-14T14:51:59.856Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 39,
+    "at": "2026-08-17T09:21:09.680Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 40,
+    "at": "2026-08-17T09:21:10.154Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-17T09:21:12.576Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 41,
+    "at": "2026-08-17T09:26:35.041Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 42,
+    "at": "2026-08-17T09:26:35.538Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-17T09:26:38.068Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 43,
+    "at": "2026-08-17T10:29:53.780Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 44,
+    "at": "2026-08-17T10:29:54.302Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-17T10:29:56.939Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 45,
+    "at": "2026-08-17T12:50:23.583Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 46,
+    "at": "2026-08-17T12:50:24.122Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-17T12:50:26.939Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 47,
+    "at": "2026-08-17T15:13:34.634Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-a",
+    "detail": "sous-étape phase-a — mode démonstration — Trois scénarios pour les 52 équipements adressables. S2 (une boucle par bâtiment) est recommandé : il aligne chaque boucle sur une phase du projet, reste très en dessous de la limite constructeur de 2",
+    "files": [
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 48,
+    "at": "2026-08-17T15:13:35.188Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": "phase-b",
+    "detail": "sous-étape phase-b — scénario S2 — mode démonstration — Spécification complète du scénario retenu. 52 équipements adressables répartis sur 2 boucles (35 sur DT01, 17 sur FOH), 680 m de câble CR1 estimés. Aucun équipement non câblé, aucune boucle ne mélange",
+    "files": [
+      "networks.json",
+      "topology_scenarios.json"
+    ],
+    "blobs": {
+      "networks.json": "ea995b851e8c545e0b3552fb564794ce8a34869e6fec56eb4ae1e5d47d188033",
+      "topology_scenarios.json": "49c310cf1d4b787738e007f36e0059172b179175613575156b0b05c82c2f5707"
+    },
+    "validated_at": "2026-08-17T15:13:38.008Z",
+    "validated_by": "projeteur"
+  }
+]

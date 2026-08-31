@@ -1,0 +1,32 @@
+{
+  "version": 27,
+  "points": [
+    {
+      "id": "7f855751",
+      "statement": "Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à 6 et changerait le câblage de mise en sécurité.",
+      "source": "zones.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:28.462Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "db140dc7",
+      "statement": "Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les fiches d'exploitation.",
+      "source": "zones.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:28.871Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "9095b9d8",
+      "statement": "Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7).",
+      "source": "zones.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:29.280Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

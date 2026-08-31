@@ -1,0 +1,13 @@
+{
+  "family_mapping": {
+    "smoke_detector_optical": "DEMO_SSI_Detection_Optique_Adressable",
+    "heat_detector": "DEMO_SSI_Detection_Thermique_Adressable",
+    "aspiration_network": "DEMO_SSI_Detection_Aspiration",
+    "aspiration_sampling_point": "DEMO_SSI_Aspiration_PointEchantillonnage",
+    "manual_call_point": "DEMO_SSI_DM_Adressable",
+    "action_indicator": "DEMO_SSI_IA_Adressable",
+    "extinction_nozzle": "DEMO_SSI_Extinction_Buse",
+    "extinction_reservoir": "DEMO_SSI_Extinction_Reservoir"
+  },
+  "source": "Liste des familles chargées dans la maquette de démonstration"
+}

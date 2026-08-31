@@ -1,0 +1,32 @@
+{
+  "version": 24,
+  "points": [
+    {
+      "id": "6bc3910d",
+      "statement": "Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10.",
+      "source": "placement_specifications.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:32.983Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "05c9c48d",
+      "statement": "CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4.",
+      "source": "placement_specifications.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:33.374Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "2e2a0c7a",
+      "statement": "SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo.",
+      "source": "placement_specifications.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:33.767Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

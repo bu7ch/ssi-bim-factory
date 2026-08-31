@@ -1,0 +1,61 @@
+{
+  "project_tree": [
+    {
+      "discipline": "SSI",
+      "theme": "Zoning",
+      "level": "00",
+      "path": "SSI/Zoning/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "Zoning",
+      "level": "01",
+      "path": "SSI/Zoning/01"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "SDI",
+      "level": "00",
+      "path": "SSI/SDI/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "SDI",
+      "level": "01",
+      "path": "SSI/SDI/01"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "SMSI",
+      "level": "00",
+      "path": "SSI/SMSI/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "Extinction",
+      "level": "00",
+      "path": "SSI/Extinction/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "Aspiration",
+      "level": "00",
+      "path": "SSI/Aspiration/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "Cablage",
+      "level": "00",
+      "path": "SSI/Cablage/00"
+    },
+    {
+      "discipline": "SSI",
+      "theme": "Synoptiques",
+      "level": "ZZ",
+      "path": "SSI/Synoptiques"
+    }
+  ],
+  "warnings": [
+    "Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12)."
+  ]
+}

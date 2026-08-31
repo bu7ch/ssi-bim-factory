@@ -1,0 +1,32 @@
+{
+  "trace": [
+    "smoke_detector_optical : 20 × 0.35 mA = 7 mA (veille) | 20 × 6.5 mA = 130 mA (alarme)",
+    "heat_detector : 4 × 0.35 mA = 1.4 mA (veille) | 4 × 6.5 mA = 26 mA (alarme)",
+    "manual_call_point : 16 × 0.2 mA = 3.2 mA (veille) | 16 × 2.5 mA = 40 mA (alarme)",
+    "action_indicator : 10 × 0.15 mA = 1.5 mA (veille) | 10 × 12 mA = 120 mA (alarme)",
+    "aspiration_network : 2 × 320 mA = 640 mA (veille) | 2 × 450 mA = 900 mA (alarme)",
+    "extinction_nozzle : 12 × 0 mA = 0 mA (veille) | 12 × 0 mA = 0 mA (alarme)",
+    "Total veille brut : 653.1 mA — total alarme brut : 1216 mA",
+    "Coefficient de sécurité 1.25 → veille 816.38 mA, alarme 1520 mA",
+    "Capacité requise = ((653.1 mA × 12 h) + (1216 mA × 0.0833 h)) × 1.25 = 9.923 Ah",
+    "Modèle retenu : AES-DEMO-12 (12 Ah), premier du catalogue ≥ 9.923 Ah"
+  ],
+  "validation": [
+    {
+      "check": "sum_of_subtotals_equals_total",
+      "passed": true,
+      "detail": "Somme des sous-totaux veille = 653.1 mA, total déclaré = 653.1 mA"
+    },
+    {
+      "check": "safety_coefficient_applied_consistently",
+      "passed": true,
+      "detail": "Coefficient 1.25 appliqué aux deux totaux"
+    },
+    {
+      "check": "all_currents_sourced",
+      "passed": true,
+      "detail": "Chaque consommation unitaire porte sa source (fiche technique + version)"
+    }
+  ],
+  "errors": []
+}

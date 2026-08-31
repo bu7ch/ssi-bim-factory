@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Système de jetons — vocabulaire d'un équipement de contrôle et de
+   signalisation (ECS).
+
+   L'armoire : gris RAL 7035, la finition standard des coffrets de sécurité
+   incendie. Les voyants : le vocabulaire d'état du métier — veille,
+   dérangement, alarme. La couleur n'est portée que par les voyants ; tout le
+   reste est de la tôle et de la gravure.
+
+   Tailwind 4 se configure dans le CSS. Pas de tailwind.config.ts.
+   ───────────────────────────────────────────────────────────────────────── */
+
+@theme {
+  --font-display: var(--font-display-src), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans-src), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-src), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Tôle : RAL 7035, gris clair légèrement vert */
+  --color-tole-50: #f5f6f3;
+  --color-tole-100: #eaece7;
+  --color-tole-200: #d9ddd5;
+  --color-tole-300: #c1c6bd;
+  --color-tole-400: #a2a89e;
+  --color-tole-500: #848b81;
+  --color-tole-600: #666c64;
+  --color-tole-700: #4a4f48;
+  --color-tole-800: #2f332e;
+  --color-tole-900: #21241f;
+  --color-tole-950: #15170f;
+
+  /* Voyants — la seule couleur de l'interface */
+  --color-veille: #2f6b4f;
+  --color-derangement: #c8811a;
+  --color-alarme: #a82520;
+  --color-essai: #2b6c8f;
+
+  /* Variantes assombries, pour le texte porté sur la tôle */
+  --color-veille-ink: #1e4a35;
+  --color-derangement-ink: #7d5210;
+  --color-alarme-ink: #7d1a16;
+  --color-essai-ink: #1d4a63;
+}
+
+:root {
+  --plaque: var(--color-tole-50);
+  --coffret: var(--color-tole-100);
+  --gravure: var(--color-tole-950);
+  --gravure-faible: var(--color-tole-600);
+  --arete: var(--color-tole-300);
+  --eteint: var(--color-tole-300);
+  --lueur: 0 0 0 3px color-mix(in oklab, currentColor 16%, transparent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* De nuit, l'armoire est en anthracite RAL 7016 et les voyants prennent
+       le dessus : c'est le même objet, éclairé autrement. */
+    --plaque: #262a26;
+    --coffret: #1b1e1b;
+    --gravure: var(--color-tole-100);
+    --gravure-faible: var(--color-tole-400);
+    --arete: #3a3f39;
+    --eteint: #454b44;
+    --lueur: 0 0 0 3px color-mix(in oklab, currentColor 24%, transparent),
+      0 0 12px color-mix(in oklab, currentColor 45%, transparent);
+  }
+}
+
+body {
+  background: var(--coffret);
+  color: var(--gravure);
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
+}
+
+/* ── Primitives de l'armoire ───────────────────────────────────────────── */
+
+/* Une plaque vissée sur le coffret. */
+.plaque {
+  background: var(--plaque);
+  border: 1px solid var(--arete);
+}
+
+.arete {
+  border-color: var(--arete);
+}
+
+.faible {
+  color: var(--gravure-faible);
+}
+
+/* Fenêtre de saisie : creusée dans la plaque au lieu d'être posée dessus.
+   Le projeteur y rédige des consignes qui mêlent la prose et les références
+   du projet (ZD-02, L01-011, EQ-SP-00-105-IA-1) — elle est réglée pour se
+   relire et se corriger, pas pour tenir dans le moins de place possible. */
+.saisie {
+  background: var(--coffret);
+  border: 1px solid var(--arete);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.09);
+  color: var(--gravure);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.saisie::placeholder {
+  color: var(--gravure-faible);
+}
+
+.saisie:focus-visible {
+  border-color: var(--color-essai);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-essai) 22%, transparent);
+  outline: none;
+}
+
+/* À l'impression, l'armoire disparaît : reste le document. Le dossier de
+   traçabilité accompagne un livrable signé, il se lit sur papier. */
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .plaque {
+    background: transparent;
+    border: 0;
+    break-inside: avoid;
+  }
+
+  .arete {
+    border-color: #bbb;
+  }
+
+  .faible {
+    color: #444;
+  }
+
+  .voyant {
+    box-shadow: none;
+  }
+
+  nav,
+  header nav,
+  footer {
+    display: none;
+  }
+}
+
+/* Étiquette gravée : capitales condensées, interlettrage ouvert. */
+.gravure {
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+/* Voyant. La couleur vient de `color` sur l'élément, la lueur en découle. */
+.voyant {
+  width: 0.6875rem;
+  height: 0.6875rem;
+  border-radius: 9999px;
+  background: currentColor;
+  box-shadow: var(--lueur);
+}
+
+.voyant-eteint {
+  background: var(--eteint);
+  box-shadow: none;
+}
+
+/* Le rail de boucle qui relie les voies du tableau. */
+.rail::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--arete);
+  transform: translateX(-50%);
+}
+
+.rail-haut::before {
+  top: 50%;
+}
+
+.rail-bas::before {
+  bottom: 50%;
+}
+
+/* Mise sous tension : les voyants s'allument voie après voie. */
+@keyframes allumage {
+  from {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.allumage {
+  animation: allumage 320ms cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .allumage {
+    animation: none;
+  }
+  * {
+    transition-duration: 1ms !important;
+  }
+}
+
+/* Focus clavier visible sur la tôle comme sur l'anthracite. */
+:where(a, button, select, textarea, input, summary):focus-visible {
+  outline: 2px solid var(--color-essai);
+  outline-offset: 2px;
+}

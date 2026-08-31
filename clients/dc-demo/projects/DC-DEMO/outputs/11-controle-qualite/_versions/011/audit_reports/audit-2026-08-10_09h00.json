@@ -1,0 +1,247 @@
+{
+  "audit_metadata": {
+    "project": "DC-DEMO",
+    "audit_date": "2026-08-10",
+    "audit_scope": "full_project",
+    "revit_export_snapshot_date": "2026-08-10T09:00:00Z",
+    "agents_versions": {
+      "Agent1": "1.0",
+      "Agent2": "1.0",
+      "Agent3": "1.0",
+      "Agent4": "1.0",
+      "Agent5": "1.0",
+      "Agent6": "1.0",
+      "Agent7": "1.0",
+      "Agent8": "1.0",
+      "Agent9": "1.0",
+      "Agent10": "1.0"
+    }
+  },
+  "checks": [
+    {
+      "check_id": "C-PARAMS-01",
+      "category": "parameter_consistency",
+      "description": "Chaque équipement porte ses paramètres partagés requis (adresse, boucle, zone, phase)",
+      "status": "passed",
+      "affected_count": 0,
+      "affected_ids": []
+    },
+    {
+      "check_id": "C-ADDRESS-01",
+      "category": "unaddressed_equipment",
+      "description": "Chaque équipement adressable a une adresse valide",
+      "status": "passed",
+      "affected_count": 0,
+      "affected_ids": []
+    },
+    {
+      "check_id": "C-ZONING-01",
+      "category": "unzoned_equipment",
+      "description": "Chaque équipement adressable appartient à au moins une zone de détection",
+      "status": "passed",
+      "affected_count": 0
+    },
+    {
+      "check_id": "C-WIRING-01",
+      "category": "unwired_equipment",
+      "description": "Chaque équipement adressable appartient à une boucle atteignable depuis l'ECS",
+      "status": "passed",
+      "affected_count": 0
+    },
+    {
+      "check_id": "C-DOUBLONS-01",
+      "category": "duplicates",
+      "description": "Aucune adresse en double dans le projet",
+      "status": "passed",
+      "affected_count": 0
+    },
+    {
+      "check_id": "C-FAMILIES-01",
+      "category": "incorrect_families",
+      "description": "Les familles Revit utilisées correspondent au mapping de l'Agent 5",
+      "status": "passed",
+      "affected_count": 0
+    },
+    {
+      "check_id": "C-TRIANGLE-01",
+      "category": "central_control_triangular",
+      "description": "Quantitatif plans == analyse de risques == synoptiques (§14 du cahier des charges)",
+      "status": "failed",
+      "severity": "blocking",
+      "affected_count": 1,
+      "detailed_comparison": {
+        "by_type_and_building": [
+          {
+            "equipment_type": "action_indicator",
+            "building": "DT01",
+            "quantity_plans_agent8": 8,
+            "quantity_risk_analysis_agent4": 8,
+            "quantity_synoptics_agent9": 7,
+            "match": false,
+            "delta": {
+              "missing_in_synoptics": [
+                "EQ-SP-00-105-IA-1"
+              ]
+            },
+            "correction_pointer": {
+              "agent": "Agent9",
+              "action": "EQ-SP-00-105-IA-1 figure dans les plans et l'analyse de risques mais pas dans le synoptique SDI. Vérifier que l'équipement porte bien ses paramètres partagés, puis régénérer le synoptique."
+            }
+          },
+          {
+            "equipment_type": "action_indicator",
+            "building": "FOH",
+            "quantity_plans_agent8": 2,
+            "quantity_risk_analysis_agent4": 2,
+            "quantity_synoptics_agent9": 2,
+            "match": true
+          },
+          {
+            "equipment_type": "aspiration_network",
+            "building": "DT01",
+            "quantity_plans_agent8": 2,
+            "quantity_risk_analysis_agent4": 2,
+            "quantity_synoptics_agent9": 2,
+            "match": true
+          },
+          {
+            "equipment_type": "extinction_nozzle",
+            "building": "DT01",
+            "quantity_plans_agent8": 12,
+            "quantity_risk_analysis_agent4": 12,
+            "quantity_synoptics_agent9": 12,
+            "match": true
+          },
+          {
+            "equipment_type": "heat_detector",
+            "building": "DT01",
+            "quantity_plans_agent8": 4,
+            "quantity_risk_analysis_agent4": 4,
+            "quantity_synoptics_agent9": 4,
+            "match": true
+          },
+          {
+            "equipment_type": "manual_call_point",
+            "building": "DT01",
+            "quantity_plans_agent8": 11,
+            "quantity_risk_analysis_agent4": 11,
+            "quantity_synoptics_agent9": 11,
+            "match": true
+          },
+          {
+            "equipment_type": "manual_call_point",
+            "building": "FOH",
+            "quantity_plans_agent8": 5,
+            "quantity_risk_analysis_agent4": 5,
+            "quantity_synoptics_agent9": 5,
+            "match": true
+          },
+          {
+            "equipment_type": "smoke_detector_optical",
+            "building": "DT01",
+            "quantity_plans_agent8": 10,
+            "quantity_risk_analysis_agent4": 10,
+            "quantity_synoptics_agent9": 10,
+            "match": true
+          },
+          {
+            "equipment_type": "smoke_detector_optical",
+            "building": "FOH",
+            "quantity_plans_agent8": 10,
+            "quantity_risk_analysis_agent4": 10,
+            "quantity_synoptics_agent9": 10,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "C-COLLISIONS-01",
+      "category": "graphical_conflicts",
+      "description": "Collisions entre équipements SSI et autres lots MEP",
+      "status": "failed",
+      "severity": "non_blocking",
+      "affected_count": 1,
+      "affected_ids": [
+        "EQ-SP-01-202-DT-1"
+      ],
+      "correction_pointer": {
+        "agent": "Agent5",
+        "action": "Le détecteur thermique EQ-SP-01-202-DT-1 est à moins de 30 cm d'une gaine de soufflage CTA. Durcir la contrainte distance_from_air_supply_m dans les règles de placement, puis régénérer."
+      }
+    },
+    {
+      "check_id": "C-REVIT-SYNC-01",
+      "category": "revit_data_sync",
+      "description": "Les paramètres partagés en base Revit correspondent aux sorties JSON des agents",
+      "status": "passed",
+      "affected_count": 0,
+      "note": "Export de contrôle Revit simulé pour la démonstration : aucun écart injecté."
+    },
+    {
+      "check_id": "C-INHERITED-01",
+      "category": "inherited_warnings",
+      "description": "Warnings hérités des agents amont, non bloquants mais à traiter avant livraison",
+      "status": "failed",
+      "severity": "non_blocking",
+      "affected_count": 4,
+      "affected_ids": [
+        "Agent1 : numéros de feuille en XXXXX, codification SSI non tranchée",
+        "Agent3 : agent d'extinction non figé",
+        "Agent4 : SP-00-107 activité non précisée (confidence low)",
+        "Agent7 : charge des têtes d'aspiration à confirmer auprès du constructeur"
+      ],
+      "correction_pointer": {
+        "agent": "Projeteur",
+        "action": "Arbitrer ces quatre points avec le BIM Manager et le constructeur avant diffusion au client."
+      }
+    }
+  ],
+  "summary": {
+    "total_checks_executed": 9,
+    "checks_passed": 6,
+    "checks_failed_blocking": 1,
+    "checks_failed_non_blocking": 2,
+    "central_triangular_check": {
+      "status": "failed",
+      "total_equipment_delta": 1,
+      "delta_type": "1 action_indicator manquant dans le synoptique SDI"
+    },
+    "delivery_readiness": "NOT_READY",
+    "delivery_readiness_reason": "Le contrôle triangulaire central détecte un écart d'un équipement entre les plans et les synoptiques. Correction requise avant livraison client."
+  },
+  "correction_plan": {
+    "priority_1_blocking": [
+      {
+        "step": 1,
+        "action": "Régénérer le synoptique SDI après vérification des paramètres partagés de EQ-SP-00-105-IA-1 (indicateur d'action du local télécom SP-00-105).",
+        "responsible_agent": "Agent9",
+        "estimated_effort": "low"
+      },
+      {
+        "step": 2,
+        "action": "Relancer l'audit pour confirmer que le contrôle triangulaire passe sur les trois sources.",
+        "responsible_agent": "Agent11",
+        "estimated_effort": "low"
+      }
+    ],
+    "priority_2_non_blocking": [
+      {
+        "step": 3,
+        "action": "Traiter la collision du détecteur thermique du local CTA (distance minimale aux soufflages).",
+        "responsible_agent": "Agent5",
+        "estimated_effort": "low"
+      },
+      {
+        "step": 4,
+        "action": "Arbitrer les 4 warnings hérités des agents amont avec le BIM Manager et le constructeur.",
+        "responsible_agent": "Projeteur",
+        "estimated_effort": "medium"
+      }
+    ]
+  },
+  "warnings": [
+    "L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette.",
+    "Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici."
+  ]
+}

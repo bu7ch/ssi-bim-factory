@@ -1,0 +1,35 @@
+{
+  "cable_trays": [
+    {
+      "id": "CDC-DT01-N00-01",
+      "level": "00",
+      "building": "DT01",
+      "type": "courants_faibles",
+      "width_mm": 300,
+      "estimated_fill_ratio": 0.25,
+      "connections": [
+        "CDC-DT01-N00-02",
+        "DERIV-SP-00-101"
+      ],
+      "start_point": {
+        "x": 0,
+        "y": 0,
+        "z": 3.2
+      },
+      "end_point": {
+        "x": 15,
+        "y": 0,
+        "z": 3.2
+      }
+    }
+  ],
+  "derivations": [
+    {
+      "id": "DERIV-SP-00-101",
+      "space_id": "SP-00-101",
+      "connects_to": [
+        "CDC-DT01-N00-01"
+      ]
+    }
+  ]
+}

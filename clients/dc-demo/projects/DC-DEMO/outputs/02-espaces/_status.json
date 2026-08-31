@@ -1,0 +1,759 @@
+{
+  "agent": "agent2-creation-espaces",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:26.562Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:27.667Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "spaces.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:42:00.594Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a"
+    },
+    {
+      "at": "2026-08-10T15:42:08.176Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:11:48.511Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode réel — # Résumé de l'analyse — Agent 2 (Création des espaces)"
+    },
+    {
+      "at": "2026-08-12T14:22:40.539Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:21:27.483Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:03.264Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Résumé de l'analyse"
+    },
+    {
+      "at": "2026-08-13T08:34:03.418Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:54.898Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a"
+    },
+    {
+      "at": "2026-08-13T09:36:55.131Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:13.553Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:13.720Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T10:06:13.895Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:06:14.072Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-001' (Salle serveurs A) : champ raised_floor déduit à true car le nom contient 'Salle serveurs' — à confirmer avec les données architecturales rée »"
+    },
+    {
+      "at": "2026-08-13T10:06:14.246Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-002' (Salle serveurs B) : champ gas_extinction_zone déduit à true selon fiche projet (2 salles serveurs sous extinction gaz) — agent extincteur no »"
+    },
+    {
+      "at": "2026-08-13T10:06:14.423Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:18.462Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:18.652Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T10:07:18.840Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T10:07:19.031Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-001' (Salle serveurs A) : champ raised_floor déduit à true car le nom contient 'Salle serveurs' — à confirmer avec les données architecturales rée »"
+    },
+    {
+      "at": "2026-08-13T10:07:19.220Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-002' (Salle serveurs B) : champ gas_extinction_zone déduit à true selon fiche projet (2 salles serveurs sous extinction gaz) — agent extincteur no »"
+    },
+    {
+      "at": "2026-08-13T10:07:19.410Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:42.593Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:42.797Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T12:51:43.004Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T12:51:43.205Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-001' (Salle serveurs A) : champ raised_floor déduit à true car le nom contient 'Salle serveurs' — à confirmer avec les données architecturales rée »"
+    },
+    {
+      "at": "2026-08-13T12:51:43.414Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-002' (Salle serveurs B) : champ gas_extinction_zone déduit à true selon fiche projet (2 salles serveurs sous extinction gaz) — agent extincteur no »"
+    },
+    {
+      "at": "2026-08-13T12:51:43.632Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:37.046Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:37.244Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T13:14:37.445Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:14:37.652Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-001' (Salle serveurs A) : champ raised_floor déduit à true car le nom contient 'Salle serveurs' — à confirmer avec les données architecturales rée »"
+    },
+    {
+      "at": "2026-08-13T13:14:37.858Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Espace 'SP-00-002' (Salle serveurs B) : champ gas_extinction_zone déduit à true selon fiche projet (2 salles serveurs sous extinction gaz) — agent extincteur no »"
+    },
+    {
+      "at": "2026-08-13T13:14:38.067Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:06.368Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:08.027Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:08.221Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T13:17:08.405Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:17:08.637Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:07.370Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:09.190Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:09.388Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T13:23:09.590Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:23:09.792Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:26.074Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:27.891Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:28.090Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T13:24:28.288Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:24:28.490Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:09.677Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:12.292Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:12.562Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T13:43:12.824Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T13:43:13.099Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:27.869Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:30.151Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:30.394Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T14:47:30.662Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:47:31.016Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:43.656Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:45.748Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:45.972Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T14:48:46.199Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:48:46.431Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:40.046Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:42.242Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:42.481Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-13T14:50:42.722Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-13T14:50:42.968Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:44.239Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:46.515Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:46.764Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T08:10:47.011Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T08:10:47.259Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:54.066Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:02:56.471Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:02:56.727Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T12:02:56.987Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T12:02:57.253Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:03.954Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:06.484Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:06.752Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T13:01:07.025Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:01:07.299Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:08.184Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:10.761Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:11.036Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T13:02:11.315Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:02:11.591Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:28.771Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:31.459Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:31.779Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T13:04:32.112Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T13:04:32.406Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:46.428Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:49.721Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:50.033Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-14T14:51:50.329Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-14T14:51:50.625Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:24.168Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:59.764Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:02.716Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:03.029Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-17T09:21:03.341Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:21:03.653Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:24.661Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:27.776Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:28.107Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-17T09:26:28.429Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T09:26:28.760Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:42.885Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:46.139Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:46.498Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-17T10:29:46.831Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T10:29:47.165Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:12.424Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:15.758Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:16.103Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-17T12:50:16.450Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T12:50:16.796Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:23.121Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:26.562Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:26.929Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : aucune donnée de faux-plafond dans la maquette — usable_height_m et ceiling_type laissés à null. »"
+    },
+    {
+      "at": "2026-08-17T15:13:27.296Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le phasage DEMO.01 / DEMO.02 est déduit du bâtiment selon la règle fournie dans project.md — à confirmer par le projeteur. »"
+    },
+    {
+      "at": "2026-08-17T15:13:27.667Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

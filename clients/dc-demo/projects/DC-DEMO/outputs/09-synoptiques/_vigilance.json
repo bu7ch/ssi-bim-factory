@@ -1,0 +1,32 @@
+{
+  "version": 24,
+  "points": [
+    {
+      "id": "432e5345",
+      "statement": "Symbole SYM_DAS_ASCENSEUR absent de la bibliothèque de détail 2D : symbole générique utilisé, à valider par le projeteur.",
+      "source": "synoptics.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:46.795Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "55718148",
+      "statement": "Localisation de la centrale d'extinction non renseignée : nœud racine positionné sans indication de local.",
+      "source": "synoptics.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:47.213Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "38136982",
+      "statement": "Le tracé fin des tubes d'aspiration n'est pas représenté : il relève du dimensionnement ASPIRE (Agent 10).",
+      "source": "synoptics.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:47.636Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

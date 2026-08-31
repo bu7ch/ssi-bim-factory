@@ -1,0 +1,71 @@
+{
+  "quantitatives": [
+    {
+      "scope": "project_total",
+      "selector": {},
+      "by_type": {
+        "aspiration_network": 2,
+        "manual_call_point": 16,
+        "action_indicator": 10,
+        "extinction_nozzle": 12,
+        "smoke_detector_optical": 20,
+        "heat_detector": 4
+      },
+      "by_building": {
+        "DT01": 47,
+        "FOH": 17
+      },
+      "by_phase": {
+        "DEMO.01": 47,
+        "DEMO.02": 17
+      },
+      "total_equipment": 64
+    }
+  ],
+  "warnings": [
+    "Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts.",
+    "Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones.",
+    "Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI vide signale une implantation incomplète en Agent 5."
+  ],
+  "qa_report": {
+    "total_sheets_expected_from_deliverables_list": 8,
+    "ready_for_next_agent": true,
+    "total_sheets_populated": 8,
+    "total_schedules_populated": 2,
+    "total_codification_tables": 1,
+    "cross_check_quantities_with_agent5": "match",
+    "computed_by": "script de composition aval (platform/src/lib/deliverables.ts)",
+    "computed_at": "2026-08-17T10:30:02.502Z"
+  },
+  "downstream_script_results": {
+    "trace": [
+      "Inventaire : 35 lot(s) déclaré(s) par l'Agent 5, 52 équipement(s) identifié(s) par l'Agent 7.",
+      "Inventaire reconstitué : 52 équipement(s) identifié(s) unitairement, 12 en lot non identifié (extinction_nozzle).",
+      "Quantitatif project_total : 64 équipement(s).",
+      "Tableau CODIF-SSI-DEMO : 64 équipement(s) sur 54 ligne(s), dont 12 sans repère unitaire en amont."
+    ],
+    "validation": [
+      {
+        "check": "quantitative_totals_match_inventory",
+        "passed": true,
+        "detail": "Les trois ventilations d'un quantitatif somment à son total"
+      },
+      {
+        "check": "codification_covers_inventory",
+        "passed": true,
+        "detail": "Inventaire : 64 équipement(s) ; tableaux : CODIF-SSI-DEMO=64"
+      },
+      {
+        "check": "addressed_equipment_reconciled",
+        "passed": true,
+        "detail": "52 équipement(s) adressé(s) rattaché(s) à une quantité de l'Agent 5"
+      },
+      {
+        "check": "all_equipment_located",
+        "passed": true,
+        "detail": "Chaque équipement porte son bâtiment et son niveau, depuis le zonage de l'Agent 3"
+      }
+    ],
+    "errors": []
+  }
+}

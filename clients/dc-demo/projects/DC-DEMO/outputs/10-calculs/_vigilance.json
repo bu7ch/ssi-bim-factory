@@ -1,0 +1,32 @@
+{
+  "version": 47,
+  "points": [
+    {
+      "id": "2f47a002",
+      "statement": "Coefficient de sécurité fixé à 1,25 par règle projet, le CCTP n'imposant pas de valeur. — Un coefficient de 1,3 porterait la capacité requise au-dessus de 10 Ah et pourrait changer le modèle d'AES retenu.",
+      "source": "power_balance_smsi.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:49.711Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "a18e23bf",
+      "statement": "Autonomie de veille retenue à 12 h selon NF S 61-940, le CCTP ne la précisant pas. — Une exigence à 24 h doublerait la part veille de la capacité et imposerait l'AES de rang supérieur.",
+      "source": "aes_dimensioning.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:50.275Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "4f4e4ce0",
+      "statement": "Température du local AES non vérifiée : au-delà de 25 °C, la capacité batterie se dégrade et le dimensionnement est à reprendre.",
+      "source": "aes_dimensioning.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:50.854Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

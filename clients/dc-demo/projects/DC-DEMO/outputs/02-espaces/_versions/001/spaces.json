@@ -1,0 +1,36 @@
+{
+  "ready_for_next_agent": false,
+  "blocking_issue": "MAQUETTE ARCHITECTURALE ABSENTE — Aucune donnée de pièces (Rooms) disponible pour créer les espaces MEP.",
+  "spaces": [],
+  "excluded_rooms": [],
+  "qa_report": {
+    "total_spaces": 0,
+    "warnings_blocking": 1,
+    "warnings_non_blocking": 0,
+    "checks": [
+      {
+        "check": "architectural_rooms_present",
+        "passed": false,
+        "message": "Aucune pièce architecturale fournie en entrée"
+      }
+    ]
+  },
+  "warnings": [
+    "BLOQUANT : Aucune maquette architecturale (Revit/IFC) n'a été fournie. L'Agent 2 ne peut pas créer d'espaces sans géométrie de pièces source.",
+    "Veuillez fournir un export des pièces architecturales contenant au minimum : numéro de pièce, nom de pièce, niveau, surface, hauteur."
+  ],
+  "expected_input_format": {
+    "description": "Format attendu pour les données de pièces architecturales",
+    "example": [
+      {
+        "room_number": "001",
+        "room_name": "Salle serveurs A",
+        "level": "00",
+        "building": "DT01",
+        "surface_m2": 245.5,
+        "height_m": 4.2,
+        "ceiling_data": "faux-plafond à 3.6m (optionnel)"
+      }
+    ]
+  }
+}

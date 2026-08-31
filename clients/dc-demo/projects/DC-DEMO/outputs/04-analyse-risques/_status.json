@@ -1,0 +1,975 @@
+{
+  "agent": "agent4-analyse-risques",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:30.096Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:32.192Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "risk_analysis.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:43:05.808Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP"
+    },
+    {
+      "at": "2026-08-10T15:43:10.777Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:21:51.436Z",
+      "action": "invalidated",
+      "by": "projeteur",
+      "detail": "Validation retirée — les agents aval sont rebloqués"
+    },
+    {
+      "at": "2026-08-12T14:22:44.570Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:22:17.623Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 4 — Analyse de risques"
+    },
+    {
+      "at": "2026-08-13T08:22:17.767Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:56.622Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:56.107Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP"
+    },
+    {
+      "at": "2026-08-13T09:36:56.346Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:15.622Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:15.792Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T10:06:15.958Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T10:06:16.132Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T10:06:16.310Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T10:06:16.489Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:20.670Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:20.854Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T10:07:21.040Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T10:07:21.235Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T10:07:21.431Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T10:07:21.626Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:44.929Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:45.122Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T12:51:45.317Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T12:51:45.514Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T12:51:45.718Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T12:51:45.916Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:39.396Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:39.596Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T13:14:39.826Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T13:14:40.031Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T13:14:40.232Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T13:14:40.439Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:05.986Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:09.873Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:10.060Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T13:17:10.246Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T13:17:10.435Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T13:17:10.626Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T13:17:10.822Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:06.943Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:11.207Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:11.432Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T13:23:11.650Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T13:23:11.855Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T13:23:12.063Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T13:23:12.276Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:25.664Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:29.864Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:30.073Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T13:24:30.280Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T13:24:30.491Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T13:24:30.704Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T13:24:30.917Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:09.236Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:15.066Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:15.288Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T13:43:15.511Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T13:43:15.738Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T13:43:15.965Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T13:43:16.197Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:27.198Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:32.561Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:32.791Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T14:47:33.027Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T14:47:33.265Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T14:47:33.502Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T14:47:33.739Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:43.171Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:47.952Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:48.198Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T14:48:48.444Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T14:48:48.698Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T14:48:49.018Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T14:48:49.271Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:39.541Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:44.562Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:44.821Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-13T14:50:45.080Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-13T14:50:45.340Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-13T14:50:45.690Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-13T14:50:45.962Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:43.714Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:48.902Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:49.176Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T08:10:49.445Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T08:10:49.720Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T08:10:50.064Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T08:10:50.340Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:53.517Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:02:58.994Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:02:59.284Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T12:02:59.672Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T12:02:59.963Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T12:03:00.253Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T12:03:00.543Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:03.375Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:09.106Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:09.404Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T13:01:09.716Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T13:01:10.092Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T13:01:10.401Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T13:01:10.706Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:07.535Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:13.453Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:13.770Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T13:02:14.085Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T13:02:14.399Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T13:02:14.728Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T13:02:15.135Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:28.151Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:34.656Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:35.006Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T13:04:35.375Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T13:04:35.720Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T13:04:36.082Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T13:04:36.428Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:45.794Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:52.620Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:52.957Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-14T14:51:53.290Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-14T14:51:53.633Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-14T14:51:53.969Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-14T14:51:54.310Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:23.512Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:59.111Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:05.767Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:06.128Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-17T09:21:06.483Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-17T09:21:06.842Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-17T09:21:07.203Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-17T09:21:07.566Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:23.948Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:30.955Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:31.327Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-17T09:26:31.708Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-17T09:26:32.084Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-17T09:26:32.467Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-17T09:26:32.845Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:42.137Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:49.482Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:49.888Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-17T10:29:50.270Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-17T10:29:50.665Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-17T10:29:51.072Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-17T10:29:51.466Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:11.661Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:19.157Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:19.564Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-17T12:50:19.964Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-17T12:50:20.363Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-17T12:50:20.788Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-17T12:50:21.193Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:22.353Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:30.096Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — 12 fiches d'analyse produites, une par espace validé. 9 avec confidence: high, 2 medium (locaux TGBT et CTA — arbitrage thermique/optique), 1 low (local de stockage, activité non précisée). Aucun CCTP — 4 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:30.512Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP et CCFSSI non fournis : toutes les propositions sont marquées to_validate: true et fondées sur les règles générales. »"
+    },
+    {
+      "at": "2026-08-17T15:13:30.932Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 (Local de stockage) : activité non précisée, confidence: low. La nature des matières stockées peut changer la technologie de détection. »"
+    },
+    {
+      "at": "2026-08-17T15:13:31.355Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-103 (Local onduleurs) : une détection gaz complémentaire pourrait être requise selon la technologie des batteries — information absente des entrées. »"
+    },
+    {
+      "at": "2026-08-17T15:13:31.770Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Classification ERP du bâtiment FOH non renseignée : les exigences applicables à l'accueil pourraient être plus strictes. »"
+    },
+    {
+      "at": "2026-08-17T15:13:32.192Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 4 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

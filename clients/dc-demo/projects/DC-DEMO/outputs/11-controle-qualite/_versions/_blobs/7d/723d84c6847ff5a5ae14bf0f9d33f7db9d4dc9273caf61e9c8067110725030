@@ -1,0 +1,182 @@
+{
+  "checks": [
+    {
+      "check_id": "C-ADDRESS-01",
+      "category": "unaddressed_equipment",
+      "description": "Chaque équipement adressable a une adresse valide",
+      "status": "passed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": []
+    },
+    {
+      "check_id": "C-ZONING-01",
+      "category": "unzoned_equipment",
+      "description": "Chaque équipement adressable appartient à une zone de détection connue",
+      "status": "passed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": []
+    },
+    {
+      "check_id": "C-WIRING-01",
+      "category": "unwired_equipment",
+      "description": "Chaque équipement adressable appartient à une boucle de l'Agent 6",
+      "status": "passed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "detail": "52 équipement(s) câblé(s) déclaré(s) par l'Agent 6"
+    },
+    {
+      "check_id": "C-DOUBLONS-01",
+      "category": "duplicates",
+      "description": "Aucune adresse en double dans le projet",
+      "status": "passed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "detail": "52 adresse(s) distincte(s)"
+    },
+    {
+      "check_id": "C-FAMILIES-01",
+      "category": "incorrect_families",
+      "description": "Les familles Revit utilisées figurent au mapping de l'Agent 5",
+      "status": "passed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "detail": "8 famille(s) au mapping, 6 utilisée(s)"
+    },
+    {
+      "check_id": "C-TRIANGLE-01",
+      "category": "central_control_triangular",
+      "description": "Quantitatif des plans == quantitatif des synoptiques, par type d'équipement (§14 du cahier des charges)",
+      "status": "failed",
+      "severity": "blocking",
+      "affected_count": 1,
+      "affected_ids": [
+        "action_indicator"
+      ],
+      "detail": "Le troisième pied du §14 — le quantitatif de l'analyse de risques — n'est pas comparable en l'état : l'Agent 4 chiffre le détecteur principal de chaque local, mais laisse les équipements complémentaires (déclencheurs, indicateurs d'action) en texte libre. La comparaison porte donc sur deux pieds sur trois, et le dit."
+    },
+    {
+      "check_id": "C-INHERITED-01",
+      "category": "inherited_warnings",
+      "description": "Points de vigilance hérités des agents amont",
+      "status": "failed",
+      "severity": "non_blocking",
+      "affected_count": 32,
+      "affected_ids": [
+        "Agent 1 — Préparation maquette (4)",
+        "Agent 2 — Espaces (2)",
+        "Agent 3 — Zoning (3)",
+        "Agent 4 — Analyse de risques (4)",
+        "Agent 5 — Implantation (3)",
+        "Agent 6 — Câblage (4)",
+        "Agent 7 — Adressage (3)",
+        "Agent 8 — Livrables (3)",
+        "Agent 9 — Synoptiques (3)",
+        "Agent 10 — Calculs (3)"
+      ],
+      "detail": "Tranchés par le projeteur à chaque étape ; rappelés ici pour mémoire du signataire"
+    },
+    {
+      "check_id": "C-PARAMS-01",
+      "category": "parameter_consistency",
+      "description": "Chaque équipement porte ses paramètres partagés requis en base Revit",
+      "status": "not_executed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "not_executed_reason": "L'export de contrôle Revit n'a pas été fourni : ce contrôle n'a pas pu être exécuté. Il exige l'inventaire réel de la maquette, produit par le script Dynamo aval."
+    },
+    {
+      "check_id": "C-REVIT-SYNC-01",
+      "category": "revit_data_sync",
+      "description": "Les paramètres écrits en base Revit correspondent aux sorties des agents",
+      "status": "not_executed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "not_executed_reason": "L'export de contrôle Revit n'a pas été fourni : ce contrôle n'a pas pu être exécuté. Il exige l'inventaire réel de la maquette, produit par le script Dynamo aval."
+    },
+    {
+      "check_id": "C-COLLISIONS-01",
+      "category": "graphical_conflicts",
+      "description": "Aucune collision entre équipements SSI et autres lots MEP",
+      "status": "not_executed",
+      "severity": null,
+      "affected_count": 0,
+      "affected_ids": [],
+      "not_executed_reason": "L'export de contrôle Revit n'a pas été fourni : ce contrôle n'a pas pu être exécuté. Il exige l'inventaire réel de la maquette, produit par le script Dynamo aval."
+    }
+  ],
+  "triangular": {
+    "status": "failed",
+    "by_type": [
+      {
+        "equipment_type": "action_indicator",
+        "quantity_plans_agent8": 10,
+        "quantity_synoptics_agent9": 9,
+        "match": false,
+        "delta": -1
+      },
+      {
+        "equipment_type": "aspiration_network",
+        "quantity_plans_agent8": 2,
+        "quantity_synoptics_agent9": 2,
+        "match": true,
+        "delta": 0
+      },
+      {
+        "equipment_type": "extinction_nozzle",
+        "quantity_plans_agent8": 12,
+        "quantity_synoptics_agent9": 12,
+        "match": true,
+        "delta": 0
+      },
+      {
+        "equipment_type": "heat_detector",
+        "quantity_plans_agent8": 4,
+        "quantity_synoptics_agent9": 4,
+        "match": true,
+        "delta": 0
+      },
+      {
+        "equipment_type": "manual_call_point",
+        "quantity_plans_agent8": 16,
+        "quantity_synoptics_agent9": 16,
+        "match": true,
+        "delta": 0
+      },
+      {
+        "equipment_type": "smoke_detector_optical",
+        "quantity_plans_agent8": 20,
+        "quantity_synoptics_agent9": 20,
+        "match": true,
+        "delta": 0
+      }
+    ],
+    "total_delta": 1,
+    "untyped_endpoints": 3,
+    "risk_analysis_leg": {
+      "computable": false,
+      "reason": "Le troisième pied du §14 — le quantitatif de l'analyse de risques — n'est pas comparable en l'état : l'Agent 4 chiffre le détecteur principal de chaque local, mais laisse les équipements complémentaires (déclencheurs, indicateurs d'action) en texte libre. La comparaison porte donc sur deux pieds sur trois, et le dit."
+    }
+  },
+  "summary": {
+    "total_checks": 10,
+    "passed": 5,
+    "failed_blocking": 1,
+    "failed_non_blocking": 1,
+    "not_executed": 3,
+    "delivery_readiness": "NOT_READY",
+    "delivery_readiness_reason": "1 contrôle(s) bloquant(s) en échec : C-TRIANGLE-01. 3 contrôle(s) non exécuté(s), faute d'export de contrôle Revit : C-PARAMS-01, C-REVIT-SYNC-01, C-COLLISIONS-01. Corrections requises avant livraison au client."
+  },
+  "trace": [
+    "Inventaire d'audit : 64 équipement(s), dont 52 sur réseau adressable.",
+    "Contrôle triangulaire — action_indicator : 10 au quantitatif des plans, 9 aux synoptiques (écart -1).",
+    "Contrôle triangulaire : 3 extrémité(s) de synoptique sans type d'équipement — hors comparaison. Un nœud sans type ne se rattache à aucun quantitatif."
+  ]
+}

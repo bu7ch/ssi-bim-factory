@@ -1,0 +1,504 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:21:04.660Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Résumé de l'analyse",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json"
+    ],
+    "validated_at": "2026-08-13T08:21:04.808Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T08:33:12.838Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Résumé de l'analyse",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json"
+    ],
+    "validated_at": "2026-08-13T08:33:14.091Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T08:44:23.686Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": null,
+    "validated_by": null
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T09:36:54.545Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T09:36:54.730Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T10:06:12.291Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T10:06:13.323Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T10:07:17.128Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T10:07:18.239Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T12:51:41.209Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T12:51:42.372Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T13:14:35.658Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T13:14:36.821Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T13:17:06.759Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T13:17:07.826Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:23:07.805Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T13:23:08.975Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T13:24:26.508Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T13:24:27.676Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T13:43:10.142Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "validated_at": "2026-08-13T13:43:11.999Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T14:47:28.548Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-13T14:47:29.883Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-13T14:48:44.154Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-13T14:48:45.501Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-13T14:50:40.567Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-13T14:50:41.987Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 16,
+    "at": "2026-08-14T08:10:44.784Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T08:10:46.249Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-14T12:02:54.658Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T12:02:56.193Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 18,
+    "at": "2026-08-14T13:01:04.560Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T13:01:06.190Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-14T13:02:08.794Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T13:02:10.454Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 20,
+    "at": "2026-08-14T13:04:29.408Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T13:04:31.142Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-14T14:51:47.098Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-14T14:51:49.388Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 22,
+    "at": "2026-08-17T09:21:00.462Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-17T09:21:02.375Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-17T09:26:25.404Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-17T09:26:27.420Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 24,
+    "at": "2026-08-17T10:29:43.664Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-17T10:29:45.763Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 25,
+    "at": "2026-08-17T12:50:13.225Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-17T12:50:15.354Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 26,
+    "at": "2026-08-17T15:13:23.959Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — J'ai identifié 2 niveaux (00, 01) et 2 bâtiments (DT01, FOH) dans la maquette architecturale, et 8 plans attendus dans la liste des livrables. Je propose l'arborescence SSI correspondante : 8 vues de ",
+    "files": [
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "project_tree.json": "c8c011cc52102ade7bd006410e1496c87c45887e06ee8d98e1ae28adf3e051a4",
+      "schedules.json": "5b824b41b7409b6faa4c0e124f456f288108253d13ce5941956fc85fadce74cf",
+      "sheets.json": "fdbd106feb4f60331f97009674f4479d5ccf797ea4b29ff7497c458b1d4b39f9",
+      "views.json": "9ad789d6e14cb6754f59c07634ae16f9cfc2566361e52d57a040c393d263894d"
+    },
+    "validated_at": "2026-08-17T15:13:26.163Z",
+    "validated_by": "projeteur"
+  }
+]

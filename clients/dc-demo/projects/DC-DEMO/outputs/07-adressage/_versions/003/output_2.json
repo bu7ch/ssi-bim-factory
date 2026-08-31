@@ -1,0 +1,23 @@
+{
+  "loop_id": "SDI-DT01-L1",
+  "network": "SDI",
+  "total_points_addressed": null,
+  "reserved_points_used": 10,
+  "next_available_address": null,
+  "points": [
+    {
+      "sequence": 1,
+      "equipment_ref": "EQ-SP-00-xxx-type",
+      "space_id": "SP-00-xxx",
+      "equipment_type": "...",
+      "address": "L01-011",
+      "shared_parameters": {
+        "BYES_Adresse": "L01-011",
+        "BYES_Boucle": "SDI-DT01-L1",
+        "BYES_BUS": "1",
+        "BYES_Ligne": "1"
+      },
+      "notes": "Première adresse après plage réservée (1-10)."
+    }
+  ]
+}

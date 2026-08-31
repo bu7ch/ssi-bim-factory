@@ -1,0 +1,9 @@
+{
+  "warnings": [
+    "Le découpage des salles par phase (S1-S2 → PH1, S3-S4 → PH2, etc.) est une hypothèse basée sur 8 salles IT réparties sur 4 phases techniques + 1 phase locaux support — à confirmer.",
+    "Les références exactes CHUBB/Apollo doivent être validées avec le BE ou le fournisseur (gamme XP95 vs Discovery selon les locaux).",
+    "Les consommations VESDA-E sont indicatives (180-250 mA) — confirmer le modèle exact (VEA-040, VEP-A00, etc.) pour le dimensionnement alimentation.",
+    "Le préfixe CHU_ correspond au code CHUBB — vérifier que c'est bien le code entreprise du lot SSI selon la convention BIM, et non un autre prestataire.",
+    "La limite de 126 points par boucle Apollo est standard — confirmer qu'aucune extension de capacité n'est prévue (certaines configurations permettent 252)."
+  ]
+}

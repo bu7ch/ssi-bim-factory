@@ -1,0 +1,368 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-13T08:34:03.263Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — # Résumé de l'analyse",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T08:34:03.417Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 2,
+    "at": "2026-08-13T09:36:54.898Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T09:36:55.131Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 3,
+    "at": "2026-08-13T10:06:13.551Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T10:06:14.423Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 4,
+    "at": "2026-08-13T10:07:18.460Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T10:07:19.410Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 5,
+    "at": "2026-08-13T12:51:42.592Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T12:51:43.632Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 6,
+    "at": "2026-08-13T13:14:37.044Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "_agent_response.md",
+      "output_2.json",
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T13:14:38.066Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 7,
+    "at": "2026-08-13T13:17:08.026Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T13:17:08.636Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 8,
+    "at": "2026-08-13T13:23:09.188Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T13:23:09.792Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 9,
+    "at": "2026-08-13T13:24:27.890Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T13:24:28.490Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 10,
+    "at": "2026-08-13T13:43:12.291Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "validated_at": "2026-08-13T13:43:13.098Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 11,
+    "at": "2026-08-13T14:47:30.150Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-13T14:47:31.016Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 12,
+    "at": "2026-08-13T14:48:45.747Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-13T14:48:46.430Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 13,
+    "at": "2026-08-13T14:50:42.241Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-13T14:50:42.967Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 14,
+    "at": "2026-08-14T08:10:46.514Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T08:10:47.259Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 15,
+    "at": "2026-08-14T12:02:56.470Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T12:02:57.253Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 16,
+    "at": "2026-08-14T13:01:06.483Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T13:01:07.298Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 17,
+    "at": "2026-08-14T13:02:10.760Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T13:02:11.590Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 18,
+    "at": "2026-08-14T13:04:31.457Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T13:04:32.405Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 19,
+    "at": "2026-08-14T14:51:49.720Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-14T14:51:50.624Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 20,
+    "at": "2026-08-17T09:21:02.714Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-17T09:21:03.652Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 21,
+    "at": "2026-08-17T09:26:27.774Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-17T09:26:28.759Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 22,
+    "at": "2026-08-17T10:29:46.138Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-17T10:29:47.165Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 23,
+    "at": "2026-08-17T12:50:15.756Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-17T12:50:16.796Z",
+    "validated_by": "projeteur"
+  },
+  {
+    "version": 24,
+    "at": "2026-08-17T15:13:26.561Z",
+    "source": "demo",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode démonstration — 12 espaces créés à partir des 14 pièces architecturales : 8 au niveau 00, 4 au niveau 01, répartis sur 2 bâtiments (DT01, FOH). 2 pièces exclues (gaines techniques). Le local de stockage SP-00-107 n'a",
+    "files": [
+      "spaces.json"
+    ],
+    "blobs": {
+      "spaces.json": "4d7dae7d68a2eece785a7691a5af34006ee11f80b3a39df79341be12967d6e41"
+    },
+    "validated_at": "2026-08-17T15:13:27.666Z",
+    "validated_by": "projeteur"
+  }
+]

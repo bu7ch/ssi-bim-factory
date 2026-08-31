@@ -1,0 +1,518 @@
+{
+  "selected_scenario": "S2",
+  "networks": [
+    {
+      "network": "SDI",
+      "loops": [
+        {
+          "loop_id": "SDI-DEMO-L01",
+          "building": "DT01",
+          "phase": "DEMO.01",
+          "controller_location": "Local_ECS_DEMO_N01",
+          "cable_type": "CR1 1p9/10 blindé",
+          "cable_type_source": "règle générale SSI — CCTP non fourni",
+          "topology": "loop_bidirectional",
+          "total_points": 35,
+          "estimated_length_m": 420,
+          "points_sequence": [
+            {
+              "sequence": 1,
+              "equipment_ref": "EQ-SP-00-101-ASP-1",
+              "space_id": "SP-00-101",
+              "equipment_type": "aspiration_network",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-001"
+            },
+            {
+              "sequence": 2,
+              "equipment_ref": "EQ-SP-00-101-DM-1",
+              "space_id": "SP-00-101",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-002"
+            },
+            {
+              "sequence": 3,
+              "equipment_ref": "EQ-SP-00-101-DM-2",
+              "space_id": "SP-00-101",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-003"
+            },
+            {
+              "sequence": 4,
+              "equipment_ref": "EQ-SP-00-101-IA-1",
+              "space_id": "SP-00-101",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-004"
+            },
+            {
+              "sequence": 5,
+              "equipment_ref": "EQ-SP-00-102-ASP-1",
+              "space_id": "SP-00-102",
+              "equipment_type": "aspiration_network",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-005"
+            },
+            {
+              "sequence": 6,
+              "equipment_ref": "EQ-SP-00-102-DM-1",
+              "space_id": "SP-00-102",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-006"
+            },
+            {
+              "sequence": 7,
+              "equipment_ref": "EQ-SP-00-102-DM-2",
+              "space_id": "SP-00-102",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-007"
+            },
+            {
+              "sequence": 8,
+              "equipment_ref": "EQ-SP-00-102-IA-1",
+              "space_id": "SP-00-102",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-008"
+            },
+            {
+              "sequence": 9,
+              "equipment_ref": "EQ-SP-00-103-DO-1",
+              "space_id": "SP-00-103",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-009"
+            },
+            {
+              "sequence": 10,
+              "equipment_ref": "EQ-SP-00-103-DO-2",
+              "space_id": "SP-00-103",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-010"
+            },
+            {
+              "sequence": 11,
+              "equipment_ref": "EQ-SP-00-103-DM-1",
+              "space_id": "SP-00-103",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-011"
+            },
+            {
+              "sequence": 12,
+              "equipment_ref": "EQ-SP-00-103-IA-1",
+              "space_id": "SP-00-103",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-012"
+            },
+            {
+              "sequence": 13,
+              "equipment_ref": "EQ-SP-00-104-DT-1",
+              "space_id": "SP-00-104",
+              "equipment_type": "heat_detector",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-013"
+            },
+            {
+              "sequence": 14,
+              "equipment_ref": "EQ-SP-00-104-DT-2",
+              "space_id": "SP-00-104",
+              "equipment_type": "heat_detector",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-014"
+            },
+            {
+              "sequence": 15,
+              "equipment_ref": "EQ-SP-00-104-DM-1",
+              "space_id": "SP-00-104",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-015"
+            },
+            {
+              "sequence": 16,
+              "equipment_ref": "EQ-SP-00-104-IA-1",
+              "space_id": "SP-00-104",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-016"
+            },
+            {
+              "sequence": 17,
+              "equipment_ref": "EQ-SP-00-105-DO-1",
+              "space_id": "SP-00-105",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-017"
+            },
+            {
+              "sequence": 18,
+              "equipment_ref": "EQ-SP-00-105-IA-1",
+              "space_id": "SP-00-105",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-018"
+            },
+            {
+              "sequence": 19,
+              "equipment_ref": "EQ-SP-00-106-DO-1",
+              "space_id": "SP-00-106",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-019"
+            },
+            {
+              "sequence": 20,
+              "equipment_ref": "EQ-SP-00-106-DO-2",
+              "space_id": "SP-00-106",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-020"
+            },
+            {
+              "sequence": 21,
+              "equipment_ref": "EQ-SP-00-106-DO-3",
+              "space_id": "SP-00-106",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-021"
+            },
+            {
+              "sequence": 22,
+              "equipment_ref": "EQ-SP-00-106-DO-4",
+              "space_id": "SP-00-106",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-022"
+            },
+            {
+              "sequence": 23,
+              "equipment_ref": "EQ-SP-00-106-DM-1",
+              "space_id": "SP-00-106",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-023"
+            },
+            {
+              "sequence": 24,
+              "equipment_ref": "EQ-SP-00-106-DM-2",
+              "space_id": "SP-00-106",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-024"
+            },
+            {
+              "sequence": 25,
+              "equipment_ref": "EQ-SP-00-107-DO-1",
+              "space_id": "SP-00-107",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-025"
+            },
+            {
+              "sequence": 26,
+              "equipment_ref": "EQ-SP-00-107-DO-2",
+              "space_id": "SP-00-107",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-026"
+            },
+            {
+              "sequence": 27,
+              "equipment_ref": "EQ-SP-00-107-DM-1",
+              "space_id": "SP-00-107",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-027"
+            },
+            {
+              "sequence": 28,
+              "equipment_ref": "EQ-SP-00-107-IA-1",
+              "space_id": "SP-00-107",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-028"
+            },
+            {
+              "sequence": 29,
+              "equipment_ref": "EQ-SP-01-202-DT-1",
+              "space_id": "SP-01-202",
+              "equipment_type": "heat_detector",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-029"
+            },
+            {
+              "sequence": 30,
+              "equipment_ref": "EQ-SP-01-202-DT-2",
+              "space_id": "SP-01-202",
+              "equipment_type": "heat_detector",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-030"
+            },
+            {
+              "sequence": 31,
+              "equipment_ref": "EQ-SP-01-202-DM-1",
+              "space_id": "SP-01-202",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-031"
+            },
+            {
+              "sequence": 32,
+              "equipment_ref": "EQ-SP-01-202-IA-1",
+              "space_id": "SP-01-202",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-032"
+            },
+            {
+              "sequence": 33,
+              "equipment_ref": "EQ-SP-01-204-DO-1",
+              "space_id": "SP-01-204",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-033"
+            },
+            {
+              "sequence": 34,
+              "equipment_ref": "EQ-SP-01-204-DM-1",
+              "space_id": "SP-01-204",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-034"
+            },
+            {
+              "sequence": 35,
+              "equipment_ref": "EQ-SP-01-204-IA-1",
+              "space_id": "SP-01-204",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L01-035"
+            }
+          ],
+          "routing": [
+            {
+              "cable_segment_id": "CBL-SDI-DEMO-L01-001",
+              "from": "Local_ECS_DEMO_N01",
+              "to": "EQ-SP-00-101-ASP-1",
+              "path_sequence": [
+                "CDC-DEMO-DT01-01",
+                "CDC-DEMO-DT01-02"
+              ],
+              "estimated_length_m": 24,
+              "constraints": [
+                "Séparation minimale de 30 cm avec les courants forts",
+                "Cheminement sur le chemin de câbles courants faibles réservé SSI"
+              ]
+            }
+          ]
+        },
+        {
+          "loop_id": "SDI-DEMO-L02",
+          "building": "FOH",
+          "phase": "DEMO.02",
+          "controller_location": "Local_ECS_DEMO_N01",
+          "cable_type": "CR1 1p9/10 blindé",
+          "cable_type_source": "règle générale SSI — CCTP non fourni",
+          "topology": "loop_bidirectional",
+          "total_points": 17,
+          "estimated_length_m": 260,
+          "points_sequence": [
+            {
+              "sequence": 1,
+              "equipment_ref": "EQ-SP-00-108-DO-1",
+              "space_id": "SP-00-108",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-001"
+            },
+            {
+              "sequence": 2,
+              "equipment_ref": "EQ-SP-00-108-DO-2",
+              "space_id": "SP-00-108",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-002"
+            },
+            {
+              "sequence": 3,
+              "equipment_ref": "EQ-SP-00-108-DO-3",
+              "space_id": "SP-00-108",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-003"
+            },
+            {
+              "sequence": 4,
+              "equipment_ref": "EQ-SP-00-108-DO-4",
+              "space_id": "SP-00-108",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-004"
+            },
+            {
+              "sequence": 5,
+              "equipment_ref": "EQ-SP-00-108-DM-1",
+              "space_id": "SP-00-108",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-005"
+            },
+            {
+              "sequence": 6,
+              "equipment_ref": "EQ-SP-00-108-DM-2",
+              "space_id": "SP-00-108",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-006"
+            },
+            {
+              "sequence": 7,
+              "equipment_ref": "EQ-SP-00-108-IA-1",
+              "space_id": "SP-00-108",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-007"
+            },
+            {
+              "sequence": 8,
+              "equipment_ref": "EQ-SP-01-201-DO-1",
+              "space_id": "SP-01-201",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-008"
+            },
+            {
+              "sequence": 9,
+              "equipment_ref": "EQ-SP-01-201-DO-2",
+              "space_id": "SP-01-201",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-009"
+            },
+            {
+              "sequence": 10,
+              "equipment_ref": "EQ-SP-01-201-DO-3",
+              "space_id": "SP-01-201",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-010"
+            },
+            {
+              "sequence": 11,
+              "equipment_ref": "EQ-SP-01-201-DM-1",
+              "space_id": "SP-01-201",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-011"
+            },
+            {
+              "sequence": 12,
+              "equipment_ref": "EQ-SP-01-201-IA-1",
+              "space_id": "SP-01-201",
+              "equipment_type": "action_indicator",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-012"
+            },
+            {
+              "sequence": 13,
+              "equipment_ref": "EQ-SP-01-203-DO-1",
+              "space_id": "SP-01-203",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-013"
+            },
+            {
+              "sequence": 14,
+              "equipment_ref": "EQ-SP-01-203-DO-2",
+              "space_id": "SP-01-203",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-014"
+            },
+            {
+              "sequence": 15,
+              "equipment_ref": "EQ-SP-01-203-DO-3",
+              "space_id": "SP-01-203",
+              "equipment_type": "smoke_detector_optical",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-015"
+            },
+            {
+              "sequence": 16,
+              "equipment_ref": "EQ-SP-01-203-DM-1",
+              "space_id": "SP-01-203",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-016"
+            },
+            {
+              "sequence": 17,
+              "equipment_ref": "EQ-SP-01-203-DM-2",
+              "space_id": "SP-01-203",
+              "equipment_type": "manual_call_point",
+              "cable_segment_id": "CBL-SDI-DEMO-L02-017"
+            }
+          ],
+          "routing": [
+            {
+              "cable_segment_id": "CBL-SDI-DEMO-L02-001",
+              "from": "Local_ECS_DEMO_N01",
+              "to": "EQ-SP-00-108-DO-1",
+              "path_sequence": [
+                "CDC-DEMO-FOH-01",
+                "CDC-DEMO-FOH-02"
+              ],
+              "estimated_length_m": 24,
+              "constraints": [
+                "Séparation minimale de 30 cm avec les courants forts",
+                "Cheminement sur le chemin de câbles courants faibles réservé SSI"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "network": "SMSI",
+      "loops": [
+        {
+          "loop_id": "SMSI-DEMO-L01",
+          "building": "DT01",
+          "controller_location": "Local_CMSI_DEMO_N01",
+          "cable_type": "CR1 1p9/10",
+          "connected_devices": [
+            {
+              "device_id": "DAS-DEMO-DESENFUM-001",
+              "device_type": "commande_desenfumage"
+            },
+            {
+              "device_id": "DAS-DEMO-CLAPETS-001",
+              "device_type": "commande_clapets"
+            },
+            {
+              "device_id": "DAS-DEMO-ASCENSEUR-001",
+              "device_type": "non_stop_ascenseur"
+            }
+          ],
+          "routing": []
+        }
+      ]
+    },
+    {
+      "network": "EXTINCTION",
+      "loops": [
+        {
+          "loop_id": "EXT-DEMO-L01",
+          "building": "DT01",
+          "controller_location": "Local_ECS_DEMO_N01",
+          "cable_type": "CR1 1p9/10",
+          "connected_devices": [
+            {
+              "device_id": "ZE-DT01-GAZ-001",
+              "device_type": "zone_extinction"
+            },
+            {
+              "device_id": "ZE-DT01-GAZ-002",
+              "device_type": "zone_extinction"
+            }
+          ],
+          "routing": []
+        }
+      ]
+    }
+  ],
+  "cable_inventory": {
+    "total_cables": 52,
+    "total_length_m": 680,
+    "by_type": {
+      "CR1_1p9_10_blinde": 680,
+      "CR1_1p9_10": 120
+    }
+  },
+  "path_utilization": {
+    "CDC-DEMO-DT01-01": {
+      "cables_using": 18,
+      "estimated_fill_ratio": 0.42
+    },
+    "CDC-DEMO-DT01-02": {
+      "cables_using": 12,
+      "estimated_fill_ratio": 0.31
+    },
+    "CDC-DEMO-FOH-01": {
+      "cables_using": 9,
+      "estimated_fill_ratio": 0.24
+    },
+    "CDC-DEMO-FOH-02": {
+      "cables_using": 8,
+      "estimated_fill_ratio": 0.21
+    }
+  },
+  "warnings": [
+    "Type de câble CR1 retenu par règle générale : le CCTP n'a pas été fourni, à confirmer par le projeteur.",
+    "Les buses d'extinction ne sont pas câblées sur la boucle SDI : elles sont commandées par la centrale d'extinction (réseau EXTINCTION)."
+  ],
+  "qa_report": {
+    "total_equipment_wired": 52,
+    "unwired_equipment_count": 0,
+    "loops_within_constructor_limits": true,
+    "paths_over_capacity": 0,
+    "phases_mixed_in_loop": false,
+    "ready_for_next_agent": true
+  }
+}

@@ -1,0 +1,792 @@
+{
+  "agent": "agent11-controle-qualite",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:52.486Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:53.782Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "audit_findings.json",
+    "audit_report.json",
+    "audit_reports/audit-2026-08-10_09h00.json",
+    "correction_plans/plan-2026-08-10.md"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:46:40.846Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant."
+    },
+    {
+      "at": "2026-08-10T15:46:42.071Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:59.537Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:30:26.423Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 11 — Contrôle qualité"
+    },
+    {
+      "at": "2026-08-13T08:30:26.578Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:35:02.037Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:45:05.181Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:45:05.499Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant."
+    },
+    {
+      "at": "2026-08-13T08:45:05.780Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:45:26.396Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:45:26.966Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant."
+    },
+    {
+      "at": "2026-08-13T08:45:27.134Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:59.526Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant."
+    },
+    {
+      "at": "2026-08-13T09:36:59.703Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:25.438Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:25.625Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T10:06:25.825Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T10:06:26.021Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:32.167Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:32.363Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T10:07:32.563Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T10:07:32.765Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:55.599Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:55.811Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T12:51:56.025Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T12:51:56.237Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:50.467Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:50.677Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T13:14:50.889Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T13:14:51.104Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:04.378Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:18.838Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:19.058Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T13:17:19.276Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T13:17:19.500Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:05.246Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:20.609Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:20.851Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T13:23:21.099Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T13:23:21.344Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:23.969Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:39.346Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:39.582Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T13:24:39.817Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T13:24:40.053Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:07.350Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:30.719Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:30.965Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T13:43:31.210Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T13:43:31.457Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:23.588Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:43.671Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:43.921Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T14:47:44.175Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T14:47:44.434Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:41.129Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:58.886Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:59.146Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T14:48:59.410Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T14:48:59.676Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:37.444Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:56.101Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:56.381Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-13T14:50:56.660Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-13T14:50:56.937Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:41.507Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:11:02.824Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:11:03.249Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-14T08:11:03.529Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-14T08:11:03.810Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:50.840Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:15.044Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — 9 contrôles exécutés, 6 passés, 1 en échec bloquant, 2 en échec non bloquant. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:15.328Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « L'export de contrôle Revit est simulé dans le jeu de démonstration : le contrôle C-REVIT-SYNC-01 ne prouve rien sur une vraie maquette. »"
+    },
+    {
+      "at": "2026-08-14T12:03:15.615Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les collisions graphiques dépendent d'un script Dynamo qui parcourt la géométrie réelle ; seule une collision d'exemple est remontée ici. »"
+    },
+    {
+      "at": "2026-08-14T12:03:15.908Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:00.419Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:25.996Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:26.423Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-14T13:01:26.881Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-14T13:01:27.330Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:04.633Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:30.668Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-14T13:02:30.981Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:31.298Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-14T13:02:31.614Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-14T13:02:31.935Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:25.142Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:53.697Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-14T13:04:54.114Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:54.467Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-14T13:04:54.814Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-14T13:04:55.156Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:42.271Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:52:12.010Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-14T14:52:12.353Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:12.700Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-14T14:52:13.055Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-14T14:52:13.411Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:20.400Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:56.113Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:24.861Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-17T09:21:25.227Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:25.596Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-17T09:21:25.966Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-17T09:21:26.340Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:20.614Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:50.741Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-17T09:26:51.122Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 28 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:51.502Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-17T09:26:51.886Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-17T09:26:52.267Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:38.666Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:30:10.174Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 29 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-17T10:30:10.570Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 30 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:10.975Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-17T10:30:11.382Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-17T10:30:11.788Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:08.164Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:40.457Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 31 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-17T12:50:40.869Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 32 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:41.278Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-17T12:50:41.691Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-17T12:50:42.127Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:18.645Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:51.955Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 33 — sous-étape passe-1 — mode démonstration — Passe 1 exécutée par le script d'audit amont (aucun contrôle constaté par le LLM)."
+    },
+    {
+      "at": "2026-08-17T15:13:52.486Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 34 — sous-étape passe-2 — mode démonstration — 7 contrôles exécutés sur 10 : 5 passés, 1 en échec bloquant, 1 en échec non bloquant. 3 non exécutés, faute d'export de contrôle Revit. — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:52.917Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Trois contrôles sur dix n'ont pas pu être exécutés : ils exigent l'export de contrôle Revit, que le pont Dynamo ne produit pas encore. Un dossier dont ces contr »"
+    },
+    {
+      "at": "2026-08-17T15:13:53.347Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le troisième pied du contrôle triangulaire — le quantitatif de l'analyse de risques — n'est pas comparable : l'Agent 4 laisse les équipements complémentaires en »"
+    },
+    {
+      "at": "2026-08-17T15:13:53.782Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "agent": "Agent 4 - Analyse de risques",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée des Agents 2 et 3 disponible",
+  "required_inputs": [
+    "Agent 2 spaces[] avec ready_for_next_agent: true",
+    "Agent 3 zones[] et space_zone_mapping avec ready_for_next_agent: true"
+  ],
+  "risk_analysis": [],
+  "warnings": [
+    "Sortie Agent 2 absente — impossible de produire l'analyse de risques sans liste d'espaces validée.",
+    "Sortie Agent 3 bloquée (dépend de l'Agent 2) — impossible d'associer les espaces aux zones.",
+    "CCTP et CCFSSI absents — les propositions seront marquées 'à valider en l'absence de prescription projet' une fois l'analyse possible."
+  ],
+  "qa_report": {
+    "total_spaces_analyzed": 0,
+    "spaces_with_high_confidence": 0,
+    "spaces_requiring_projeteur_input": 0,
+    "spaces_missing_data": 0,
+    "ready_for_next_agent": false
+  }
+}

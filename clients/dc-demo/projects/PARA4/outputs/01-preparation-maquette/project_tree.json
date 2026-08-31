@@ -1,0 +1,866 @@
+{
+  "_comment": [
+    "Liste des livrables pour le projet DLR PAR14",
+    "Nommage conforme à la convention BIM GMG PAR02",
+    "5 phases : PH01 (DT01) à PH05 (DT05)",
+    "Constructeur CHUBB MZX — ORIGINATOR CHU, ROLE E, NUMBER 69xxx"
+  ],
+  "naming_rules": {
+    "file_format": "[COUNTRY]-[PROJECT]-[PHASE]-[LEVEL]-[ORIGINATOR]-[TYPE]-[ROLE]-[NUMBER]",
+    "view_format": "[Etat]_[Discipline]_[Niveau]_[NumeroPlan]_[Echelle]_[NomDeLaVue]",
+    "country": "FR",
+    "project": "PAR14",
+    "originator_ssi": "CHU",
+    "role_ssi": "E",
+    "number_range_ssi": "69000-69999",
+    "validation_status": "VALIDÉ"
+  },
+  "phases": {
+    "PH01": {
+      "description": "Shell & Core + Fit out DT01",
+      "scope": "Bâtiment structure + DT01 (DH01-DH04) + FOH + VRD"
+    },
+    "PH02": {
+      "description": "Fit out DT02",
+      "scope": "DT02 (DH05-DH08)"
+    },
+    "PH03": {
+      "description": "Fit out DT03",
+      "scope": "DT03 (DH09-DH12)"
+    },
+    "PH04": {
+      "description": "Fit out DT04",
+      "scope": "DT04 (DH13-DH16)"
+    },
+    "PH05": {
+      "description": "Fit out DT05",
+      "scope": "DT05 (DH17-DH20)"
+    },
+    "ZZZZ": {
+      "description": "Multi-phases",
+      "scope": "Documents transverses"
+    }
+  },
+  "sheets": [
+    {
+      "id": "SH-ZON-00",
+      "theme": "Zoning",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de zoning SSI - Level 00",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-00-CHU-M3-E-69001",
+      "view_name": "SHA_SSI_00_69001_100_Zoning"
+    },
+    {
+      "id": "SH-ZON-01",
+      "theme": "Zoning",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de zoning SSI - Level 01",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-01-CHU-M3-E-69002",
+      "view_name": "SHA_SSI_01_69002_100_Zoning"
+    },
+    {
+      "id": "SH-ZON-02",
+      "theme": "Zoning",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de zoning SSI - Level 02",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-02-CHU-M3-E-69003",
+      "view_name": "SHA_SSI_02_69003_100_Zoning"
+    },
+    {
+      "id": "SH-SDI-00-PH01",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan SDI - Level 00 - DT01 (DH01-DH04)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-00-CHU-M3-E-69010",
+      "view_name": "SHA_SSI_00_69010_50_SDI_DT01"
+    },
+    {
+      "id": "SH-SDI-01-PH01",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan SDI - Level 01 - DT01 (DH01-DH04)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-01-CHU-M3-E-69011",
+      "view_name": "SHA_SSI_01_69011_50_SDI_DT01"
+    },
+    {
+      "id": "SH-SDI-02-PH01",
+      "theme": "SDI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan SDI - Level 02 - DT01 (DH01-DH04)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-02-CHU-M3-E-69012",
+      "view_name": "SHA_SSI_02_69012_50_SDI_DT01"
+    },
+    {
+      "id": "SH-SDI-00-PH01-FOH",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "FOH",
+      "title": "Plan SDI - Level 00 - FOH",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-00-CHU-M3-E-69013",
+      "view_name": "SHA_SSI_00_69013_50_SDI_FOH"
+    },
+    {
+      "id": "SH-SDI-01-PH01-FOH",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "FOH",
+      "title": "Plan SDI - Level 01 - FOH",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-01-CHU-M3-E-69014",
+      "view_name": "SHA_SSI_01_69014_50_SDI_FOH"
+    },
+    {
+      "id": "SH-SDI-00-PH02",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan SDI - Level 00 - DT02 (DH05-DH08)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-00-CHU-M3-E-69020",
+      "view_name": "SHA_SSI_00_69020_50_SDI_DT02"
+    },
+    {
+      "id": "SH-SDI-01-PH02",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan SDI - Level 01 - DT02 (DH05-DH08)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-01-CHU-M3-E-69021",
+      "view_name": "SHA_SSI_01_69021_50_SDI_DT02"
+    },
+    {
+      "id": "SH-SDI-02-PH02",
+      "theme": "SDI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan SDI - Level 02 - DT02 (DH05-DH08)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-02-CHU-M3-E-69022",
+      "view_name": "SHA_SSI_02_69022_50_SDI_DT02"
+    },
+    {
+      "id": "SH-SDI-00-PH03",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan SDI - Level 00 - DT03 (DH09-DH12)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-00-CHU-M3-E-69030",
+      "view_name": "SHA_SSI_00_69030_50_SDI_DT03"
+    },
+    {
+      "id": "SH-SDI-01-PH03",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan SDI - Level 01 - DT03 (DH09-DH12)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-01-CHU-M3-E-69031",
+      "view_name": "SHA_SSI_01_69031_50_SDI_DT03"
+    },
+    {
+      "id": "SH-SDI-02-PH03",
+      "theme": "SDI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan SDI - Level 02 - DT03 (DH09-DH12)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-02-CHU-M3-E-69032",
+      "view_name": "SHA_SSI_02_69032_50_SDI_DT03"
+    },
+    {
+      "id": "SH-SDI-00-PH04",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan SDI - Level 00 - DT04 (DH13-DH16)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-00-CHU-M3-E-69040",
+      "view_name": "SHA_SSI_00_69040_50_SDI_DT04"
+    },
+    {
+      "id": "SH-SDI-01-PH04",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan SDI - Level 01 - DT04 (DH13-DH16)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-01-CHU-M3-E-69041",
+      "view_name": "SHA_SSI_01_69041_50_SDI_DT04"
+    },
+    {
+      "id": "SH-SDI-02-PH04",
+      "theme": "SDI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan SDI - Level 02 - DT04 (DH13-DH16)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-02-CHU-M3-E-69042",
+      "view_name": "SHA_SSI_02_69042_50_SDI_DT04"
+    },
+    {
+      "id": "SH-SDI-00-PH05",
+      "theme": "SDI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan SDI - Level 00 - DT05 (DH17-DH20)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-00-CHU-M3-E-69050",
+      "view_name": "SHA_SSI_00_69050_50_SDI_DT05"
+    },
+    {
+      "id": "SH-SDI-01-PH05",
+      "theme": "SDI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan SDI - Level 01 - DT05 (DH17-DH20)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-01-CHU-M3-E-69051",
+      "view_name": "SHA_SSI_01_69051_50_SDI_DT05"
+    },
+    {
+      "id": "SH-SDI-02-PH05",
+      "theme": "SDI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan SDI - Level 02 - DT05 (DH17-DH20)",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-02-CHU-M3-E-69052",
+      "view_name": "SHA_SSI_02_69052_50_SDI_DT05"
+    },
+    {
+      "id": "SH-ASD-00-PH01",
+      "theme": "Aspiration",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan détection par aspiration - Level 00 - DT01",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-00-CHU-M3-E-69110",
+      "view_name": "SHA_SSI_00_69110_50_ASD_DT01"
+    },
+    {
+      "id": "SH-ASD-01-PH01",
+      "theme": "Aspiration",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan détection par aspiration - Level 01 - DT01",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-01-CHU-M3-E-69111",
+      "view_name": "SHA_SSI_01_69111_50_ASD_DT01"
+    },
+    {
+      "id": "SH-ASD-00-PH02",
+      "theme": "Aspiration",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan détection par aspiration - Level 00 - DT02",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-00-CHU-M3-E-69120",
+      "view_name": "SHA_SSI_00_69120_50_ASD_DT02"
+    },
+    {
+      "id": "SH-ASD-01-PH02",
+      "theme": "Aspiration",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan détection par aspiration - Level 01 - DT02",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-01-CHU-M3-E-69121",
+      "view_name": "SHA_SSI_01_69121_50_ASD_DT02"
+    },
+    {
+      "id": "SH-ASD-00-PH03",
+      "theme": "Aspiration",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan détection par aspiration - Level 00 - DT03",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-00-CHU-M3-E-69130",
+      "view_name": "SHA_SSI_00_69130_50_ASD_DT03"
+    },
+    {
+      "id": "SH-ASD-01-PH03",
+      "theme": "Aspiration",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan détection par aspiration - Level 01 - DT03",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-01-CHU-M3-E-69131",
+      "view_name": "SHA_SSI_01_69131_50_ASD_DT03"
+    },
+    {
+      "id": "SH-ASD-00-PH04",
+      "theme": "Aspiration",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan détection par aspiration - Level 00 - DT04",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-00-CHU-M3-E-69140",
+      "view_name": "SHA_SSI_00_69140_50_ASD_DT04"
+    },
+    {
+      "id": "SH-ASD-01-PH04",
+      "theme": "Aspiration",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan détection par aspiration - Level 01 - DT04",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-01-CHU-M3-E-69141",
+      "view_name": "SHA_SSI_01_69141_50_ASD_DT04"
+    },
+    {
+      "id": "SH-ASD-00-PH05",
+      "theme": "Aspiration",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan détection par aspiration - Level 00 - DT05",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-00-CHU-M3-E-69150",
+      "view_name": "SHA_SSI_00_69150_50_ASD_DT05"
+    },
+    {
+      "id": "SH-ASD-01-PH05",
+      "theme": "Aspiration",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan détection par aspiration - Level 01 - DT05",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-01-CHU-M3-E-69151",
+      "view_name": "SHA_SSI_01_69151_50_ASD_DT05"
+    },
+    {
+      "id": "SH-EXT-00-PH01",
+      "theme": "Extinction",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan extinction gaz - Level 00 - DT01",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-00-CHU-M3-E-69210",
+      "view_name": "SHA_SSI_00_69210_50_EXT_DT01"
+    },
+    {
+      "id": "SH-EXT-01-PH01",
+      "theme": "Extinction",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan extinction gaz - Level 01 - DT01",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH01-01-CHU-M3-E-69211",
+      "view_name": "SHA_SSI_01_69211_50_EXT_DT01"
+    },
+    {
+      "id": "SH-EXT-00-PH02",
+      "theme": "Extinction",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan extinction gaz - Level 00 - DT02",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-00-CHU-M3-E-69220",
+      "view_name": "SHA_SSI_00_69220_50_EXT_DT02"
+    },
+    {
+      "id": "SH-EXT-01-PH02",
+      "theme": "Extinction",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan extinction gaz - Level 01 - DT02",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH02-01-CHU-M3-E-69221",
+      "view_name": "SHA_SSI_01_69221_50_EXT_DT02"
+    },
+    {
+      "id": "SH-EXT-00-PH03",
+      "theme": "Extinction",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan extinction gaz - Level 00 - DT03",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-00-CHU-M3-E-69230",
+      "view_name": "SHA_SSI_00_69230_50_EXT_DT03"
+    },
+    {
+      "id": "SH-EXT-01-PH03",
+      "theme": "Extinction",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan extinction gaz - Level 01 - DT03",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH03-01-CHU-M3-E-69231",
+      "view_name": "SHA_SSI_01_69231_50_EXT_DT03"
+    },
+    {
+      "id": "SH-EXT-00-PH04",
+      "theme": "Extinction",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan extinction gaz - Level 00 - DT04",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-00-CHU-M3-E-69240",
+      "view_name": "SHA_SSI_00_69240_50_EXT_DT04"
+    },
+    {
+      "id": "SH-EXT-01-PH04",
+      "theme": "Extinction",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan extinction gaz - Level 01 - DT04",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH04-01-CHU-M3-E-69241",
+      "view_name": "SHA_SSI_01_69241_50_EXT_DT04"
+    },
+    {
+      "id": "SH-EXT-00-PH05",
+      "theme": "Extinction",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan extinction gaz - Level 00 - DT05",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-00-CHU-M3-E-69250",
+      "view_name": "SHA_SSI_00_69250_50_EXT_DT05"
+    },
+    {
+      "id": "SH-EXT-01-PH05",
+      "theme": "Extinction",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan extinction gaz - Level 01 - DT05",
+      "scale": "1:50",
+      "file_name": "FR-PAR14-PH05-01-CHU-M3-E-69251",
+      "view_name": "SHA_SSI_01_69251_50_EXT_DT05"
+    },
+    {
+      "id": "SH-SMSI-00",
+      "theme": "SMSI",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan SMSI - Level 00",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-00-CHU-M3-E-69301",
+      "view_name": "SHA_SSI_00_69301_100_SMSI"
+    },
+    {
+      "id": "SH-SMSI-01",
+      "theme": "SMSI",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan SMSI - Level 01",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-01-CHU-M3-E-69302",
+      "view_name": "SHA_SSI_01_69302_100_SMSI"
+    },
+    {
+      "id": "SH-SMSI-02",
+      "theme": "SMSI",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan SMSI - Level 02",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-02-CHU-M3-E-69303",
+      "view_name": "SHA_SSI_02_69303_100_SMSI"
+    },
+    {
+      "id": "SH-CAB-00-PH01",
+      "theme": "Cablage",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan de câblage SDI - Level 00 - DT01",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH01-00-CHU-M3-E-69410",
+      "view_name": "SHA_SSI_00_69410_100_CAB_DT01"
+    },
+    {
+      "id": "SH-CAB-01-PH01",
+      "theme": "Cablage",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH01",
+      "data_tenant": "DT01",
+      "title": "Plan de câblage SDI - Level 01 - DT01",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH01-01-CHU-M3-E-69411",
+      "view_name": "SHA_SSI_01_69411_100_CAB_DT01"
+    },
+    {
+      "id": "SH-CAB-00-PH02",
+      "theme": "Cablage",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan de câblage SDI - Level 00 - DT02",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH02-00-CHU-M3-E-69420",
+      "view_name": "SHA_SSI_00_69420_100_CAB_DT02"
+    },
+    {
+      "id": "SH-CAB-01-PH02",
+      "theme": "Cablage",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH02",
+      "data_tenant": "DT02",
+      "title": "Plan de câblage SDI - Level 01 - DT02",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH02-01-CHU-M3-E-69421",
+      "view_name": "SHA_SSI_01_69421_100_CAB_DT02"
+    },
+    {
+      "id": "SH-CAB-00-PH03",
+      "theme": "Cablage",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan de câblage SDI - Level 00 - DT03",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH03-00-CHU-M3-E-69430",
+      "view_name": "SHA_SSI_00_69430_100_CAB_DT03"
+    },
+    {
+      "id": "SH-CAB-01-PH03",
+      "theme": "Cablage",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH03",
+      "data_tenant": "DT03",
+      "title": "Plan de câblage SDI - Level 01 - DT03",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH03-01-CHU-M3-E-69431",
+      "view_name": "SHA_SSI_01_69431_100_CAB_DT03"
+    },
+    {
+      "id": "SH-CAB-00-PH04",
+      "theme": "Cablage",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan de câblage SDI - Level 00 - DT04",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH04-00-CHU-M3-E-69440",
+      "view_name": "SHA_SSI_00_69440_100_CAB_DT04"
+    },
+    {
+      "id": "SH-CAB-01-PH04",
+      "theme": "Cablage",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH04",
+      "data_tenant": "DT04",
+      "title": "Plan de câblage SDI - Level 01 - DT04",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH04-01-CHU-M3-E-69441",
+      "view_name": "SHA_SSI_01_69441_100_CAB_DT04"
+    },
+    {
+      "id": "SH-CAB-00-PH05",
+      "theme": "Cablage",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan de câblage SDI - Level 00 - DT05",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH05-00-CHU-M3-E-69450",
+      "view_name": "SHA_SSI_00_69450_100_CAB_DT05"
+    },
+    {
+      "id": "SH-CAB-01-PH05",
+      "theme": "Cablage",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "PH05",
+      "data_tenant": "DT05",
+      "title": "Plan de câblage SDI - Level 01 - DT05",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-PH05-01-CHU-M3-E-69451",
+      "view_name": "SHA_SSI_01_69451_100_CAB_DT05"
+    },
+    {
+      "id": "SH-SYN-00",
+      "theme": "Synthese",
+      "level": "00",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de synthèse SSI - Level 00",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-00-CHU-M3-E-69501",
+      "view_name": "SHA_SSI_00_69501_100_SYN"
+    },
+    {
+      "id": "SH-SYN-01",
+      "theme": "Synthese",
+      "level": "01",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de synthèse SSI - Level 01",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-01-CHU-M3-E-69502",
+      "view_name": "SHA_SSI_01_69502_100_SYN"
+    },
+    {
+      "id": "SH-SYN-02",
+      "theme": "Synthese",
+      "level": "02",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Plan de synthèse SSI - Level 02",
+      "scale": "1:100",
+      "file_name": "FR-PAR14-ZZZZ-02-CHU-M3-E-69503",
+      "view_name": "SHA_SSI_02_69503_100_SYN"
+    },
+    {
+      "id": "SH-SCH-PRINC",
+      "theme": "Schema",
+      "level": "XX",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Schéma de principe SSI",
+      "scale": "SANS",
+      "file_name": "FR-PAR14-ZZZZ-XX-CHU-M3-E-69901",
+      "view_name": "SHA_SSI_XX_69901_NE_Schema_Principe"
+    },
+    {
+      "id": "SH-SCH-ARCHI",
+      "theme": "Schema",
+      "level": "XX",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Architecture système CHUBB MZX",
+      "scale": "SANS",
+      "file_name": "FR-PAR14-ZZZZ-XX-CHU-M3-E-69902",
+      "view_name": "SHA_SSI_XX_69902_NE_Archi_Systeme"
+    },
+    {
+      "id": "SH-SCH-BOUCLES",
+      "theme": "Schema",
+      "level": "XX",
+      "building": "PAR14",
+      "phase": "ZZZZ",
+      "title": "Schéma des boucles de détection",
+      "scale": "SANS",
+      "file_name": "FR-PAR14-ZZZZ-XX-CHU-M3-E-69903",
+      "view_name": "SHA_SSI_XX_69903_NE_Schema_Boucles"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "NOM-DET-ALL",
+      "name": "Nomenclature des détecteurs",
+      "category": "Détecteurs",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-DET-DT01",
+      "name": "Nomenclature détecteurs - DT01",
+      "category": "Détecteurs",
+      "scope": "PH01 - DT01"
+    },
+    {
+      "id": "NOM-DET-DT02",
+      "name": "Nomenclature détecteurs - DT02",
+      "category": "Détecteurs",
+      "scope": "PH02 - DT02"
+    },
+    {
+      "id": "NOM-DET-DT03",
+      "name": "Nomenclature détecteurs - DT03",
+      "category": "Détecteurs",
+      "scope": "PH03 - DT03"
+    },
+    {
+      "id": "NOM-DET-DT04",
+      "name": "Nomenclature détecteurs - DT04",
+      "category": "Détecteurs",
+      "scope": "PH04 - DT04"
+    },
+    {
+      "id": "NOM-DET-DT05",
+      "name": "Nomenclature détecteurs - DT05",
+      "category": "Détecteurs",
+      "scope": "PH05 - DT05"
+    },
+    {
+      "id": "NOM-ASD",
+      "name": "Nomenclature détection par aspiration VESDA",
+      "category": "ASD",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-DM",
+      "name": "Nomenclature déclencheurs manuels",
+      "category": "Déclencheurs manuels",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-MOD",
+      "name": "Nomenclature modules E/S",
+      "category": "Modules",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-ISO",
+      "name": "Nomenclature isolateurs de boucle",
+      "category": "Isolateurs",
+      "scope": "Par boucle"
+    },
+    {
+      "id": "NOM-EXT",
+      "name": "Nomenclature équipements extinction",
+      "category": "Extinction",
+      "scope": "Par Data Hall"
+    },
+    {
+      "id": "NOM-SMSI",
+      "name": "Nomenclature équipements SMSI",
+      "category": "SMSI",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-ZONES",
+      "name": "Liste des zones SSI",
+      "category": "Zones",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "NOM-CABLES",
+      "name": "Nomenclature câbles SSI",
+      "category": "Câbles",
+      "scope": "Par boucle"
+    }
+  ],
+  "codification_tables": [
+    {
+      "id": "COD-ZA",
+      "title": "Codification des zones d'alarme",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "COD-ZD",
+      "title": "Codification des zones de détection",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "COD-ZS",
+      "title": "Codification des zones de mise en sécurité",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "COD-BOUCLES",
+      "title": "Codification des boucles CHUBB MZX",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "COD-ADRESSES",
+      "title": "Table d'adressage complète Apollo XP95",
+      "scope": "Par boucle"
+    },
+    {
+      "id": "COD-DT",
+      "title": "Codification des Data Tenants",
+      "scope": "Projet complet"
+    },
+    {
+      "id": "COD-DH",
+      "title": "Codification des Data Halls",
+      "scope": "Par Data Tenant"
+    }
+  ],
+  "warnings": []
+}

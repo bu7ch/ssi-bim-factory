@@ -1,0 +1,32 @@
+{
+  "version": 34,
+  "points": [
+    {
+      "id": "a4751e29",
+      "statement": "Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts.",
+      "source": "quantitatives.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:44.287Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "65d616cd",
+      "statement": "Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones.",
+      "source": "quantitatives.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:44.814Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "b54853ad",
+      "statement": "Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI vide signale une implantation incomplète en Agent 5.",
+      "source": "quantitatives.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:45.363Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

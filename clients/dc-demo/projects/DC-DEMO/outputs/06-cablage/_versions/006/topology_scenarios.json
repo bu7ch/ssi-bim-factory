@@ -1,0 +1,110 @@
+{
+  "topology_scenarios": [
+    {
+      "scenario_id": "S1",
+      "label": "Boucle SDI unique pour tout le site",
+      "network": "SDI",
+      "strategy": "single_loop",
+      "loops": [
+        {
+          "loop_id": "SDI-DEMO-L01",
+          "building": "DT01+FOH",
+          "estimated_points": 52,
+          "estimated_length_m": 780
+        }
+      ],
+      "pros": [
+        "Un seul ECS, câblage le plus court",
+        "Mise en service simple"
+      ],
+      "cons": [
+        "La boucle traverse les deux phases DEMO.01 et DEMO.02 : la mise en service d'une phase n'a plus de sens isolément",
+        "Une coupure affecte l'ensemble du site"
+      ],
+      "constructor_compatibility": "52 points sur 200 — compatible",
+      "estimated_total_cable_m": 780
+    },
+    {
+      "scenario_id": "S2",
+      "label": "Une boucle SDI par bâtiment",
+      "network": "SDI",
+      "strategy": "one_loop_per_building",
+      "loops": [
+        {
+          "loop_id": "SDI-DEMO-L01",
+          "building": "DT01",
+          "phase": "DEMO.01",
+          "estimated_points": 35,
+          "estimated_length_m": 420
+        },
+        {
+          "loop_id": "SDI-DEMO-L02",
+          "building": "FOH",
+          "phase": "DEMO.02",
+          "estimated_points": 17,
+          "estimated_length_m": 260
+        }
+      ],
+      "pros": [
+        "Une boucle = une phase : mise en service de DEMO.01 sans attendre DEMO.02",
+        "Charge par boucle très en dessous de la limite constructeur",
+        "Une coupure reste circonscrite à un bâtiment"
+      ],
+      "cons": [
+        "Deux départs de boucle depuis l'ECS",
+        "Pas de redondance de détection"
+      ],
+      "constructor_compatibility": "35 et 17 points sur 200 — compatible",
+      "estimated_total_cable_m": 680
+    },
+    {
+      "scenario_id": "S3",
+      "label": "Deux boucles redondantes sur le bâtiment DT01",
+      "network": "SDI",
+      "strategy": "two_loops_per_building_redundant",
+      "loops": [
+        {
+          "loop_id": "SDI-DEMO-DT01-L1",
+          "building": "DT01",
+          "phase": "DEMO.01",
+          "estimated_points": 18,
+          "estimated_length_m": 380,
+          "coverage": "salles serveurs"
+        },
+        {
+          "loop_id": "SDI-DEMO-DT01-L2",
+          "building": "DT01",
+          "phase": "DEMO.01",
+          "estimated_points": 17,
+          "estimated_length_m": 350,
+          "coverage": "locaux techniques"
+        },
+        {
+          "loop_id": "SDI-DEMO-FOH-L1",
+          "building": "FOH",
+          "phase": "DEMO.02",
+          "estimated_points": 17,
+          "estimated_length_m": 260
+        }
+      ],
+      "pros": [
+        "Redondance : une coupure n'affecte que la moitié du bâtiment technique",
+        "Découpage aligné sur les phases"
+      ],
+      "cons": [
+        "Câblage sensiblement plus long",
+        "Trois départs de boucle à gérer"
+      ],
+      "constructor_compatibility": "compatible",
+      "estimated_total_cable_m": 990
+    }
+  ],
+  "recommendation": {
+    "preferred_scenario": "S2",
+    "reason": "Le site est petit : la redondance de S3 coûte 40 % de câble supplémentaire sans exigence de disponibilité formalisée dans les entrées. S1 est écarté car une boucle unique mêlerait les phases DEMO.01 et DEMO.02, ce qui interdit une mise en service par phase."
+  },
+  "warnings": [
+    "Limite constructeur de 200 points par boucle issue de constructor-rules.md — aucun scénario ne s'en approche.",
+    "Les réseaux SMSI et extinction ne sont pas découpés en scénarios : un seul CMSI et une seule centrale d'extinction sur ce site."
+  ]
+}

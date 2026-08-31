@@ -1,0 +1,828 @@
+{
+  "agent": "agent8-livrables",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:43.767Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:45.906Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "sheets_populated.json",
+    "schedules_populated.json",
+    "codification_tables.json",
+    "quantitatives.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:45:56.036Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val"
+    },
+    {
+      "at": "2026-08-10T15:45:57.118Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:23:05.921Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:26:59.906Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 8 — Production des livrables"
+    },
+    {
+      "at": "2026-08-13T08:27:00.062Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:35:00.314Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:58.082Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val"
+    },
+    {
+      "at": "2026-08-13T09:36:58.293Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:21.663Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:21.842Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T10:06:22.024Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T10:06:22.203Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:27.162Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:27.350Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T10:07:27.537Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T10:07:27.735Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:51.913Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:52.117Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T12:51:52.314Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T12:51:52.515Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:46.722Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:46.925Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T13:14:47.127Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T13:14:47.330Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:05.151Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:15.098Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:15.288Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T13:17:15.503Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T13:17:15.701Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:06.043Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:16.678Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:16.889Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T13:23:17.105Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T13:23:17.317Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:24.772Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:35.357Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:35.567Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T13:24:35.775Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T13:24:35.982Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:08.261Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:26.195Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:26.453Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T13:43:26.715Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T13:43:26.972Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:24.813Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:39.305Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:39.529Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T14:47:39.757Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T14:47:39.984Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:42.042Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:54.356Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:54.587Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T14:48:54.822Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T14:48:55.058Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:38.372Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:51.330Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:51.571Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-13T14:50:51.817Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-13T14:50:52.061Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:42.565Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:57.937Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 8 feuilles peuplées sur 8 attendues, 3 nomenclatures renseignées, 1 tableau de codification de 64 lignes. Quantitatif global : 64 équipements, cohérent avec la sortie de l'Agent 5 (contrôle croisé val — 2 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:58.194Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T08:10:58.449Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement (content_check à 0) : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T08:10:58.702Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 2 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:51.984Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:08.598Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:09.021Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:09.384Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T12:03:09.758Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T12:03:10.139Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-14T12:03:10.510Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:01.726Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:19.121Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:19.507Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:19.908Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T13:01:20.359Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T13:01:20.745Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-14T13:01:21.136Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:05.804Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:23.769Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:24.171Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:24.575Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T13:02:24.972Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T13:02:25.371Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-14T13:02:25.777Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:26.316Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:45.776Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:46.207Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:46.625Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T13:04:47.051Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T13:04:47.467Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-14T13:04:47.908Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:43.556Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:52:04.380Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:04.820Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:52:05.263Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-14T14:52:05.688Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-14T14:52:06.120Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-14T14:52:06.552Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:21.659Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:57.280Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:17.289Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:17.783Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:18.228Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-17T09:21:18.677Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-17T09:21:19.128Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-17T09:21:19.577Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:21.954Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:42.884Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:43.354Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 28 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:43.822Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-17T09:26:44.290Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-17T09:26:44.754Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-17T09:26:45.226Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:40.056Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:30:02.022Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 29 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:02.508Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 30 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:30:02.986Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-17T10:30:03.462Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-17T10:30:03.948Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-17T10:30:04.436Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:09.569Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:32.072Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 31 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:32.575Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 32 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:33.074Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-17T12:50:33.595Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-17T12:50:34.102Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-17T12:50:34.603Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:20.142Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:43.245Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 33 — sous-étape passe-1 — mode démonstration — Plan de composition : 8 feuilles avec cartouche et légende, 3 nomenclatures, 1 tableau de codification, 1 quantitatif global. Chaque livrable porte son sélecteur ; les lignes et les totaux seront prod — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:43.767Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 34 — sous-étape passe-2 — mode démonstration — Passe 2 exécutée par le script de composition aval (aucun comptage fait par le LLM). — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:44.288Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Métadonnées de publication non fournies : indice C01 et date du jour appliqués par défaut, initiales des concepteurs à compléter dans brand.ts. »"
+    },
+    {
+      "at": "2026-08-17T15:13:44.815Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Les plans de zoning n'affichent aucun équipement : c'est leur objet, ils représentent les périmètres de zones. »"
+    },
+    {
+      "at": "2026-08-17T15:13:45.367Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Le plan SMSI ne porte aucun équipement : aucun dispositif de mise en sécurité n'est implanté sur le jeu de démonstration. Sur un projet réel, une feuille SMSI v »"
+    },
+    {
+      "at": "2026-08-17T15:13:45.906Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

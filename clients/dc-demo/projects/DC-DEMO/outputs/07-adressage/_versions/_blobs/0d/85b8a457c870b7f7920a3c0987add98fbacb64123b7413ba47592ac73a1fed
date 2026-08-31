@@ -1,0 +1,795 @@
+{
+  "constructor_rules_understood": {
+    "constructor": "CHUBB Aritech MxPro5 (saisi par le projeteur — valeurs de démonstration)",
+    "address_format": "L{loop:02d}-{point:03d}",
+    "max_points_per_loop": 200,
+    "reserved_ranges": [
+      {
+        "loop": "all",
+        "from": 1,
+        "to": 10,
+        "reason": "modules système"
+      }
+    ],
+    "increment": 1,
+    "non_addressable_types": [
+      "extinction_nozzle"
+    ],
+    "grouping_by_type": false,
+    "notes": "Aucune règle spécifique aux têtes d'aspiration n'a été fournie : une adresse par tête. Certains constructeurs comptent ces têtes pour plusieurs points de charge — à confirmer."
+  },
+  "addressing": [
+    {
+      "loop_id": "SDI-DEMO-L01",
+      "loop_number": 1,
+      "network": "SDI",
+      "building": "DT01",
+      "bus": "1",
+      "line": "1",
+      "total_points_addressed": 35,
+      "next_available_address": "L01-046",
+      "points": [
+        {
+          "sequence": 1,
+          "equipment_ref": "EQ-SP-00-101-ASP-1",
+          "space_id": "SP-00-101",
+          "equipment_type": "aspiration_network",
+          "address": "L01-011",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-011",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-001"
+          }
+        },
+        {
+          "sequence": 2,
+          "equipment_ref": "EQ-SP-00-101-DM-1",
+          "space_id": "SP-00-101",
+          "equipment_type": "manual_call_point",
+          "address": "L01-012",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-012",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-001"
+          }
+        },
+        {
+          "sequence": 3,
+          "equipment_ref": "EQ-SP-00-101-DM-2",
+          "space_id": "SP-00-101",
+          "equipment_type": "manual_call_point",
+          "address": "L01-013",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-013",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-001"
+          }
+        },
+        {
+          "sequence": 4,
+          "equipment_ref": "EQ-SP-00-101-IA-1",
+          "space_id": "SP-00-101",
+          "equipment_type": "action_indicator",
+          "address": "L01-014",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-014",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-001"
+          }
+        },
+        {
+          "sequence": 5,
+          "equipment_ref": "EQ-SP-00-102-ASP-1",
+          "space_id": "SP-00-102",
+          "equipment_type": "aspiration_network",
+          "address": "L01-015",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-015",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-002"
+          }
+        },
+        {
+          "sequence": 6,
+          "equipment_ref": "EQ-SP-00-102-DM-1",
+          "space_id": "SP-00-102",
+          "equipment_type": "manual_call_point",
+          "address": "L01-016",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-016",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-002"
+          }
+        },
+        {
+          "sequence": 7,
+          "equipment_ref": "EQ-SP-00-102-DM-2",
+          "space_id": "SP-00-102",
+          "equipment_type": "manual_call_point",
+          "address": "L01-017",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-017",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-002"
+          }
+        },
+        {
+          "sequence": 8,
+          "equipment_ref": "EQ-SP-00-102-IA-1",
+          "space_id": "SP-00-102",
+          "equipment_type": "action_indicator",
+          "address": "L01-018",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-018",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-002"
+          }
+        },
+        {
+          "sequence": 9,
+          "equipment_ref": "EQ-SP-00-103-DO-1",
+          "space_id": "SP-00-103",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-019",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-019",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-003"
+          }
+        },
+        {
+          "sequence": 10,
+          "equipment_ref": "EQ-SP-00-103-DO-2",
+          "space_id": "SP-00-103",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-020",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-020",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-003"
+          }
+        },
+        {
+          "sequence": 11,
+          "equipment_ref": "EQ-SP-00-103-DM-1",
+          "space_id": "SP-00-103",
+          "equipment_type": "manual_call_point",
+          "address": "L01-021",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-021",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-003"
+          }
+        },
+        {
+          "sequence": 12,
+          "equipment_ref": "EQ-SP-00-103-IA-1",
+          "space_id": "SP-00-103",
+          "equipment_type": "action_indicator",
+          "address": "L01-022",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-022",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-003"
+          }
+        },
+        {
+          "sequence": 13,
+          "equipment_ref": "EQ-SP-00-104-DT-1",
+          "space_id": "SP-00-104",
+          "equipment_type": "heat_detector",
+          "address": "L01-023",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-023",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-004"
+          }
+        },
+        {
+          "sequence": 14,
+          "equipment_ref": "EQ-SP-00-104-DT-2",
+          "space_id": "SP-00-104",
+          "equipment_type": "heat_detector",
+          "address": "L01-024",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-024",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-004"
+          }
+        },
+        {
+          "sequence": 15,
+          "equipment_ref": "EQ-SP-00-104-DM-1",
+          "space_id": "SP-00-104",
+          "equipment_type": "manual_call_point",
+          "address": "L01-025",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-025",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-004"
+          }
+        },
+        {
+          "sequence": 16,
+          "equipment_ref": "EQ-SP-00-104-IA-1",
+          "space_id": "SP-00-104",
+          "equipment_type": "action_indicator",
+          "address": "L01-026",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-026",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-004"
+          }
+        },
+        {
+          "sequence": 17,
+          "equipment_ref": "EQ-SP-00-105-DO-1",
+          "space_id": "SP-00-105",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-027",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-027",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-005"
+          }
+        },
+        {
+          "sequence": 18,
+          "equipment_ref": "EQ-SP-00-105-IA-1",
+          "space_id": "SP-00-105",
+          "equipment_type": "action_indicator",
+          "address": "L01-028",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-028",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-005"
+          }
+        },
+        {
+          "sequence": 19,
+          "equipment_ref": "EQ-SP-00-106-DO-1",
+          "space_id": "SP-00-106",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-029",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-029",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 20,
+          "equipment_ref": "EQ-SP-00-106-DO-2",
+          "space_id": "SP-00-106",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-030",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-030",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 21,
+          "equipment_ref": "EQ-SP-00-106-DO-3",
+          "space_id": "SP-00-106",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-031",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-031",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 22,
+          "equipment_ref": "EQ-SP-00-106-DO-4",
+          "space_id": "SP-00-106",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-032",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-032",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 23,
+          "equipment_ref": "EQ-SP-00-106-DM-1",
+          "space_id": "SP-00-106",
+          "equipment_type": "manual_call_point",
+          "address": "L01-033",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-033",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 24,
+          "equipment_ref": "EQ-SP-00-106-DM-2",
+          "space_id": "SP-00-106",
+          "equipment_type": "manual_call_point",
+          "address": "L01-034",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-034",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-006"
+          }
+        },
+        {
+          "sequence": 25,
+          "equipment_ref": "EQ-SP-00-107-DO-1",
+          "space_id": "SP-00-107",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-035",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-035",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-007"
+          }
+        },
+        {
+          "sequence": 26,
+          "equipment_ref": "EQ-SP-00-107-DO-2",
+          "space_id": "SP-00-107",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-036",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-036",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-007"
+          }
+        },
+        {
+          "sequence": 27,
+          "equipment_ref": "EQ-SP-00-107-DM-1",
+          "space_id": "SP-00-107",
+          "equipment_type": "manual_call_point",
+          "address": "L01-037",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-037",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-007"
+          }
+        },
+        {
+          "sequence": 28,
+          "equipment_ref": "EQ-SP-00-107-IA-1",
+          "space_id": "SP-00-107",
+          "equipment_type": "action_indicator",
+          "address": "L01-038",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-038",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-00-007"
+          }
+        },
+        {
+          "sequence": 29,
+          "equipment_ref": "EQ-SP-01-202-DT-1",
+          "space_id": "SP-01-202",
+          "equipment_type": "heat_detector",
+          "address": "L01-039",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-039",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-001"
+          }
+        },
+        {
+          "sequence": 30,
+          "equipment_ref": "EQ-SP-01-202-DT-2",
+          "space_id": "SP-01-202",
+          "equipment_type": "heat_detector",
+          "address": "L01-040",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-040",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-001"
+          }
+        },
+        {
+          "sequence": 31,
+          "equipment_ref": "EQ-SP-01-202-DM-1",
+          "space_id": "SP-01-202",
+          "equipment_type": "manual_call_point",
+          "address": "L01-041",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-041",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-001"
+          }
+        },
+        {
+          "sequence": 32,
+          "equipment_ref": "EQ-SP-01-202-IA-1",
+          "space_id": "SP-01-202",
+          "equipment_type": "action_indicator",
+          "address": "L01-042",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-042",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-001"
+          }
+        },
+        {
+          "sequence": 33,
+          "equipment_ref": "EQ-SP-01-204-DO-1",
+          "space_id": "SP-01-204",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L01-043",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-043",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-002"
+          }
+        },
+        {
+          "sequence": 34,
+          "equipment_ref": "EQ-SP-01-204-DM-1",
+          "space_id": "SP-01-204",
+          "equipment_type": "manual_call_point",
+          "address": "L01-044",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-044",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-002"
+          }
+        },
+        {
+          "sequence": 35,
+          "equipment_ref": "EQ-SP-01-204-IA-1",
+          "space_id": "SP-01-204",
+          "equipment_type": "action_indicator",
+          "address": "L01-045",
+          "shared_parameters": {
+            "DEMO_Adresse": "L01-045",
+            "DEMO_Boucle": "SDI-DEMO-L01",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "1",
+            "DEMO_Zone_Detection": "ZD-DT01-01-002"
+          }
+        }
+      ],
+      "not_addressable_count": 0
+    },
+    {
+      "loop_id": "SDI-DEMO-L02",
+      "loop_number": 2,
+      "network": "SDI",
+      "building": "FOH",
+      "bus": "1",
+      "line": "2",
+      "total_points_addressed": 17,
+      "next_available_address": "L02-028",
+      "points": [
+        {
+          "sequence": 1,
+          "equipment_ref": "EQ-SP-00-108-DO-1",
+          "space_id": "SP-00-108",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-011",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-011",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 2,
+          "equipment_ref": "EQ-SP-00-108-DO-2",
+          "space_id": "SP-00-108",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-012",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-012",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 3,
+          "equipment_ref": "EQ-SP-00-108-DO-3",
+          "space_id": "SP-00-108",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-013",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-013",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 4,
+          "equipment_ref": "EQ-SP-00-108-DO-4",
+          "space_id": "SP-00-108",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-014",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-014",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 5,
+          "equipment_ref": "EQ-SP-00-108-DM-1",
+          "space_id": "SP-00-108",
+          "equipment_type": "manual_call_point",
+          "address": "L02-015",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-015",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 6,
+          "equipment_ref": "EQ-SP-00-108-DM-2",
+          "space_id": "SP-00-108",
+          "equipment_type": "manual_call_point",
+          "address": "L02-016",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-016",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 7,
+          "equipment_ref": "EQ-SP-00-108-IA-1",
+          "space_id": "SP-00-108",
+          "equipment_type": "action_indicator",
+          "address": "L02-017",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-017",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-00-001"
+          }
+        },
+        {
+          "sequence": 8,
+          "equipment_ref": "EQ-SP-01-201-DO-1",
+          "space_id": "SP-01-201",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-018",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-018",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-001"
+          }
+        },
+        {
+          "sequence": 9,
+          "equipment_ref": "EQ-SP-01-201-DO-2",
+          "space_id": "SP-01-201",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-019",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-019",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-001"
+          }
+        },
+        {
+          "sequence": 10,
+          "equipment_ref": "EQ-SP-01-201-DO-3",
+          "space_id": "SP-01-201",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-020",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-020",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-001"
+          }
+        },
+        {
+          "sequence": 11,
+          "equipment_ref": "EQ-SP-01-201-DM-1",
+          "space_id": "SP-01-201",
+          "equipment_type": "manual_call_point",
+          "address": "L02-021",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-021",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-001"
+          }
+        },
+        {
+          "sequence": 12,
+          "equipment_ref": "EQ-SP-01-201-IA-1",
+          "space_id": "SP-01-201",
+          "equipment_type": "action_indicator",
+          "address": "L02-022",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-022",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-001"
+          }
+        },
+        {
+          "sequence": 13,
+          "equipment_ref": "EQ-SP-01-203-DO-1",
+          "space_id": "SP-01-203",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-023",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-023",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-002"
+          }
+        },
+        {
+          "sequence": 14,
+          "equipment_ref": "EQ-SP-01-203-DO-2",
+          "space_id": "SP-01-203",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-024",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-024",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-002"
+          }
+        },
+        {
+          "sequence": 15,
+          "equipment_ref": "EQ-SP-01-203-DO-3",
+          "space_id": "SP-01-203",
+          "equipment_type": "smoke_detector_optical",
+          "address": "L02-025",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-025",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-002"
+          }
+        },
+        {
+          "sequence": 16,
+          "equipment_ref": "EQ-SP-01-203-DM-1",
+          "space_id": "SP-01-203",
+          "equipment_type": "manual_call_point",
+          "address": "L02-026",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-026",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-002"
+          }
+        },
+        {
+          "sequence": 17,
+          "equipment_ref": "EQ-SP-01-203-DM-2",
+          "space_id": "SP-01-203",
+          "equipment_type": "manual_call_point",
+          "address": "L02-027",
+          "shared_parameters": {
+            "DEMO_Adresse": "L02-027",
+            "DEMO_Boucle": "SDI-DEMO-L02",
+            "DEMO_BUS": "1",
+            "DEMO_Ligne": "2",
+            "DEMO_Zone_Detection": "ZD-FOH-01-002"
+          }
+        }
+      ],
+      "not_addressable_count": 0
+    }
+  ],
+  "warnings": [
+    "Têtes d'aspiration comptées pour 1 point de charge. Si le matériel retenu les compte pour davantage, la charge réelle des boucles est sous-estimée.",
+    "Aucune règle de regroupement par type reçue : détecteurs, déclencheurs manuels et indicateurs d'action se suivent dans l'ordre de parcours de la boucle.",
+    "Les 12 buses d'extinction sont déclarées non adressables, d'après les règles constructeur : elles sont commandées par la centrale d'extinction, pas par la boucle SDI."
+  ],
+  "qa_report": {
+    "total_loops_planned": 2,
+    "total_points_planned": 52,
+    "ready_for_next_agent": true,
+    "total_equipment_addressed": 52,
+    "total_loops_processed": 2,
+    "unaddressed_equipment_count": 0,
+    "not_addressable_equipment_count": 0,
+    "duplicate_addresses_detected": 0,
+    "loops_within_limits": true,
+    "computed_by": "script d'attribution aval (platform/src/lib/addressing.ts)",
+    "computed_at": "2026-08-17T10:29:58.312Z"
+  }
+}

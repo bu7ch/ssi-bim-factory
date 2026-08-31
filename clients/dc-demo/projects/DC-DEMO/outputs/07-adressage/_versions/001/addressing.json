@@ -1,0 +1,24 @@
+{
+  "constructor_rules_understood": {
+    "constructor": "CHUBB Aritech MxPro5",
+    "address_format": "L{loop:02d}-{point:03d}",
+    "max_points_per_loop": 200,
+    "max_bus": 2,
+    "max_lines_per_bus": 4,
+    "reserved_ranges": [
+      {
+        "loop": "all",
+        "from": 1,
+        "to": 10,
+        "reason": "modules système"
+      }
+    ],
+    "increment": 1,
+    "grouping_by_type": false,
+    "specific_constraints": [
+      "Les têtes d'aspiration sont traitées comme un point unique (à confirmer si le constructeur les compte différemment).",
+      "Les buses d'extinction ne sont pas adressables (commandées par la centrale d'extinction, pas par la boucle SDI)."
+    ],
+    "notes": "Valeurs de démonstration — ne proviennent d'aucune documentation constructeur réelle."
+  }
+}

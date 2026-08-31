@@ -1,0 +1,904 @@
+{
+  "agent": "agent3-zoning",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:28.056Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:29.688Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "zones.json",
+    "space_zone_mapping.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:42:20.307Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser"
+    },
+    {
+      "at": "2026-08-10T15:42:22.266Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-10T16:16:09.183Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser"
+    },
+    {
+      "at": "2026-08-10T16:16:51.374Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:10.468Z",
+      "action": "invalidated",
+      "by": "projeteur",
+      "detail": "Validation retirée — les agents aval sont rebloqués"
+    },
+    {
+      "at": "2026-08-12T14:22:42.655Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:21:47.748Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 3 — Création du zoning"
+    },
+    {
+      "at": "2026-08-13T08:21:47.882Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:55.181Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode réel — # Analyse et création du zoning SSI — Projet DC-DEMO"
+    },
+    {
+      "at": "2026-08-13T08:34:55.697Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:55.511Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser"
+    },
+    {
+      "at": "2026-08-13T09:36:55.859Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:59:00.421Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T09:59:27.528Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Arbitré — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). » · Vu avec le CP : ZDA non applicable sur MxPro5, acté le 13/08."
+    },
+    {
+      "at": "2026-08-13T09:59:27.714Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "À corriger — « Règle « une ZMS par bâtiment » appliquée par défaut — à valider avec le CCFSSI si un découpage par compartiment coupe-feu est attendu. » · Découpage par compartiment attendu."
+    },
+    {
+      "at": "2026-08-13T09:59:27.901Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu. Champ extinction_agent à confirmer avant l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T09:59:28.285Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut — à valider avec le CCFSSI si un découpage par compartiment coupe-feu est attendu. » · Confirmé : une ZMS par bâtiment convient."
+    },
+    {
+      "at": "2026-08-13T09:59:28.477Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s), dont 1 arbitré(s)"
+    },
+    {
+      "at": "2026-08-13T10:05:43.107Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:14.621Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:14.813Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T10:06:15.005Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T10:06:15.201Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T10:06:15.402Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:19.614Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:19.820Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T10:07:20.048Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T10:07:20.256Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T10:07:20.467Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:43.850Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:44.067Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T12:51:44.283Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T12:51:44.502Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T12:51:44.719Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:38.286Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:38.506Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T13:14:38.730Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T13:14:38.953Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T13:14:39.178Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:06.180Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:08.852Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:09.058Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T13:17:09.264Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T13:17:09.468Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T13:17:09.678Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:07.158Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:10.010Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:10.319Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T13:23:10.551Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T13:23:10.768Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T13:23:10.986Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:25.871Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:28.701Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:28.923Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T13:24:29.150Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T13:24:29.421Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T13:24:29.649Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:09.462Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:13.402Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:13.744Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T13:43:14.084Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T13:43:14.431Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T13:43:14.780Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:27.547Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:31.328Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:31.571Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T14:47:31.818Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T14:47:32.063Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T14:47:32.320Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:43.419Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:46.671Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:46.928Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T14:48:47.186Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T14:48:47.441Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T14:48:47.699Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:39.802Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:43.222Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:43.490Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-13T14:50:43.757Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-13T14:50:44.025Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-13T14:50:44.297Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:43.984Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:47.515Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:47.792Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T08:10:48.069Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T08:10:48.347Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T08:10:48.628Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:53.802Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:02:57.527Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:02:57.820Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T12:02:58.108Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T12:02:58.402Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T12:02:58.700Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:03.677Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:07.581Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:07.884Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T13:01:08.186Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T13:01:08.487Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T13:01:08.797Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:07.887Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:11.886Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:12.198Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T13:02:12.510Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T13:02:12.823Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T13:02:13.141Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:28.470Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:32.765Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:33.179Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T13:04:33.514Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T13:04:33.850Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T13:04:34.298Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:46.123Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:50.937Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:51.268Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-14T14:51:51.605Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-14T14:51:51.938Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-14T14:51:52.279Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:23.848Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:59.448Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:03.984Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:04.334Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-17T09:21:04.686Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-17T09:21:05.038Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-17T09:21:05.399Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:24.317Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:29.099Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:29.474Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-17T09:26:29.839Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-17T09:26:30.212Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-17T09:26:30.580Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:42.538Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:47.530Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 25 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:47.909Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-17T10:29:48.301Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-17T10:29:48.709Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-17T10:29:49.094Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:12.064Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:17.182Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 26 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:17.566Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-17T12:50:17.955Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-17T12:50:18.367Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-17T12:50:18.765Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:22.755Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:28.056Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 27 — mode démonstration — 12 Zones de Détection (une par local, règle par défaut en l'absence de regroupement autorisé par le CCTP), 2 Zones de Mise en Sécurité (une par bâtiment) et 2 Zones d'Extinction gaz sur les salles ser — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:28.463Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Règle « une ZMS par bâtiment » appliquée par défaut, le CCFSSI ne précisant pas le découpage. — Un découpage par compartiment coupe-feu porterait les ZMS de 2 à »"
+    },
+    {
+      "at": "2026-08-17T15:13:28.872Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Agent d'extinction non figé : le CCTP ne précise pas le gaz retenu pour les 2 ZE. — Le choix conditionne le volume de gaz, donc les calculs de l'Agent 10 et les »"
+    },
+    {
+      "at": "2026-08-17T15:13:29.281Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Aucune ZDA générée : la notion dépend du matériel constructeur (voir Agent 7). »"
+    },
+    {
+      "at": "2026-08-17T15:13:29.688Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

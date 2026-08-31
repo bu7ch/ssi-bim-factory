@@ -1,0 +1,228 @@
+{
+  "sheets_populated": [
+    {
+      "sheet_id": "SH-ZON-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan de zoning — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-ZON-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_ZONING_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 0,
+        "expected_from_agent5": 0,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-ZON-01",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan de zoning — Niveau 01",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-ZON-01"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_ZONING_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 0,
+        "expected_from_agent5": 0,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-SDI-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan SDI — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-SDI-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_SDI_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 35,
+        "expected_from_agent5": 35,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-SDI-01",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan SDI — Niveau 01",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-SDI-01"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_SDI_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 17,
+        "expected_from_agent5": 17,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-SMSI-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan SMSI — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-SMSI-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_SMSI_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 3,
+        "expected_from_agent5": 3,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-EXT-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan extinction — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-EXT-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_EXTINCTION_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 12,
+        "expected_from_agent5": 12,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-ASP-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan détection par aspiration — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-ASP-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_ASPIRATION_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 2,
+        "expected_from_agent5": 2,
+        "match": true
+      }
+    },
+    {
+      "sheet_id": "SH-CAB-00",
+      "sheet_number_from_agent1": "XXXXX",
+      "cartouche": {
+        "state": "PUB",
+        "revision": "C01",
+        "revision_date": "2026-08-10",
+        "designers": "XXX - XXX - XXX",
+        "modifications": "PREMIÈRE DIFFUSION",
+        "title": "Plan de câblage — Niveau 00",
+        "phase": "DEMO.01"
+      },
+      "views_referenced": [
+        "V-CAB-00"
+      ],
+      "legends_placed": [
+        {
+          "legend_id": "LEG_CABLAGE_STANDARD",
+          "source_library": "shared-libraries/legend-templates/",
+          "position": "bottom_right"
+        }
+      ],
+      "content_check": {
+        "equipment_visible_count": 52,
+        "expected_from_agent5": 52,
+        "match": true
+      }
+    }
+  ]
+}

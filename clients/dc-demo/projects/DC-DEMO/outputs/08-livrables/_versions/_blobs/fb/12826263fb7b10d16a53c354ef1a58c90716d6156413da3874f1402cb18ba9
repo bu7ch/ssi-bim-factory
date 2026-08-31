@@ -1,0 +1,22 @@
+{
+  "codification_tables": [
+    {
+      "table_id": "CODIF-SSI-DEMO",
+      "title": "Tableau de codification SSI — projet DC-DEMO",
+      "scope": {},
+      "displayed_fields": [
+        "equipment_ref",
+        "address",
+        "equipment_type",
+        "space_id",
+        "level",
+        "building",
+        "loop_id",
+        "zone_detection",
+        "phase"
+      ],
+      "rows": "computed_by_downstream_script",
+      "total_rows": "computed_by_downstream_script"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 26,
+  "points": [
+    {
+      "id": "fc1e3131",
+      "statement": "Thème « Plans DOE » non décliné : hors périmètre de la phase courante (voir roadmap Agent 12).",
+      "source": "project_tree.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:24.395Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "062eb203",
+      "statement": "Numéros de feuille laissés en XXXXX : la codification de la Volume Strategy ne couvre pas le lot SSI. Confirmation BIM Manager requise avant diffusion.",
+      "source": "sheets.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:24.827Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "bbf95db1",
+      "statement": "Aucun code originator/rôle SSI dans la Volume Strategy de la convention BIM — à confirmer auprès du BIM Manager avant nommage définitif des fichiers.",
+      "source": "schedules.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:25.289Z",
+      "answered_by": "projeteur"
+    },
+    {
+      "id": "a9baaf3b",
+      "statement": "Le préfixe DEMO_ suppose que l'entreprise responsable du lot SSI est celle déclarée dans project.md — à confirmer.",
+      "source": "schedules.json",
+      "verdict": "accepted",
+      "comment": null,
+      "answered_at": "2026-08-17T15:13:25.726Z",
+      "answered_by": "projeteur"
+    }
+  ]
+}

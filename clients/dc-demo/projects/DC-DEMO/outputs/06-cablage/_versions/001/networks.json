@@ -1,0 +1,20 @@
+{
+  "controllers": [
+    {
+      "id": "ECS-DT01",
+      "type": "ECS",
+      "building": "DT01",
+      "level": "00",
+      "space_id": "SP-00-LT-ECS",
+      "max_loops": 4,
+      "max_points_per_loop": 200
+    },
+    {
+      "id": "CMSI-DT01",
+      "type": "CMSI",
+      "building": "DT01",
+      "level": "00",
+      "space_id": "SP-00-LT-CMSI"
+    }
+  ]
+}

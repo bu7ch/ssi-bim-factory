@@ -1,0 +1,9 @@
+{
+  "cable_segment_id": "CBL-SDI-DT01-L1-001",
+  "path_sequence": [
+    "CDC-DT01-N00-01",
+    "CDC-DT01-N00-02",
+    "DERIV-SP-00-101"
+  ],
+  "estimated_length_m": 24
+}

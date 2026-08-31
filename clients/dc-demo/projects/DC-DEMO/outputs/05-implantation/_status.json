@@ -1,0 +1,838 @@
+{
+  "agent": "agent5-implantation",
+  "ready_for_next_agent": true,
+  "produced_at": "2026-08-17T15:13:32.593Z",
+  "produced_by": "demo",
+  "validated_at": "2026-08-17T15:13:34.160Z",
+  "validated_by": "projeteur",
+  "override": null,
+  "not_applicable": null,
+  "files": [
+    "placement_specifications.json",
+    "family_mapping.json"
+  ],
+  "journal": [
+    {
+      "at": "2026-08-10T15:43:22.582Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1"
+    },
+    {
+      "at": "2026-08-10T15:43:24.432Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-12T14:22:29.972Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T08:23:02.451Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — # Agent 5 — Implantation automatique"
+    },
+    {
+      "at": "2026-08-13T08:23:02.597Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T08:34:57.121Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T09:36:56.541Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 2 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1"
+    },
+    {
+      "at": "2026-08-13T09:36:56.762Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-13T10:06:16.693Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 3 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:06:16.866Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T10:06:17.043Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T10:06:17.220Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T10:06:17.396Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T10:07:21.820Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 4 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T10:07:22.004Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T10:07:22.195Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T10:07:22.385Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T10:07:22.576Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T12:51:46.119Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 5 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T12:51:46.313Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T12:51:46.507Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T12:51:46.703Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T12:51:46.909Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:14:40.647Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 6 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:14:40.846Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T13:14:41.045Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T13:14:41.246Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T13:14:41.449Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:17:05.802Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:17:11.005Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 7 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:17:11.223Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T13:17:11.409Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T13:17:11.593Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T13:17:11.787Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:23:06.742Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:23:12.481Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 8 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:23:12.680Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T13:23:12.882Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T13:23:13.101Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T13:23:13.316Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:24:25.466Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:24:31.124Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 9 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:24:31.327Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T13:24:31.530Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T13:24:31.739Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T13:24:31.948Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T13:43:09.012Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T13:43:16.419Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 10 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T13:43:17.192Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T13:43:17.964Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T13:43:18.737Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T13:43:19.505Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:47:26.700Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:47:34.253Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 11 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:47:34.487Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T14:47:34.715Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T14:47:34.950Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T14:47:35.185Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:48:42.931Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:48:49.517Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 12 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:48:49.759Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T14:48:49.991Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T14:48:50.230Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T14:48:50.469Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-13T14:50:39.294Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-13T14:50:46.221Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 13 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-13T14:50:46.468Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-13T14:50:46.711Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-13T14:50:46.967Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-13T14:50:47.224Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T08:10:43.455Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T08:10:50.604Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 14 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T08:10:50.861Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T08:10:51.121Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T08:10:51.380Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T08:10:51.643Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T12:02:53.238Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T12:03:00.824Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 15 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T12:03:01.091Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T12:03:01.368Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T12:03:01.640Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T12:03:01.921Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:01:03.089Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:01:11.012Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 16 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:01:11.295Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T13:01:11.582Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T13:01:11.867Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T13:01:12.156Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:02:07.237Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:02:15.440Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 17 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:02:15.733Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T13:02:16.029Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T13:02:16.321Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T13:02:16.615Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T13:04:27.842Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T13:04:36.749Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 18 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T13:04:37.115Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T13:04:37.533Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T13:04:37.841Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T13:04:38.168Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-14T14:51:45.469Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-14T14:51:54.646Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 19 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-14T14:51:55.049Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-14T14:51:55.367Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-14T14:51:55.683Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-14T14:51:56.007Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:18:23.183Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:20:58.773Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:21:07.912Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 20 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:21:08.242Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-17T09:21:08.575Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-17T09:21:08.914Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-17T09:21:09.260Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T09:26:23.582Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T09:26:33.206Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 21 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T09:26:33.546Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-17T09:26:33.905Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-17T09:26:34.250Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-17T09:26:34.609Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T10:29:41.778Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T10:29:51.868Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 22 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T10:29:52.238Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-17T10:29:52.599Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-17T10:29:52.976Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-17T10:29:53.345Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T12:50:11.284Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T12:50:21.579Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 23 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T12:50:21.950Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-17T12:50:22.346Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-17T12:50:22.726Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-17T12:50:23.106Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    },
+    {
+      "at": "2026-08-17T15:13:21.952Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-17T15:13:32.593Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 24 — mode démonstration — Spécifications de placement produites pour 64 équipements sur 12 locaux : 2 réseaux d'aspiration, 20 détecteurs optiques, 4 détecteurs thermiques, 16 déclencheurs manuels, 10 indicateurs d'action et 1 — 3 point(s) de vigilance à trancher"
+    },
+    {
+      "at": "2026-08-17T15:13:32.983Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « Quantité de buses d'extinction fixée provisoirement à 6 par salle : à confirmer par la note de dimensionnement de l'Agent 10. »"
+    },
+    {
+      "at": "2026-08-17T15:13:33.375Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « CCTP non fourni : toutes les règles de placement viennent des règles générales SSI et des fiches de l'Agent 4. »"
+    },
+    {
+      "at": "2026-08-17T15:13:33.768Z",
+      "action": "vigilance",
+      "by": "projeteur",
+      "detail": "Accepté — « SP-00-107 : type de plafond inconnu, l'altitude de pose des détecteurs devra être confirmée à l'exécution Dynamo. »"
+    },
+    {
+      "at": "2026-08-17T15:13:34.160Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — 3 point(s) de vigilance tranché(s)"
+    }
+  ]
+}

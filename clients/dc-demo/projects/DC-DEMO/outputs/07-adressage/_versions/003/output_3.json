@@ -1,0 +1,44 @@
+{
+  "agent": "Agent 7 - Adressage",
+  "status": "blocked",
+  "blocking_reason": "Aucune sortie validée de l'Agent 6 disponible (status: blocked, ready_for_next_agent: false)",
+  "required_inputs": [
+    "Agent 6 networks[] avec points_sequence par boucle et ready_for_next_agent: true"
+  ],
+  "constructor_rules_understood": {
+    "constructor": "CHUBB Aritech MxPro5",
+    "address_format": "L{loop:02d}-{point:03d}",
+    "max_points_per_loop": 200,
+    "max_bus": 2,
+    "max_lines_per_bus": 4,
+    "reserved_ranges": [
+      {
+        "loop": "all",
+        "from": 1,
+        "to": 10,
+        "reason": "modules système"
+      }
+    ],
+    "increment": 1,
+    "grouping_by_type": false,
+    "specific_constraints": [
+      "Les têtes d'aspiration sont traitées comme un point unique (à confirmer).",
+      "Les buses d'extinction ne sont pas adressables."
+    ],
+    "notes": "Valeurs de démonstration — ne proviennent d'aucune documentation constructeur réelle."
+  },
+  "addressing": [],
+  "warnings": [
+    "Sortie Agent 6 bloquée — impossible d'adresser sans équipements répartis en boucles.",
+    "Les têtes d'aspiration seront comptées comme 1 point. Si le constructeur les compte différemment, la charge réelle des boucles sera sous-estimée. À confirmer.",
+    "Règles constructeur marquées comme 'valeurs de démonstration' — à valider avec documentation officielle sur projet réel."
+  ],
+  "qa_report": {
+    "total_equipment_addressed": 0,
+    "total_loops_processed": 0,
+    "unaddressed_equipment_count": "N/A",
+    "duplicate_addresses_detected": "N/A",
+    "loops_within_limits": "N/A",
+    "ready_for_next_agent": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sheets": [
+    { "id": "ZON-00", "theme": "Zoning", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan de zoning — Niveau 00", "scale": "1:100" },
+    { "id": "ZON-01", "theme": "Zoning", "level": "01", "building": "DT01", "phase": "DEMO.01", "title": "Plan de zoning — Niveau 01", "scale": "1:100" },
+    { "id": "SDI-00", "theme": "SDI", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan SDI — Niveau 00", "scale": "1:100" },
+    { "id": "SDI-01", "theme": "SDI", "level": "01", "building": "DT01", "phase": "DEMO.01", "title": "Plan SDI — Niveau 01", "scale": "1:100" },
+    { "id": "SMSI-00", "theme": "SMSI", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan SMSI — Niveau 00", "scale": "1:100" },
+    { "id": "EXT-00", "theme": "Extinction", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan extinction — Niveau 00", "scale": "1:100" },
+    { "id": "ASP-00", "theme": "Aspiration", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan détection par aspiration — Niveau 00", "scale": "1:100" },
+    { "id": "CAB-00", "theme": "Cablage", "level": "00", "building": "DT01", "phase": "DEMO.01", "title": "Plan de câblage — Niveau 00", "scale": "1:100" }
+  ],
+  "schedules": [
+    { "id": "NOM-SDI-EQUIPEMENTS", "name": "Nomenclature équipements SDI", "category": "Détecteurs", "scope": "projet complet, groupé par boucle" },
+    { "id": "NOM-EXT-EQUIPEMENTS", "name": "Nomenclature équipements extinction", "category": "Extinction", "scope": "projet complet, groupé par zone d'extinction" },
+    { "id": "NOM-ESPACES", "name": "Nomenclature des espaces SSI", "category": "Espaces", "scope": "projet complet, groupé par niveau" }
+  ],
+  "codification_tables": [
+    { "id": "CODIF-SSI-DEMO", "title": "Tableau de codification SSI", "scope": "projet complet" }
+  ]
+}
