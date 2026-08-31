@@ -1,0 +1,11 @@
+[
+  {
+    "at": "2026-08-31T14:01:21.362Z",
+    "agent": "agent1-preparation-maquette",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 5411,
+    "output_tokens": 2216,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+  }
+]

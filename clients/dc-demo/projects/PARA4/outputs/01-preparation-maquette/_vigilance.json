@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "points": [
+    {
+      "id": "78335f4f",
+      "statement": "Convention BIM (bim-convention.md) manquante : impossibilité d'extraire le code discipline SSI, la Volume Strategy ISO 19650 et les conventions de nommage des vues et gabarits. — Toute proposition de nom de vue ou de feuille sans cette convention risque de non-conformité BIM et de rejet lors de la publication.",
+      "source": "project_tree.json",
+      "verdict": "pending",
+      "comment": null,
+      "answered_at": null,
+      "answered_by": null
+    },
+    {
+      "id": "525065de",
+      "statement": "Fichier deliverables-list.json non renseigné (seules des valeurs TODO sont présentes). — Aucune feuille ni vue rattachée ne peut être générée tant que le périmètre précis des livrables n'est pas arrêté.",
+      "source": "project_tree.json",
+      "verdict": "pending",
+      "comment": null,
+      "answered_at": null,
+      "answered_by": null
+    },
+    {
+      "id": "8c1a0e51",
+      "statement": "Absence des métadonnées architecturales (niveaux, codes bâtiments, phasage) dans project.md et absence d'export de la maquette architecturale. — L'arborescence SSI par bâtiment et par niveau (§3) ne peut pas être déclinée.",
+      "source": "project_tree.json",
+      "verdict": "pending",
+      "comment": null,
+      "answered_at": null,
+      "answered_by": null
+    },
+    {
+      "id": "6f309770",
+      "statement": "Préfixe des paramètres partagés 'CHU_' retenu par défaut selon la fiche project.md. — À faire valider explicitement par le BIM Manager. Toute modification ultérieure du préfixe nécessitera la réécriture de l'ensemble des filtres et nomenclatures.",
+      "source": "project_tree.json",
+      "verdict": "pending",
+      "comment": null,
+      "answered_at": null,
+      "answered_by": null
+    }
+  ]
+}

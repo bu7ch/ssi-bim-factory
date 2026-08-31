@@ -1,12 +1,16 @@
 import "server-only";
 
 import type { AgentDefinition } from "@/lib/agents";
-import { type AgentInput, modelFor } from "@/lib/dataSources";
+import { type AgentInput, modelFor, provider as providerName } from "@/lib/dataSources";
 
 /**
  * Appel au modèle, en un seul endroit pour l'exécution et pour le chat.
  *
- * ── Le cache de prompt ───────────────────────────────────────────────────
+ * ── Deux fournisseurs ────────────────────────────────────────────────────
+ * La plateforme appelle Anthropic ou Google selon la clé présente. Le choix
+ * se fait au démarrage dans `dataSources.ts` (`provider()`), pas ici.
+ *
+ * ── Le cache de prompt (Anthropic) ──────────────────────────────────────
  * Anthropic ne met en cache qu'un **préfixe** : tout ce qui précède un point
  * de rupture. D'où l'ordre imposé par `AgentInput`, du plus stable au plus
  * changeant, et trois points de rupture :
@@ -24,12 +28,14 @@ import { type AgentInput, modelFor } from "@/lib/dataSources";
  * `_usage.json` compte désormais les jetons lus et écrits en cache. Si le
  * rapport s'inverse sur un projet réel, la donnée sera là pour le dire.
  *
- * Une heure et non cinq minutes parce que la chaîne est à cadence humaine :
- * entre deux exécutions, le projeteur lit la sortie et tranche ses points de
- * vigilance. À cinq minutes, aucun bloc ne serait jamais relu.
+ * Google Gemini ne gère pas ce cache côté SDK — les compteurs resteront à
+ * zéro, et c'est correct : le coût d'entrée de Gemini est assez bas pour
+ * que le cache ne soit pas un enjeu.
  */
 
-const CACHE = { anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } } } as const;
+const ANTHROPIC_CACHE = {
+  anthropic: { cacheControl: { type: "ephemeral", ttl: "1h" } },
+} as const;
 
 /** Fenêtre de sortie. Un agent qui dépasse produit un JSON tronqué, pas une erreur. */
 const MAX_OUTPUT_TOKENS = 16_000;
@@ -55,6 +61,23 @@ export async function callAgent(
   input: AgentInput,
   turns: ModelTurn[] = [],
 ): Promise<ModelCall> {
+  const provider = providerName();
+
+  if (provider === "google") {
+    return callGoogle(agent, input, turns);
+  }
+  return callAnthropic(agent, input, turns);
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+//  Anthropic
+// ─────────────────────────────────────────────────────────────────────────
+
+async function callAnthropic(
+  agent: AgentDefinition,
+  input: AgentInput,
+  turns: ModelTurn[],
+): Promise<ModelCall> {
   const [{ generateText }, { anthropic }] = await Promise.all([
     import("ai"),
     import("@ai-sdk/anthropic"),
@@ -64,10 +87,12 @@ export async function callAgent(
 
   const result = await generateText({
     model: anthropic(model),
+    instructions: [
+      { role: "system", content: input.project, providerOptions: ANTHROPIC_CACHE },
+      { role: "system", content: input.agent, providerOptions: ANTHROPIC_CACHE },
+    ],
     messages: [
-      { role: "system", content: input.project, providerOptions: CACHE },
-      { role: "system", content: input.agent, providerOptions: CACHE },
-      { role: "user", content: input.upstream, providerOptions: CACHE },
+      { role: "user", content: input.upstream, providerOptions: ANTHROPIC_CACHE },
       ...turns,
     ],
     maxOutputTokens: MAX_OUTPUT_TOKENS,
@@ -82,5 +107,38 @@ export async function callAgent(
     output_tokens: result.usage?.outputTokens ?? 0,
     cache_read_tokens: details?.cacheReadTokens ?? 0,
     cache_write_tokens: details?.cacheWriteTokens ?? 0,
+  };
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+//  Google Gemini
+// ─────────────────────────────────────────────────────────────────────────
+
+async function callGoogle(
+  agent: AgentDefinition,
+  input: AgentInput,
+  turns: ModelTurn[],
+): Promise<ModelCall> {
+  const [{ generateText }, { google }] = await Promise.all([
+    import("ai"),
+    import("@ai-sdk/google"),
+  ]);
+
+  const model = modelFor(agent);
+
+  const result = await generateText({
+    model: google(model),
+    instructions: [input.project, input.agent].join("\n\n---\n\n"),
+    messages: [{ role: "user", content: input.upstream }, ...turns],
+    maxOutputTokens: MAX_OUTPUT_TOKENS,
+  });
+
+  return {
+    text: result.text,
+    model,
+    input_tokens: result.usage?.inputTokens ?? 0,
+    output_tokens: result.usage?.outputTokens ?? 0,
+    cache_read_tokens: 0,
+    cache_write_tokens: 0,
   };
 }

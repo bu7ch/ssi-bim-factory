@@ -1,123 +1,23 @@
-# Analyse des entrées pour le projet PARA4 — Data center des Ulis
+### 1. Résumé de l'analyse et blocages identifiés
 
-## Résumé de la situation
+En tant qu'**Agent 1 "Préparation de la maquette SSI"**, j'ai procédé à l'analyse des fichiers de cadrage du projet **PARA4 — Data center des Ulis**.
 
-J'ai reçu le contexte du projet PARA4, un Data Center situé aux Ulis. Après analyse des documents fournis, je constate que **la quasi-totalité des données métier nécessaires à la génération de la spécification JSON reste manquante ou en état "TODO"**.
+**Blocage majeur :** Les entrées minimales requises pour générer l'arborescence, les vues, les gabarits, les filtres et les feuilles de la maquette Revit sont **absentes ou non renseignées**. Conformément aux directives (sections 2 et 6), **aucune structure "prête à exécuter" ne peut être générée silencieusement** tant que ces éléments ne sont pas complétés.
 
-Je ne peux pas produire de sortie exécutable tant que ces informations structurantes ne sont pas complétées.
+#### Éléments manquants ou incomplets :
+1. **Convention BIM (`bim-convention.md`) :** Absente. Le fichier `bim-convention.pdf` est présent au format binaire non extrait. Sans la version Markdown exploitable, il est impossible d'extraire la codification des fichiers (Volume Strategy), le code discipline SSI, les règles de nommage des vues/gabarits, ainsi que la table exacte des abréviations de niveaux (section 3bis).
+2. **Liste des livrables (`deliverables-list.json`) :** Incomplète (contient uniquement des valeurs génériques `TODO`). Conformément à la règle du lot SSI, aucune feuille ne doit être créée par anticipation tant que la liste exacte n'est pas formalisée.
+3. **Fiche projet (`project.md`) et Maquette architecturale :** Les champs *Type d'établissement*, *Phasage*, *Bâtiments* et la *Table des niveaux* sont marqués en `TODO`.
+4. **Fiches constructeur & Règles (`constructor-rules.md`) :** Non renseignées (impactera les agents 7 et 10 ultérieurs).
 
----
-
-## Inventaire des entrées
-
-| Document | Statut | Éléments extraits |
-|---|---|---|
-| `project.md` | Présent mais incomplet | Préfixe paramètres partagés : `CHU_` ✓ — Tout le reste est `TODO` |
-| `bim-convention.pdf` | Présent, non extrait | Format binaire — **extraction requise** pour obtenir les règles de nommage |
-| `cctp.pdf` | Présent, non extrait | Format binaire — **extraction requise** pour la liste des équipements et thèmes |
-| `ccfssi.pdf` | Présent, non extrait | Format binaire — **extraction requise** pour le zonage réglementaire |
-| `constructor-rules.md` | Présent mais vide | Tous les champs sont `TODO` |
-| `deliverables-list.json` | Présent mais vide | Structure de template uniquement, aucun livrable réel défini |
-| Fiches techniques constructeur | Absentes | Aucune fiche disponible |
+#### Actions requises avant génération :
+- Fournir la convention BIM extraite au format texte (`bim-convention.md`).
+- Compléter la liste des livrables dans `deliverables-list.json`.
+- Renseigner la liste des bâtiments et des niveaux de la maquette architecturale dans `project.md`.
 
 ---
 
-## Données manquantes bloquantes (Agent 1 ne peut pas démarrer)
-
-### 1. Convention BIM (`bim-convention.pdf`)
-
-Sans extraction de ce document, je ne dispose pas des éléments suivants :
-
-- **Règle de nommage des fichiers** (Volume Strategy) — notamment le code originator/discipline pour le lot SSI
-- **Règle de nommage des vues** pour insertion en feuilles (format `Etat_Discipline_Niveau_NumeroPlan_Echelle_NomDeLaVue` ou équivalent)
-- **Table des niveaux** avec abréviations et altimétries
-- **Règle de nommage des filtres et gabarits de vue**
-- **Codes couleurs de fédération** pour les disciplines SSI (détection, extinction, désenfumage)
-
-**Action requise :** Fournir une extraction textuelle de la convention BIM, ou renseigner manuellement les sections 3bis.1 à 3bis.6 du prompt système.
-
-### 2. Liste des livrables (`deliverables-list.json`)
-
-Le fichier ne contient que des templates `TODO`. Sans liste de livrables réelle, je ne peux pas :
-
-- Créer l'arborescence des vues par thème et par niveau
-- Déterminer les feuilles à générer
-- Rattacher chaque vue à un livrable source (`source_deliverable`)
-
-**Action requise :** Compléter le JSON avec les livrables effectivement attendus pour ce projet, ou fournir le tableur Excel source mentionné dans le fichier.
-
-### 3. Fiche projet (`project.md`)
-
-Seul le préfixe des paramètres partagés (`CHU_`) est renseigné. Manquent :
-
-| Donnée | Impact |
-|---|---|
-| Type d'établissement | Impossible de déterminer la réglementation applicable |
-| Liste des bâtiments | Impossible de structurer les vues par bâtiment |
-| Phasage | Impossible de créer les filtres/vues par phase |
-| Constructeur SSI | Impossible de définir les catégories d'équipements et paramètres techniques |
-
-**Action requise :** Compléter les sections `TODO` de `project.md`.
-
-### 4. CCTP et CCFSSI
-
-Ces documents binaires non extraits contiennent vraisemblablement :
-
-- La liste des équipements SSI du lot (détecteurs, DAD, CMSI, DAS, etc.)
-- Le découpage en zones de détection et de mise en sécurité
-- Les fonctions de mise en sécurité (compartimentage, désenfumage, etc.)
-
-**Action requise :** Fournir une extraction textuelle ou un résumé structuré de ces documents.
-
----
-
-## Données présentes (partiellement exploitables)
-
-| Donnée | Valeur | Source |
-|---|---|---|
-| Nom du projet | PARA4 | `project.md` |
-| Localisation | Les Ulis | `project.md` (titre) |
-| Type général | Data Center | `project.md` (titre, non confirmé dans le champ dédié) |
-| Préfixe paramètres partagés | `CHU_` | `project.md` |
-
----
-
-## Proposition d'action immédiate
-
-Avant toute génération de spécification JSON, je propose de collecter les informations minimales suivantes :
-
-### Étape 1 — Extraction de la convention BIM
-
-Pouvez-vous fournir, sous forme de texte ou tableau, les éléments suivants issus de `bim-convention.pdf` :
-
-1. **Volume Strategy** : table des codes fichiers par discipline (particulièrement : quel code pour le lot SSI/Sécurité Incendie ?)
-2. **Règle de nommage des vues** : format exact pour les vues insérées en feuilles
-3. **Table des niveaux** : liste des niveaux du projet avec abréviations officielles
-4. **Format des gabarits de vue et filtres** : convention de nommage
-
-### Étape 2 — Liste des livrables
-
-Pouvez-vous fournir la liste des plans attendus pour le lot SSI, idéalement sous la forme :
-
-| Theme | Niveau | Bâtiment | Phase | Titre | Échelle |
-|---|---|---|---|---|---|
-| SDI | 00 | ... | ... | Plan de détection incendie - RDC | 1:100 |
-| ... | ... | ... | ... | ... | ... |
-
-### Étape 3 — Informations projet de base
-
-Pouvez-vous compléter dans `project.md` :
-
-- Confirmation du type d'établissement : Data Center régi par le Code du Travail, ou autre classification ?
-- Liste des bâtiments (codes utilisés dans la maquette architecturale)
-- Phases du projet (si découpage prévu)
-- Constructeur SSI retenu (marque et gamme)
-
----
-
-## Sortie JSON — État actuel
-
-Compte tenu des données manquantes, je produis uniquement une **structure vide avec warnings** :
+### 2. Spécification JSON (État courant / Attente de validation)
 
 ```json
 {
@@ -128,27 +28,22 @@ Compte tenu des données manquantes, je produis uniquement une **structure vide 
   "sheets": [],
   "schedules": [],
   "warnings": [
-    "BLOQUANT — Convention BIM (bim-convention.pdf) non extraite : règles de nommage inconnues.",
-    "BLOQUANT — Liste des livrables (deliverables-list.json) vide : aucune feuille ne peut être créée.",
-    "BLOQUANT — Fiche projet (project.md) incomplète : type d'établissement, bâtiments, phases et constructeur SSI non renseignés.",
-    "BLOQUANT — CCTP et CCFSSI non extraits : liste des équipements et zonage inconnus.",
-    "INFO — Préfixe des paramètres partagés détecté : CHU_.",
-    "INFO — Nom du projet détecté : PARA4 — Data center des Ulis.",
-    "QUESTION — Le type 'Data Center' mentionné dans le titre correspond-il au Code du Travail (établissements industriels/tertiaires) ou à un classement ERP/ICPE spécifique ?",
-    "QUESTION — La convention BIM du projet définit-elle un code discipline dédié au lot SSI (Sécurité Incendie) ? Si non, quel code originator/rôle doit être utilisé ?"
+    {
+      "statement": "Convention BIM (bim-convention.md) manquante : impossibilité d'extraire le code discipline SSI, la Volume Strategy ISO 19650 et les conventions de nommage des vues et gabarits.",
+      "impact": "Toute proposition de nom de vue ou de feuille sans cette convention risque de non-conformité BIM et de rejet lors de la publication."
+    },
+    {
+      "statement": "Fichier deliverables-list.json non renseigné (seules des valeurs TODO sont présentes).",
+      "impact": "Aucune feuille ni vue rattachée ne peut être générée tant que le périmètre précis des livrables n'est pas arrêté."
+    },
+    {
+      "statement": "Absence des métadonnées architecturales (niveaux, codes bâtiments, phasage) dans project.md et absence d'export de la maquette architecturale.",
+      "impact": "L'arborescence SSI par bâtiment et par niveau (§3) ne peut pas être déclinée."
+    },
+    {
+      "statement": "Préfixe des paramètres partagés 'CHU_' retenu par défaut selon la fiche project.md.",
+      "impact": "À faire valider explicitement par le BIM Manager. Toute modification ultérieure du préfixe nécessitera la réécriture de l'ensemble des filtres et nomenclatures."
+    }
   ]
 }
 ```
-
----
-
-## Prochaine étape
-
-Dès réception des informations demandées ci-dessus, je pourrai générer :
-
-1. L'arborescence complète des vues SSI par thème et par niveau
-2. Les gabarits de vue et filtres correspondants
-3. La liste des feuilles rattachées aux livrables
-4. Les nomenclatures d'équipements selon les catégories du lot
-
-**Aucune génération définitive ne sera produite sans votre validation explicite des données complétées.**

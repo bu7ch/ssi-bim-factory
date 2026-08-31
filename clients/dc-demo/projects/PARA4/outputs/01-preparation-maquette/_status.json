@@ -1,15 +1,18 @@
 {
   "agent": "agent1-preparation-maquette",
-  "ready_for_next_agent": true,
-  "produced_at": "2026-08-12T13:26:41.008Z",
+  "ready_for_next_agent": false,
+  "produced_at": "2026-08-31T14:01:21.372Z",
   "produced_by": "live",
-  "validated_at": "2026-08-12T13:32:08.148Z",
-  "validated_by": "projeteur",
+  "validated_at": null,
+  "validated_by": null,
   "override": null,
+  "not_applicable": null,
   "files": [
     "_agent_response.md",
     "project_tree.json",
-    "views.json"
+    "views.json",
+    "sheets.json",
+    "schedules.json"
   ],
   "journal": [
     {
@@ -47,6 +50,36 @@
       "action": "validated",
       "by": "projeteur",
       "detail": "Sortie validée par le projeteur"
+    },
+    {
+      "at": "2026-08-31T13:12:54.000Z",
+      "action": "invalidated",
+      "by": "projeteur",
+      "detail": "Validation retirée — les agents aval sont rebloqués"
+    },
+    {
+      "at": "2026-08-31T13:14:21.700Z",
+      "action": "validated",
+      "by": "projeteur",
+      "detail": "Sortie validée par le projeteur — aucun point de vigilance signalé"
+    },
+    {
+      "at": "2026-08-31T13:14:23.506Z",
+      "action": "invalidated",
+      "by": "projeteur",
+      "detail": "Validation retirée — les agents aval sont rebloqués"
+    },
+    {
+      "at": "2026-08-31T13:14:41.990Z",
+      "action": "reset",
+      "by": "projeteur",
+      "detail": "Sorties supprimées, agent remis à zéro"
+    },
+    {
+      "at": "2026-08-31T14:01:21.372Z",
+      "action": "produced",
+      "by": "projeteur",
+      "detail": "version 1 — mode réel — ### 1. Résumé de l'analyse et blocages identifiés — 4 point(s) de vigilance à trancher"
     }
   ]
 }

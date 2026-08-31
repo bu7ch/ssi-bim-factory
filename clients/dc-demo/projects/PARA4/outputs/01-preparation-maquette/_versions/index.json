@@ -1,0 +1,26 @@
+[
+  {
+    "version": 1,
+    "at": "2026-08-31T14:01:21.370Z",
+    "source": "live",
+    "by": "projeteur",
+    "step": null,
+    "detail": "mode réel — ### 1. Résumé de l'analyse et blocages identifiés",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "_agent_response.md": "1540c5a8903420feee3fee1a2207d365b8f8644e79014e2b570aff30ead11cf6",
+      "project_tree.json": "54852f1864fd8554f35ada2bfb5ad7f5a6537f5f25385f96dc3f45181c850d0d",
+      "schedules.json": "a08869790e1f7a59e07500d13d044f1b29557049230bd4e5b15918a15a31f2de",
+      "sheets.json": "483b709240d5f50cf2871c0720ff1429305c8467a4391cbe255456e0b247ac70",
+      "views.json": "41801f212c7dee0b3ddcda21a23ef033a030b38ca3a7a034382d4093598a7fee"
+    },
+    "validated_at": null,
+    "validated_by": null
+  }
+]

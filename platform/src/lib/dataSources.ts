@@ -12,20 +12,29 @@ import { readProjectContext } from "@/lib/projects";
 /**
  * Aiguillage entre données de démonstration et exécution réelle.
  *
- * Sans `ANTHROPIC_API_KEY`, la plateforme sert les réponses pré-écrites du
- * projet fictif DC-DEMO : rien ne plante, le projeteur peut dérouler toute la
- * chaîne pour comprendre de quoi il s'agit. Avec une clé, les mêmes prompts
- * partent vers Claude avec le contexte projet et les sorties amont validées.
+ * Sans clé d'API (ni Anthropic, ni Google), la plateforme sert les réponses
+ * pré-écrites du projet fictif DC-DEMO : rien ne plante, le projeteur peut
+ * dérouler toute la chaîne pour comprendre de quoi il s'agit. Avec une clé,
+ * les mêmes prompts partent vers le modèle avec le contexte projet et les
+ * sorties amont validées.
  */
+
+export type Provider = "anthropic" | "google";
+
+/** Fournisseur retenu, déduit de la clé présente. Google l'emporte quand les deux existent. */
+export function provider(): Provider {
+  if (process.env.GOOGLE_GENERATIVE_AI_API_KEY) return "google";
+  return "anthropic";
+}
 
 export function isDemoMode(): boolean {
   if (process.env.SSI_DEMO_MODE === "1") return true;
-  return !process.env.ANTHROPIC_API_KEY;
+  return !process.env.ANTHROPIC_API_KEY && !process.env.GOOGLE_GENERATIVE_AI_API_KEY;
 }
 
 export function demoReason(): string {
   if (process.env.SSI_DEMO_MODE === "1") return "SSI_DEMO_MODE=1 dans .env.local";
-  return "aucune clé ANTHROPIC_API_KEY dans .env.local";
+  return "aucune clé API dans .env.local (ANTHROPIC_API_KEY ou GOOGLE_GENERATIVE_AI_API_KEY)";
 }
 
 /**
@@ -36,21 +45,32 @@ export function demoReason(): string {
  * recopie des quantités. L'identifiant, lui, est une décision d'exploitation
  * qui bougera à chaque génération de modèles — d'où la table, en un seul point.
  */
-const MODEL_TIERS: Record<string, string> = {
+const ANTHROPIC_TIERS: Record<string, string> = {
   opus: "claude-opus-4-5",
   sonnet: "claude-sonnet-4-5",
   haiku: "claude-haiku-4-5",
 };
 
+const GOOGLE_TIERS: Record<string, string> = {
+  opus: "gemini-3.6-flash",
+  sonnet: "gemini-3.6-flash",
+  haiku: "gemini-3.6-flash",
+};
+
 /**
- * Modèle d'un agent. `ANTHROPIC_MODEL` est une épingle facultative qui force
- * **toute** la chaîne sur un modèle — pour comparer deux générations, ou
- * contourner une indisponibilité. Sans elle, chaque agent utilise le palier
- * qu'il déclare ; un palier inconnu est passé tel quel, ce qui permet
- * d'épingler un modèle précis dans le header d'un seul prompt.
+ * Modèle d'un agent. `SSI_MODEL` (ou `ANTHROPIC_MODEL` par compatibilité)
+ * est une épingle facultative qui force **toute** la chaîne sur un modèle —
+ * pour comparer deux générations, ou contourner une indisponibilité. Sans elle,
+ * chaque agent utilise le palier qu'il déclare ; un palier inconnu est passé
+ * tel quel, ce qui permet d'épingler un modèle précis dans le header d'un
+ * seul prompt.
  */
 export function modelFor(agent: AgentDefinition): string {
-  return process.env.ANTHROPIC_MODEL ?? MODEL_TIERS[agent.model] ?? agent.model;
+  const pin = process.env.SSI_MODEL ?? process.env.ANTHROPIC_MODEL;
+  if (pin) return pin;
+
+  const tiers = provider() === "google" ? GOOGLE_TIERS : ANTHROPIC_TIERS;
+  return tiers[agent.model] ?? agent.model;
 }
 
 export function hasDemoData(projectId: string, slug: string): boolean {
