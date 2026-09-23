@@ -48,9 +48,16 @@ def run(doc, job, specs, report):
     plan = _resolve(doc, vues, feuilles, nomenclatures, report)
 
     if job.dry_run:
+        # report.counts() ne compte les créations que dans la passe d'écriture,
+        # qu'un essai à blanc n'atteint jamais : le nombre « créés » vient donc
+        # du plan résolu, pas du rapport.
+        resolus = sum(len(plan[cle]) for cle in
+                      ("filters", "views", "drafting_views", "sheets", "schedules"))
+        _, sautes, echecs = report.counts()
         report.note(
             u"Essai à blanc : rien n'a été écrit. {0} élément(s) seraient créés, "
-            u"{1} sont déjà présents, {2} ne peuvent pas l'être.".format(*report.counts())
+            u"{1} sont déjà présents, {2} ne peuvent pas l'être.".format(
+                resolus, sautes, echecs)
         )
         return
 

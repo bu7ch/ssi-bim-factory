@@ -13,12 +13,24 @@ la chaîne aval — zonage, implantation, quantitatifs — s'appuierait dessus.
 
 Le script écrit aussi ``{préfixe}Space_Ref`` : c'est ce repère, et lui seul,
 qui permettra aux Agents 3 et 5 de retrouver le local. Voir ``model.py``.
+
+── ``export_rooms``, l'entrée symétrique de l'Agent 6 ───────────────────
+L'Agent 2 ne voit jamais Revit : sans qu'on lui donne la liste des locaux
+d'architecte quelque part en texte, il ne peut que dire qu'il n'en a aucun,
+même si la maquette architecturale est liée et à jour. ``export_rooms``
+inventorie les locaux — maquette hôte et maquettes liées — et alimente le
+prompt de l'Agent 2, exactement comme ``export_cable_paths`` le fait pour
+l'Agent 6. Lecture seule, aucune transaction.
 """
 
 from Autodesk.Revit import DB
 
 from ssi_bridge import model, revit
 from ssi_bridge.revit import ResolveError
+
+#: Un pied carré en mètres carrés, et un pied cube en mètres cubes.
+METRE_CARRE = 0.3048 ** 2
+METRE_CUBE = 0.3048 ** 3
 
 
 def run(doc, job, specs, report):
@@ -35,9 +47,14 @@ def run(doc, job, specs, report):
     _report_excluded(exclus, report)
 
     if job.dry_run:
+        # report.counts() ne compte les créations que dans la passe d'écriture,
+        # qu'un essai à blanc n'atteint jamais : le nombre « créés » vient donc
+        # du plan résolu, pas du rapport.
+        _, sautes, echecs = report.counts()
         report.note(
             u"Essai à blanc : rien n'a été écrit. {0} espace(s) seraient créés, "
-            u"{1} sont déjà présents, {2} ne peuvent pas l'être.".format(*report.counts())
+            u"{1} sont déjà présents, {2} ne peuvent pas l'être.".format(
+                len(plan), sautes, echecs)
         )
         return
 
@@ -83,8 +100,8 @@ def _resolve(doc, spaces, job, report):
             report.skipped("space", ident, u"Espace déjà présent.", name=entree.get("room_name"))
             continue
 
-        local = locaux.get(cle)
-        if local is None:
+        trouve = locaux.get(cle)
+        if trouve is None:
             report.failed(
                 "space", ident,
                 u"Aucun local d'architecte numéroté « {0} ». Le script ne place pas "
@@ -100,7 +117,8 @@ def _resolve(doc, spaces, job, report):
             report.failed("space", ident, u"{0}".format(error), name=entree.get("room_name"))
             continue
 
-        point = _room_point(local)
+        local, transform = trouve
+        point = _room_point(local, transform)
         if point is None:
             report.failed(
                 "space", ident,
@@ -164,11 +182,14 @@ def _create(doc, item, nom_repere, report):
     report.created("space", item["id"], name=item["name"], element_id=space.Id.IntegerValue)
 
 
-def _room_point(local):
+def _room_point(local, transform):
+    """Point d'implantation du local, ramené dans les coordonnées de la
+    maquette hôte — le local vit presque toujours dans un fichier lié."""
     try:
         emplacement = local.Location
         if isinstance(emplacement, DB.LocationPoint):
-            return (emplacement.Point.X, emplacement.Point.Y)
+            point = transform.OfPoint(emplacement.Point)
+            return (point.X, point.Y)
     except Exception:
         pass
     return None
@@ -182,3 +203,111 @@ def _report_excluded(exclus, report):
             u"Écarté par l'Agent 2 : {0}".format(entree.get("reason") or u"motif non précisé"),
             name=entree.get("room_name"),
         )
+
+
+# ─────────────────────────────────────────────────────────────────────────
+#  Export amont — lecture seule
+# ─────────────────────────────────────────────────────────────────────────
+
+def export_rooms(doc, job, report):
+    """Inventorie les locaux d'architecte — hôte et maquettes liées.
+
+    N'ouvre aucune transaction : c'est un relevé, pas une écriture. Un numéro
+    de local porté par plusieurs documents (la référence dans le lien, et une
+    éventuelle copie dans l'hôte) n'est rendu qu'une fois, au même titre que
+    ``model.rooms_by_number`` ne garde que la première rencontrée.
+    """
+    entrees = []
+    vus = set()
+    documents = [(doc, DB.Transform.Identity)] + revit.linked_documents(doc)
+
+    for document, transform in documents:
+        for room in (
+            DB.FilteredElementCollector(document)
+            .OfCategory(DB.BuiltInCategory.OST_Rooms)
+            .WhereElementIsNotElementType()
+            .ToElements()
+        ):
+            try:
+                numero = room.Number
+                aire = room.Area
+            except Exception:
+                continue
+            if not numero or aire <= 0 or numero in vus:
+                continue
+            vus.add(numero)
+            entrees.append(_describe_room(document, room, transform))
+
+    if not entrees:
+        report.failed(
+            "room", "inventory",
+            u"Aucun local d'architecte dans la maquette hôte ni dans les maquettes "
+            u"liées. L'Agent 2 ne peut pas proposer d'espaces sans cet inventaire : "
+            u"liez la maquette architecturale avant de relancer.",
+        )
+        return None
+
+    report.note(u"{0} local(aux) relevé(s), toutes maquettes confondues.".format(len(entrees)))
+
+    return {
+        "exported_at": None,
+        "document": revit.document_info(doc),
+        "total_rooms": len(entrees),
+        "rooms": entrees,
+    }
+
+
+def _describe_room(document, room, transform):
+    point = None
+    try:
+        emplacement = room.Location
+        if isinstance(emplacement, DB.LocationPoint):
+            transforme = transform.OfPoint(emplacement.Point)
+            point = (round(transforme.X, 3), round(transforme.Y, 3))
+    except Exception:
+        pass
+
+    return {
+        "number": room.Number,
+        "name": _room_name(room),
+        "level": _level_name(room),
+        "area_m2": round(room.Area * METRE_CARRE, 2),
+        "unbounded_height_m": _unbounded_height_m(room),
+        "department": _string_parameter(room, DB.BuiltInParameter.ROOM_DEPARTMENT),
+        "point": point,
+        "source_document": document.Title,
+    }
+
+
+def _room_name(room):
+    try:
+        return room.Name
+    except Exception:
+        return _string_parameter(room, DB.BuiltInParameter.ROOM_NAME)
+
+
+def _level_name(room):
+    try:
+        return room.Level.Name if room.Level else None
+    except Exception:
+        return None
+
+
+def _unbounded_height_m(room):
+    try:
+        param = room.get_Parameter(DB.BuiltInParameter.ROOM_HEIGHT)
+        if param is not None and param.HasValue:
+            return round(param.AsDouble() * 0.3048, 2)
+    except Exception:
+        pass
+    return None
+
+
+def _string_parameter(element, builtin):
+    try:
+        param = element.get_Parameter(builtin)
+        if param is None or not param.HasValue:
+            return None
+        return param.AsString() or param.AsValueString()
+    except Exception:
+        return None

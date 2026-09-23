@@ -96,6 +96,28 @@ def _collect(doc, cls):
     return list(DB.FilteredElementCollector(doc).OfClass(cls).ToElements())
 
 
+def linked_documents(doc):
+    """Documents liés chargés, avec leur transformation vers les coordonnées
+    de ``doc``.
+
+    L'architecture n'est jamais fusionnée dans la maquette SSI — la convention
+    BIM du projet la tient dans un fichier séparé, lié via ACC. Un local ou une
+    porte de la maquette architecturale ne vit donc que dans ce document lié,
+    dans son propre système de coordonnées : ignorer les liens revient à ne
+    jamais trouver de local d'architecte, quelle que soit la maquette.
+    """
+    liens = []
+    for instance in _collect(doc, DB.RevitLinkInstance):
+        try:
+            document_lie = instance.GetLinkDocument()
+        except Exception:
+            document_lie = None
+        if document_lie is None:
+            continue
+        liens.append((document_lie, instance.GetTotalTransform()))
+    return liens
+
+
 # ─────────────────────────────────────────────────────────────────────────
 #  Éléments visés par la spécification de l'Agent 1
 # ─────────────────────────────────────────────────────────────────────────

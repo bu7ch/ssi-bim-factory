@@ -43,10 +43,14 @@ autre chose : elles *publient* dans la maquette des données qui vivaient dans l
 paramètres que le pont invente, faute qu'aucun agent ne les déclare. Partout ailleurs, le pont
 refuse d'inventer. Voir « Les paramètres que le pont pose » ci-dessous.
 
-> **Aucune de ces opérations n'a tourné sur un Revit réel.** Le mécanisme de transport est
-> éprouvé de bout en bout (voir « Éprouver sans Revit ») et le calcul d'implantation aussi ;
-> le code qui appelle l'API Revit ne l'est pas. Comptez une séance de mise au point sur un
-> poste Windows avec une maquette réelle.
+> **`prepare_model` a tourné sur un Revit réel** (Revit 2024 + pyRevit), sur une maquette
+> vierge : essai à blanc, écriture, puis re-exécution idempotente (l'élément déjà créé est
+> `skipped`, pas dupliqué). Ce premier essai a aussi trouvé et corrigé un bug réel : le message
+> d'essai à blanc annonçait toujours 0 élément « serait créé » dans les dix scripts d'écriture,
+> parce que `report.created()` n'est appelé que dans la passe d'écriture — voir « Points ouverts
+> connus » dans `CLAUDE.md`. Les neuf autres opérations restent à éprouver une par une sur une
+> maquette réelle du BE, avec ses locaux d'architecte, ses familles SSI et ses paramètres
+> partagés chargés — ce premier essai n'avait aucune dépendance amont à satisfaire.
 
 ## Le sens de la chaîne
 
