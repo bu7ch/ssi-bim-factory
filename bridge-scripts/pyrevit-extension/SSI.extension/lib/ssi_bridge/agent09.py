@@ -54,9 +54,13 @@ def run(doc, job, specs, report):
             plan.append(item)
 
     if job.dry_run:
+        # report.counts() ne compte les créations que dans la passe d'écriture,
+        # qu'un essai à blanc n'atteint jamais : le nombre « dessinés » vient
+        # donc du plan résolu, pas du rapport.
+        _, sautes, echecs = report.counts()
         report.note(
             u"Essai à blanc : rien n'a été tracé. {0} synoptique(s) seraient dessinés, "
-            u"{1} sautés, {2} en échec.".format(*report.counts())
+            u"{1} sautés, {2} en échec.".format(len(plan), sautes, echecs)
         )
         return
 

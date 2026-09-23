@@ -25,7 +25,7 @@ chaîne s'exécuterait une fois et deviendrait impossible à reprendre.
 from Autodesk.Revit import DB
 
 from ssi_bridge import geometry
-from ssi_bridge.revit import ResolveError, normalize
+from ssi_bridge.revit import ResolveError, linked_documents, normalize
 
 
 #: Suffixe du repère d'espace, posé par l'Agent 2 et lu par les Agents 3 et 5.
@@ -224,20 +224,28 @@ def rooms_by_number(doc):
 
     Ce sont eux qui donnent leur emplacement aux espaces MEP : un espace se
     crée en un point d'une zone close, et ce point, seul l'architecte l'a.
+
+    L'architecture vit presque toujours dans un fichier lié, jamais fusionné
+    à la maquette SSI — c'est ce que décrit la convention BIM du projet.
+    Chaque local est donc rendu avec la transformation de son document
+    d'origine : un point lu dans le lien ne veut rien dire tant qu'il n'est
+    pas ramené dans les coordonnées de la maquette hôte.
     """
     index = {}
-    for room in (
-        DB.FilteredElementCollector(doc)
-        .OfCategory(DB.BuiltInCategory.OST_Rooms)
-        .WhereElementIsNotElementType()
-        .ToElements()
-    ):
-        try:
-            numero = room.Number
-        except Exception:
-            continue
-        if numero and room.Area > 0:
-            index[normalize(numero)] = room
+    documents = [(doc, DB.Transform.Identity)] + linked_documents(doc)
+    for document, transform in documents:
+        for room in (
+            DB.FilteredElementCollector(document)
+            .OfCategory(DB.BuiltInCategory.OST_Rooms)
+            .WhereElementIsNotElementType()
+            .ToElements()
+        ):
+            try:
+                numero = room.Number
+            except Exception:
+                continue
+            if numero and room.Area > 0:
+                index.setdefault(normalize(numero), (room, transform))
     return index
 
 

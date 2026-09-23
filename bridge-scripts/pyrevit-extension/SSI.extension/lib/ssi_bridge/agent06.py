@@ -160,9 +160,13 @@ def apply_wiring(doc, job, specs, report):
     plan = _resolve_wiring(doc, reseaux, familles, job, report)
 
     if job.dry_run:
+        # report.counts() ne compte les créations que dans la passe d'écriture,
+        # qu'un essai à blanc n'atteint jamais : le nombre « posés » vient donc
+        # du plan résolu, pas du rapport.
+        _, sautes, echecs = report.counts()
         report.note(
             u"Essai à blanc : rien n'a été écrit. {0} repère(s) seraient posés, "
-            u"{1} sautés, {2} en échec.".format(*report.counts())
+            u"{1} sautés, {2} en échec.".format(len(plan), sautes, echecs)
         )
         return
 

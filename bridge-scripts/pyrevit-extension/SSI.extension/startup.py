@@ -44,6 +44,7 @@ ECRITURES = {
 # Les opérations de lecture : la maquette sort, rien n'y entre. Elles rendent
 # un inventaire que la plateforme écrit à côté des sorties d'agents.
 LECTURES = {
+    "export_rooms": lambda doc, job, specs, report: agent02.export_rooms(doc, job, report),
     "export_cable_paths": lambda doc, job, specs, report: agent06.export_paths(doc, job, report),
     "control_export": lambda doc, job, specs, report: control_export.run(doc, job, report),
 }

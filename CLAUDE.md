@@ -279,13 +279,20 @@ deux déroulés de la chaîne de démonstration : 518 Ko de copies intégrales p
   le détecteur principal de chaque local mais laissant les équipements complémentaires en texte
   libre. `conformity.ts` compare donc plans et synoptiques, et déclare la limite. Pour obtenir
   le troisième pied, c'est le schéma de sortie de l'Agent 4 qu'il faut structurer.
-- **Le pont n'a jamais tourné sur un Revit réel.** Le mécanisme de transport est éprouvé de
-  bout en bout par `bridge-scripts/tests/`, et le calcul d'implantation aussi — `geometry.py`
-  ne dépend d'aucune API Revit, délibérément. Le code qui **appelle** l'API Revit, lui, ne
-  l'est pas, faute de poste Windows. Comptez une séance de mise au point sur une maquette
-  réelle avant de considérer les neuf opérations comme acquises. Tant que `control_export`
-  n'a pas tourné, trois des dix contrôles de l'Agent 11 restent `not_executed` et le dossier
-  n'est pas livrable, quelle que soit la qualité du reste.
+- **Le pont a tourné sur un Revit réel (Revit 2024 + pyRevit), une première fois.** `prepare_model`
+  a été éprouvé de bout en bout sur une maquette vierge (issue du gabarit MEP français) : le
+  serveur de routes répond sur `/ssi/status` et `/ssi/execute`, l'essai à blanc résout un plan,
+  l'écriture crée l'élément dans une transaction, et une deuxième exécution le retrouve en
+  `skipped` plutôt que de le dupliquer. Ce premier essai a aussi trouvé un bug réel, corrigé
+  depuis : dans les dix scripts d'écriture (`agent01.py` à `agent10.py`), le message de l'essai
+  à blanc annonçait toujours **0 élément « serait créé »**, quel que soit le plan résolu — parce
+  que `report.created()` n'est appelé que dans la passe d'écriture, que l'essai à blanc
+  n'atteint jamais. Le nombre vient maintenant du plan résolu, pas de `report.counts()`.
+  Les neuf autres opérations, elles, restent à éprouver une par une sur une maquette réelle
+  du BE (locaux d'architecte, familles SSI, paramètres partagés chargés) — ce premier essai n'a
+  couvert qu'un cas sans dépendance amont. Tant que `control_export` n'a pas tourné, trois des
+  dix contrôles de l'Agent 11 restent `not_executed` et le dossier n'est pas livrable, quelle
+  que soit la qualité du reste.
 - **La spécification de l'Agent 1 n'est pas entièrement exécutable**, et le pont le démontre
   sur le jeu de démonstration. Trois manques, tous dans le schéma du prompt :
   les **filtres** portent une règle en prose (`parameter=XXX_Zone_Detection`) qui ne dit pas

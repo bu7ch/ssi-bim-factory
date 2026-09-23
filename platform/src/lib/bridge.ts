@@ -96,10 +96,17 @@ export interface BridgeOperation {
  *
  * L'Agent 6 refuse de démarrer sans l'inventaire des chemins de câbles
  * existants : il n'a pas à inventer un cheminement dans un bâtiment qu'il ne
- * voit pas. Cet inventaire n'est la sortie d'aucun agent — il vient de la
- * maquette, par le pont — d'où cette table, lue par `buildAgentInput`.
+ * voit pas. L'Agent 2 est dans le même cas pour les locaux d'architecte —
+ * sans cet inventaire il ne peut que proposer des numéros plausibles, qui ne
+ * correspondent à rien dans la maquette réelle. Ni l'un ni l'autre n'est la
+ * sortie d'un agent — les deux viennent de la maquette, par le pont — d'où
+ * cette table, lue par `buildAgentInput`.
  */
 export const MODEL_INPUTS: Record<string, { file: string; label: string }> = {
+  "agent2-creation-espaces": {
+    file: "rooms.json",
+    label: "Locaux d'architecte relevés dans la maquette (hôte et maquettes liées)",
+  },
   "agent6-cablage": {
     file: "cable_paths.json",
     label: "Chemins de câbles et conduits existants, relevés dans la maquette",
@@ -133,6 +140,19 @@ export const BRIDGE_OPERATIONS: BridgeOperation[] = [
     description:
       "Crée les vues, vues de dessin, gabarits, filtres, feuilles et nomenclatures déclarés " +
       "par l'Agent 1. Ne place aucun équipement.",
+  },
+  {
+    slug: "agent2-creation-espaces",
+    operation: "export_rooms",
+    label: "Exporter les locaux d'architecte",
+    specs: [],
+    writes: false,
+    produces: "rooms.json",
+    description:
+      "Inventorie les locaux d'architecte présents dans la maquette hôte et dans les " +
+      "maquettes liées, sans rien modifier. À lancer AVANT l'Agent 2 : c'est son entrée, " +
+      "sans laquelle il ne peut que proposer des numéros de locaux qui ne correspondent à " +
+      "rien dans la maquette réelle.",
   },
   {
     slug: "agent2-creation-espaces",

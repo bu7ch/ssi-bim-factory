@@ -42,9 +42,13 @@ def run(doc, job, specs, report):
     plan = _resolve(boucles, instances, report)
 
     if job.dry_run:
+        # report.counts() ne compte les créations que dans la passe d'écriture,
+        # qu'un essai à blanc n'atteint jamais : le nombre « posées » vient
+        # donc du plan résolu, pas du rapport.
+        _, sautees, echecs = report.counts()
         report.note(
             u"Essai à blanc : rien n'a été écrit. {0} adresse(s) seraient posées, "
-            u"{1} sautées, {2} en échec.".format(*report.counts())
+            u"{1} sautées, {2} en échec.".format(len(plan), sautees, echecs)
         )
         return
 
