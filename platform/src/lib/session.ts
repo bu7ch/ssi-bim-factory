@@ -12,6 +12,9 @@ import { type ProjectRef, defaultProject, projectExists } from "@/lib/projects";
 
 const COOKIE = "ssi-active-project";
 
+/** Exposé pour les actions qui doivent oublier le projet actif. */
+export const PROJECT_COOKIE_NAME = COOKIE;
+
 export async function readActiveProject(): Promise<ProjectRef | null> {
   const store = await cookies();
   const raw = store.get(COOKIE)?.value;

@@ -4,9 +4,10 @@ import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 
 import { clearConversation, sendMessage } from "@/lib/chat";
-import { createProject, updateProject } from "@/lib/scaffold";
+import { archiveProject, createProject, updateProject } from "@/lib/scaffold";
 import { assertSafeId } from "@/lib/paths";
-import { projectCookie } from "@/lib/session";
+import { listClients } from "@/lib/projects";
+import { PROJECT_COOKIE_NAME, projectCookie } from "@/lib/session";
 import {
   answerVigilance,
   assertSlug,
@@ -36,6 +37,21 @@ function refresh(slug?: string): void {
   if (slug) revalidatePath(`/agents/${slug}`);
 }
 
+/** Mémorise le projet actif, ou l'oublie quand il n'en reste aucun. */
+async function setActiveProject(
+  ref: { clientId: string; projectId: string } | null,
+): Promise<void> {
+  const store = await cookies();
+
+  if (!ref) {
+    store.delete(PROJECT_COOKIE_NAME);
+    return;
+  }
+
+  const cookie = projectCookie(ref.clientId, ref.projectId);
+  store.set(cookie.name, cookie.value, { httpOnly: true, sameSite: "lax", path: "/" });
+}
+
 function target(formData: FormData): { clientId: string; projectId: string; slug: string } {
   const clientId = String(formData.get("clientId") ?? "");
   const projectId = String(formData.get("projectId") ?? "");
@@ -55,9 +71,7 @@ export async function selectProjectAction(formData: FormData): Promise<void> {
   assertSafeId(clientId, "client");
   assertSafeId(projectId, "projet");
 
-  const cookie = projectCookie(clientId, projectId);
-  const store = await cookies();
-  store.set(cookie.name, cookie.value, { httpOnly: true, sameSite: "lax", path: "/" });
+  await setActiveProject({ clientId, projectId });
 
   refresh();
 }
@@ -231,9 +245,7 @@ export async function createProjectAction(
       sharedParameterPrefix: String(formData.get("sharedParameterPrefix") ?? ""),
     });
 
-    const cookie = projectCookie(result.clientId, result.projectId);
-    const store = await cookies();
-    store.set(cookie.name, cookie.value, { httpOnly: true, sameSite: "lax", path: "/" });
+    await setActiveProject({ clientId: result.clientId, projectId: result.projectId });
 
     refresh();
     return {
@@ -272,6 +284,50 @@ export async function updateProjectAction(
 
     refresh();
     return { ok: true, message: "Projet mis à jour." };
+  } catch (error) {
+    return { ok: false, message: messageOf(error) };
+  }
+}
+
+/**
+ * Archive le projet actif : son dossier quitte `projects/`, le sélecteur ne le
+ * propose plus, et rien n'est supprimé. La confirmation reprend le code du
+ * projet — retirer une affaire du périmètre ne doit pas tenir à un clic mal
+ * placé.
+ */
+export async function archiveProjectAction(
+  _previous: ActionState,
+  formData: FormData,
+): Promise<ActionState> {
+  const clientId = String(formData.get("clientId") ?? "");
+  const projectId = String(formData.get("projectId") ?? "");
+  const confirmation = String(formData.get("confirm") ?? "").trim();
+
+  try {
+    assertSafeId(clientId, "client");
+    assertSafeId(projectId, "projet");
+
+    if (confirmation !== projectId) {
+      return { ok: false, message: `Saisissez « ${projectId} » pour confirmer l'archivage.` };
+    }
+
+    const result = await archiveProject({
+      clientId,
+      projectId,
+      reason: String(formData.get("reason") ?? ""),
+    });
+
+    // Le projet actif vient de quitter le périmètre : on bascule sur le premier
+    // qui reste, ou on oublie la sélection s'il n'en reste aucun — la page
+    // d'accueil retombe alors sur son écran de premier démarrage.
+    const clients = await listClients();
+    await setActiveProject(clients[0]?.projects[0] ?? null);
+
+    refresh();
+    return {
+      ok: true,
+      message: `Projet archivé dans ${result.archivedPath}. Rien n'a été supprimé.`,
+    };
   } catch (error) {
     return { ok: false, message: messageOf(error) };
   }
