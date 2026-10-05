@@ -1,3 +1,4 @@
+import { ArchiveProjectForm } from "@/components/ArchiveProjectForm";
 import { Dashboard } from "@/components/Dashboard";
 import { EditProjectForm } from "@/components/EditProjectForm";
 import { NewProjectForm } from "@/components/NewProjectForm";
@@ -47,6 +48,7 @@ export default async function HomePage() {
               label={context.ref.label}
               prefix={context.sharedParameterPrefix}
             />
+            <ArchiveProjectForm clientId={active.clientId} projectId={active.projectId} />
           </div>
         </div>
       </div>
