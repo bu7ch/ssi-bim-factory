@@ -44,6 +44,11 @@ Renseignez `ANTHROPIC_API_KEY` ([console Anthropic](https://console.anthropic.co
 Dépliez **« Nouveau projet »** à côté du sélecteur, sur la page d'accueil : client existant ou
 nouveau, code, intitulé, préfixe. Le formulaire copie le modèle et bascule sur le projet créé.
 
+Pour sortir un projet du périmètre, **« Archiver ce projet »** déplace son dossier dans
+`clients/{client}/archived/` après confirmation du code projet. Rien n'est supprimé : les
+journaux de validation et les pièces contractuelles partent avec lui. Redéplacer le dossier
+le remet en service.
+
 En ligne de commande, pour scripter ou quand la plateforme ne tourne pas :
 
 ```bash
@@ -87,6 +92,7 @@ Remove-Item clients\client-exemple\projects\DC-NORD-01\README.md
 │   ├── _template/                       # Modèle vide pour démarrer un nouveau projet
 │   └── dc-demo/
 │       ├── brand.md                     # Charte client (identité, exigences transverses)
+│       ├── archived/                    # Projets sortis du périmètre, rien n'y est supprimé
 │       └── projects/
 │           └── DC-DEMO/                 # Projet fictif de démonstration
 │               ├── project.md           # Fiche projet (type, phases, contraintes)

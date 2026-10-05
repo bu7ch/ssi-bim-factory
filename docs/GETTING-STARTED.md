@@ -155,6 +155,27 @@ projet dans le sélecteur en haut à droite.
 créent tout seuls à la première exécution d'agent. Vous pouvez compléter le contexte au fur
 et à mesure.
 
+### Retirer un projet du périmètre
+
+Dépliez **« Archiver ce projet »** sous « Modifier ce projet », saisissez le code du projet
+pour confirmer, et indiquez le motif si vous voulez le retrouver plus tard.
+
+Le dossier part dans `clients/{client}/archived/{projet}/`. Le projet quitte le sélecteur,
+et **rien n'est supprimé** : sorties d'agents, journaux de validation, rapports d'audit de
+l'Agent 11 et pièces contractuelles partent avec lui. Un `ARCHIVE.md` est déposé dans le
+dossier déplacé, qui dit quand, pourquoi, et d'où il vient.
+
+Il n'y a pas de bouton de suppression définitive, et c'est voulu : ces artefacts sont ceux
+d'un livrable signé, ils n'ont pas à disparaître sur un clic. Si vous devez vraiment purger
+un projet, supprimez son dossier archivé à la main, en connaissance de cause.
+
+Pour le remettre en service, redéplacez son dossier dans `clients/{client}/projects/` et
+supprimez son `ARCHIVE.md`. Il reparaît au rechargement — aucun redémarrage nécessaire.
+
+Archiver le dernier projet d'un client fait disparaître le client de l'interface : le
+sélecteur n'affiche que les clients qui ont au moins un projet. Son dossier et son `brand.md`
+restent sur le disque, prêts pour le projet suivant.
+
 ---
 
 ## 4. Où mettre quoi

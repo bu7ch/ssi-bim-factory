@@ -209,6 +209,20 @@ deux déroulés de la chaîne de démonstration : 518 Ko de copies intégrales p
   obligatoire, et c'est une **réduction du périmètre livré** : le dossier de traçabilité la
   porte en réserve, en tête.
 
+## Un projet s'archive, il ne se supprime pas
+
+`archiveProject` déplace `clients/{client}/projects/{projet}/` vers
+`clients/{client}/archived/`, et c'est tout ce que l'interface sait faire. Il n'y a pas de
+bouton de suppression définitive, délibérément : un projet porte ses journaux de validation
+horodatés, ses contournements motivés, les rapports de l'Agent 11 et les pièces contractuelles.
+Ces artefacts sont ceux d'un livrable signé — ils survivent à l'affaire, et ne doivent pas
+pouvoir disparaître sur un clic.
+
+`archived/` est **frère** de `projects/`, pas un sous-dossier : le projet quitte le sélecteur
+sans qu'aucun filtre ne soit ajouté aux lectures. Si vous ajoutez un chemin dans `paths.ts`,
+gardez cette propriété — un `projects/_archived/` obligerait `listProjects` à filtrer, et le
+filtre serait oublié un jour.
+
 ## Où trouver quoi
 
 | Quoi | Où |
@@ -240,6 +254,8 @@ deux déroulés de la chaîne de démonstration : 518 Ko de copies intégrales p
 | Chemins vers le dossier parent | `platform/src/lib/paths.ts` |
 | Personnalisation du BE | `platform/src/config/brand.ts` |
 | Projets | `clients/{client}/projects/{projet}/` |
+| Projets archivés | `clients/{client}/archived/{projet}/` |
+| Création, édition et archivage d'un projet | `platform/src/lib/scaffold.ts` |
 | Modèle de nouveau projet | `clients/_template/` |
 | Données de démonstration | `platform/src/data/demo/dc-demo/` |
 | README de cible d'origine | `docs/README-cible.md` |
@@ -317,6 +333,7 @@ deux déroulés de la chaîne de démonstration : 518 Ko de copies intégrales p
 ```bash
 cd platform
 npm run typecheck   # tsc --noEmit
+npm test            # vitest — scaffold et actions serveur
 npm run build       # l'avertissement de tracing de fichiers est attendu
 npm run dev         # http://localhost:3000
 ```
