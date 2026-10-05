@@ -2,7 +2,14 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import "server-only";
 
-import { clientDir, clientsDir, isSafeId, projectDir } from "@/lib/paths";
+import {
+  archivedDir,
+  archivedProjectDir,
+  clientDir,
+  clientsDir,
+  isSafeId,
+  projectDir,
+} from "@/lib/paths";
 import { slugify } from "@/lib/slug";
 import { TEMPLATE_CLIENT } from "@/lib/projects";
 
@@ -137,6 +144,130 @@ export async function updateProject(input: {
   }
 
   await applyProjectIdentity(target, projectId, title, prefix);
+}
+
+export interface ArchiveProjectResult {
+  /** Nom du dossier sous `archived/`, suffixé s'il portait déjà une archive. */
+  archivedId: string;
+  /** Chemin relatif au dépôt, tel qu'on le montre au projeteur. */
+  archivedPath: string;
+}
+
+/**
+ * Retire un projet du périmètre de la plateforme en déplaçant son dossier vers
+ * `clients/{client}/archived/`.
+ *
+ * Rien n'est supprimé, et c'est délibéré : un projet porte ses journaux de
+ * validation horodatés, ses contournements motivés, les rapports de l'Agent 11
+ * et les pièces contractuelles. Ces artefacts survivent à l'affaire — les
+ * effacer depuis un bouton de l'interface serait hors de proportion.
+ *
+ * `archived/` étant frère de `projects/`, le projet disparaît du sélecteur sans
+ * qu'aucun filtre n'ait été ajouté aux lectures.
+ */
+export async function archiveProject(input: {
+  clientId: string;
+  projectId: string;
+  /** Motif, facultatif, inscrit dans l'`ARCHIVE.md` du dossier déplacé. */
+  reason: string;
+}): Promise<ArchiveProjectResult> {
+  const { clientId, projectId } = input;
+  const reason = input.reason.trim();
+
+  // ── Contrôles, tous avant la moindre écriture ───────────────────────────
+  if (!isSafeId(clientId) || !isSafeId(projectId)) {
+    throw new Error(`Projet invalide : « ${clientId}/${projectId} ».`);
+  }
+  if (clientId === TEMPLATE_CLIENT) {
+    throw new Error(
+      `Le modèle « ${TEMPLATE_CLIENT} » ne s'archive pas : c'est lui qui sert à créer les projets.`,
+    );
+  }
+
+  const source = projectDir(clientId, projectId);
+  if (!(await isDirectory(source))) {
+    throw new Error(`Le projet « ${clientId}/${projectId} » n'existe pas.`);
+  }
+
+  const archivedId = await freeArchiveName(clientId, projectId);
+
+  // ── Écritures ───────────────────────────────────────────────────────────
+  await fs.mkdir(archivedDir(clientId), { recursive: true });
+  const target = archivedProjectDir(clientId, archivedId);
+  await move(source, target);
+
+  // Écrit après le déplacement : un déplacement en échec ne doit pas laisser de
+  // trace d'archivage dans un projet resté en service.
+  await writeArchiveNote(target, clientId, projectId, reason);
+
+  return { archivedId, archivedPath: `clients/${clientId}/archived/${archivedId}` };
+}
+
+/**
+ * Un nom libre sous `archived/`. Une archive antérieure n'est jamais écrasée :
+ * le même projet peut être archivé, remis en service, puis réarchivé, et les
+ * deux états doivent rester consultables.
+ */
+async function freeArchiveName(clientId: string, projectId: string): Promise<string> {
+  if (!(await exists(archivedProjectDir(clientId, projectId)))) return projectId;
+
+  const stamped = `${projectId}-${stamp()}`;
+  if (!(await exists(archivedProjectDir(clientId, stamped)))) return stamped;
+
+  // Deux archivages dans la même seconde : le cas est improbable, le laisser
+  // écraser une archive ne l'est pas.
+  for (let suffix = 2; suffix < 100; suffix += 1) {
+    const candidate = `${stamped}-${suffix}`;
+    if (!(await exists(archivedProjectDir(clientId, candidate)))) return candidate;
+  }
+
+  throw new Error(`Trop d'archives homonymes pour « ${projectId} ».`);
+}
+
+function stamp(date = new Date()): string {
+  const pad = (value: number): string => String(value).padStart(2, "0");
+  return (
+    `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}` +
+    `-${pad(date.getHours())}${pad(date.getMinutes())}${pad(date.getSeconds())}`
+  );
+}
+
+/**
+ * `rename` est atomique et instantané, mais refuse de traverser un volume — le
+ * dépôt peut vivre sur un partage réseau au bureau d'études. Dans ce cas on
+ * recopie d'abord : la source ne part qu'une fois la copie en place.
+ */
+async function move(source: string, target: string): Promise<void> {
+  try {
+    await fs.rename(source, target);
+    return;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "EXDEV") throw error;
+  }
+
+  await fs.cp(source, target, { recursive: true, errorOnExist: true });
+  await fs.rm(source, { recursive: true, force: true });
+}
+
+/** Dit, dans le dossier déplacé, ce qui lui est arrivé et comment le défaire. */
+async function writeArchiveNote(
+  target: string,
+  clientId: string,
+  projectId: string,
+  reason: string,
+): Promise<void> {
+  const body =
+    `# Projet archivé — ${projectId}\n\n` +
+    `- Archivé le : ${new Date().toISOString()}\n` +
+    `- Emplacement d'origine : \`clients/${clientId}/projects/${projectId}\`\n` +
+    `- Motif : ${reason || "non précisé"}\n\n` +
+    `Ce dossier est sorti du périmètre de la plateforme : il n'apparaît plus dans le\n` +
+    `sélecteur de projet. Rien n'a été supprimé — sorties d'agents, journaux de\n` +
+    `validation, rapports d'audit et pièces contractuelles sont intacts ci-dessous.\n\n` +
+    `Pour remettre le projet en service, déplacez ce dossier vers son emplacement\n` +
+    `d'origine et supprimez ce fichier.\n`;
+
+  await fs.writeFile(path.join(target, "ARCHIVE.md"), body, "utf8");
 }
 
 /**

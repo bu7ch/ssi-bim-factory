@@ -32,6 +32,19 @@ export function projectDir(clientId: string, projectId: string): string {
   return path.join(clientsDir(), clientId, "projects", projectId);
 }
 
+/**
+ * Projects taken out of scope. A sibling of `projects/`, so `listProjects` skips
+ * it with no filtering of its own — validation journals and contractual
+ * documents stay on disk.
+ */
+export function archivedDir(clientId: string): string {
+  return path.join(clientsDir(), clientId, "archived");
+}
+
+export function archivedProjectDir(clientId: string, archivedId: string): string {
+  return path.join(archivedDir(clientId), archivedId);
+}
+
 export function outputsDir(clientId: string, projectId: string): string {
   return path.join(projectDir(clientId, projectId), "outputs");
 }
