@@ -4,6 +4,7 @@ description: Produit une fiche d'analyse de risques par local avec proposition t
 model: opus
 tools: Read, Write
 depends_on: [agent2-creation-espaces, agent3-zoning]
+reads: [cctp, ccfssi]
 produces: outputs/04-analyse-risques/
 ---
 

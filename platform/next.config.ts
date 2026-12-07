@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   // Tracing that root keeps standalone builds aware of those files.
   outputFileTracingRoot: process.cwd(),
   typedRoutes: true,
+  // unpdf loads its pdf.js build through a dynamic import at first use; left to
+  // Node rather than the bundler, it resolves the same way as under vitest.
+  serverExternalPackages: ["unpdf"],
 };
 
 export default nextConfig;

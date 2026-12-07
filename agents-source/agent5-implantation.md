@@ -4,6 +4,7 @@ description: Produit les règles de placement des équipements SSI (détecteurs,
 model: opus
 tools: Read, Write
 depends_on: [agent3-zoning, agent4-analyse-risques]
+reads: [cctp, ccfssi]
 produces: outputs/05-implantation/
 ---
 

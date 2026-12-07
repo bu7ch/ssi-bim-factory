@@ -242,6 +242,8 @@ export interface AgentDefinition {
   dependsOn: AgentSlug[];
   /** Dossier de sortie relatif au projet, lu depuis `produces`. */
   produces: string;
+  /** Documents du projet transmis en texte à l'agent, lus depuis `reads` (voir `documents.ts`). */
+  reads: string[];
   /** Corps du prompt, sans le header YAML. */
   prompt: string;
   ui: AgentUi;
@@ -292,6 +294,7 @@ async function loadAgent(slug: AgentSlug, order: number): Promise<AgentDefinitio
       .filter(Boolean),
     dependsOn,
     produces: asString(data["produces"], `outputs/${String(order).padStart(2, "0")}-${slug}/`),
+    reads: asArray(data["reads"]),
     prompt: body.trim(),
     ui: AGENT_UI[slug],
   };

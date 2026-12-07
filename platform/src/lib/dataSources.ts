@@ -5,6 +5,7 @@ import { DEMO_PROJECTS } from "@/data/demo";
 import type { DemoStep } from "@/data/demo/types";
 import type { AgentDefinition } from "@/lib/agents";
 import { loadAgents } from "@/lib/agents";
+import { EXTRACTED_FILES, readAgentDocuments } from "@/lib/documents";
 import { readOutputs } from "@/lib/outputs";
 import { readModelInput } from "@/lib/bridge";
 import { readProjectContext } from "@/lib/projects";
@@ -164,7 +165,7 @@ function prefixInstruction(prefix: string): string {
 export interface AgentInput {
   /** Identique pour les onze agents d'un projet : méthode du BE, préfixe, documents. */
   project: string;
-  /** Identique d'une exécution à l'autre : le prompt de l'agent. */
+  /** Identique d'une exécution à l'autre : le prompt de l'agent et les documents qu'il lit. */
   agent: string;
   /** Ce qui change : sorties des dépendances directes. */
   upstream: string;
@@ -196,12 +197,19 @@ export async function buildAgentInput(
       }))
     : [];
 
+  // Le CCTP et le CCFSSI pèsent des dizaines de milliers de jetons : ils vont
+  // dans le bloc de l'agent, aux seuls agents qui déclarent les lire (`reads`).
+  // Le bloc projet, partagé par les treize appels, n'en garde que la mention.
+  const read = await readAgentDocuments(clientId, projectId, agent.reads);
+
   const documents = context.documents
     .map((document) =>
       document.present
         ? document.content
           ? `### ${document.label} (${document.file})\n\n${document.content}`
-          : `### ${document.label} (${document.file}) — présent, format binaire non extrait`
+          : EXTRACTED_FILES.includes(document.file)
+            ? `### ${document.label} (${document.file}) — présent ; son texte est transmis aux seuls agents qui le lisent`
+            : `### ${document.label} (${document.file}) — présent, format binaire non extrait`
         : `### ${document.label} (${document.file}) — ABSENT`,
     )
     .join("\n\n");
@@ -231,7 +239,11 @@ export async function buildAgentInput(
       }.`,
     ].join("\n"),
 
-    agent: agent.prompt,
+    // Les documents lus suivent le prompt dans le même bloc : stables d'une
+    // exécution à l'autre du même agent, ils profitent du même point de cache.
+    agent: read
+      ? [agent.prompt, "", "# Documents du projet que tu lis", "", read].join("\n")
+      : agent.prompt,
 
     upstream: [
       upstream.length > 0

@@ -4,6 +4,7 @@ description: Deux phases : propose des scénarios topologiques (boucles, BUS), p
 model: opus
 tools: Read, Write
 depends_on: [agent3-zoning, agent5-implantation]
+reads: [cctp]
 produces: outputs/06-cablage/
 ---
 

@@ -171,6 +171,18 @@ sur la chaîne de démonstration :
   le prompt. Sur des centaines d'équipements, l'indentation est un tiers de la masse et
   n'apprend rien au modèle.
 
+Une troisième décide **qui** reçoit les documents lourds :
+
+- **Le CCTP et le CCFSSI ne partent qu'aux agents qui les lisent.** Extraits en texte et
+  découpés par article (`sections.ts`, `documents.ts`), ils pèsent ~150 000 caractères sur
+  PARA4. Un agent les déclare dans son header (`reads: [cctp, ccfssi, datasheets]`), et ils
+  rejoignent **le bloc de son prompt**, pas le bloc projet : le cache d'une heure expire entre
+  deux validations, et les sept agents qui ne les lisent pas paieraient sinon leur écriture.
+  Une lecture inconnue dans un header lève une erreur plutôt que de priver l'agent en silence.
+  Le découpage suit la numérotation **imprimée**, même incohérente (le chapitre 3 du CCTP
+  PARA4 repart à 1.1) : c'est elle que le projeteur retrouvera, et la page lève l'ambiguïté.
+  La convention BIM n'en fait pas partie : son extrait `.md` fait foi.
+
 Les deux suivantes réduisent ce qui est **facturé** à masse égale :
 
 - **L'entrée est rangée du plus stable au plus changeant.** `buildAgentInput` ne rend plus un
@@ -235,6 +247,8 @@ filtre serait oublié un jour.
 | Points de vigilance | `platform/src/lib/vigilance.ts` + `components/VigilanceGate.tsx` |
 | Dossier de traçabilité | `platform/src/lib/dossier.ts` + `app/dossier/` + `api/dossier/` |
 | Appel au modèle, cache et paliers | `platform/src/lib/model.ts` |
+| Extraction des PDF projet et fiches techniques | `platform/src/lib/documents.ts` |
+| Découpage par article | `platform/src/lib/sections.ts` |
 | Consommation du modèle | `platform/src/lib/usage.ts` |
 | Archivage des exécutions | `platform/src/lib/versions.ts` |
 | Comparaison de deux versions | `platform/src/lib/diff.ts` + `history.ts` |
@@ -274,6 +288,11 @@ filtre serait oublié un jour.
   prompts le notent `XXX_` ; `dataSources.ts` dit au modèle par quoi le remplacer.
 
 ## Points ouverts connus
+
+- **Les tableaux des PDF sortent ligne à ligne.** Les cases d'un tableau de zones (CCFSSI,
+  partie IV) restent lisibles, mais les en-têtes de colonnes en sont séparés. Le prompt dit
+  à l'agent de signaler un doute sur une valeur lue dans un tableau ; un tableau critique
+  mérite d'être recopié en `.md` par le projeteur.
 
 - La convention BIM n'atteint les agents que par `bim-convention.md`, que quelqu'un doit
   rédiger : le PDF contractuel n'est pas extrait. Tant qu'il manque, l'Agent 1 propose sans

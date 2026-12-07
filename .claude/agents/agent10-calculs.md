@@ -4,6 +4,7 @@ description: Produit bilan de puissance SMSI, dimensionnement AES et exports JSO
 model: opus
 tools: Read, Write
 depends_on: [agent5-implantation, agent6-cablage, agent7-adressage]
+reads: [cctp, datasheets]
 produces: outputs/10-calculs/
 ---
 

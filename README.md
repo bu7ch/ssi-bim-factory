@@ -211,12 +211,15 @@ Chaque projet a un dossier de contexte que les agents lisent au démarrage. Le t
 | Fichier | Qui le lit | Sans lui |
 |---|---|---|
 | `project.md` | tous les agents | type d'établissement, phasage et bâtiments inconnus |
-| `bim-convention.pdf` | Agent 1 | pas de règle de nommage ni d'abréviation de niveau |
+| `bim-convention.md` | Agent 1 | pas de règle de nommage ni d'abréviation de niveau |
+| `bim-convention.pdf` | personne — sa présence est constatée | rien : c'est l'extrait `.md` qui est lu |
 | `cctp.pdf` | Agents 4, 5, 6, 10 | les propositions reposent sur les seules règles générales |
 | `ccfssi.pdf` | Agents 3, 4, 5 | pas de prescription fonctionnelle projet |
 | `constructor-rules.md` | Agent 7 | **l'Agent 7 refuse de démarrer** |
 | `deliverables-list.json` | Agents 1 et 8 | aucun contenant à créer ni à peupler |
 | `constructor-datasheets/` | Agent 10 | **l'Agent 10 refuse de démarrer** |
+
+Le CCTP, le CCFSSI et les fiches techniques sont **transmis en texte** aux agents qui les lisent, découpés par article : chaque passage porte sa référence (`[CCTP art. 2.1.3, p. 12]`), que l'agent peut citer dans un point de vigilance. Les fiches au format `.pdf`, `.md`, `.txt`, `.json` ou `.csv` sont lues ; un autre format (`.xlsx`) est signalé à l'agent comme non lu. Un PDF scanné, sans texte, est signalé comme tel — jamais transmis vide en silence.
 
 Le préfixe des paramètres partagés est une donnée de contexte projet : déclarez `Préfixe paramètres partagés : XXX_` dans `project.md` pour surcharger la valeur par défaut de `brand.ts` sur ce projet.
 
@@ -233,13 +236,14 @@ description: Produit une fiche d'analyse par local avec proposition technique ar
 model: opus
 tools: Read, Write
 depends_on: [agent2-creation-espaces, agent3-zoning]
+reads: [cctp, ccfssi]
 produces: outputs/04-analyse-risques/
 ---
 
 <le system prompt complet>
 ```
 
-Le champ `depends_on` déclare les agents amont ; `produces` déclare le dossier de sortie. Ces méta-données sont lues par le moteur de workflow pour enforcer la chaîne.
+Le champ `depends_on` déclare les agents amont ; `reads` les documents du projet transmis en texte à l'agent (`cctp`, `ccfssi`, `datasheets`) ; `produces` déclare le dossier de sortie. Ces méta-données sont lues par le moteur de workflow pour enforcer la chaîne.
 
 Éditez le corps du fichier pour changer le comportement de l'agent — les prompts sont relus à chaque requête, pas besoin de redémarrer. Utile pour ajuster une règle métier en cours de projet.
 
@@ -332,7 +336,7 @@ Ce prototype diffère sur quelques points de [`docs/README-cible.md`](docs/READM
 | Export PDF | Puppeteer | non installé | évolution future, la dépendance n'est pas ajoutée tant qu'elle n'est pas utilisée |
 | Projet de démonstration | 42 espaces, 402 équipements | 12 espaces, 64 équipements | un jeu plus petit reste vérifiable à l'œil et intégralement cohérent d'un agent à l'autre |
 | Préfixe des paramètres partagés | configurable, jamais en dur | configurable dans `brand.ts` et `project.md` | les exemples des prompts le notent `XXX_`, qui n'est la valeur de personne ; la plateforme dit au modèle, en tête de chaque appel, par quoi remplacer cette notation |
-| Convention BIM | lue par l'Agent 1 | `bim-convention.md`, extrait rédigé par le BIM Manager | un PDF n'est pas transmis au modèle. Sans cet extrait, l'Agent 1 travaille sans convention — il le signale, et ne produit qu'une proposition à valider de bout en bout |
+| Convention BIM | lue par l'Agent 1 | `bim-convention.md`, extrait rédigé par le BIM Manager | le PDF de la convention n'est pas transmis au modèle, délibérément (le CCTP et le CCFSSI le sont) : c'est l'extrait, choisi par le BIM Manager, qui fait foi. Sans cet extrait, l'Agent 1 travaille sans convention — il le signale, et ne produit qu'une proposition à valider de bout en bout |
 
 ---
 

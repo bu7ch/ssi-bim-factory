@@ -4,6 +4,7 @@ description: Découpe le projet en Zones de Détection (ZD), Zones de Mise en S�
 model: opus
 tools: Read, Write
 depends_on: [agent2-creation-espaces]
+reads: [ccfssi]
 produces: outputs/03-zoning/
 ---
 
