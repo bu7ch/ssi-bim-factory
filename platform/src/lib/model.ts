@@ -2,14 +2,16 @@ import "server-only";
 
 import type { AgentDefinition } from "@/lib/agents";
 import { callClaudeCode } from "@/lib/claudeCode";
+import { callLocalModel, localModelFor } from "@/lib/localModel";
 import { type AgentInput, modelFor, provider as providerName } from "@/lib/dataSources";
 
 /**
  * Appel au modèle, en un seul endroit pour l'exécution et pour le chat.
  *
- * ── Trois fournisseurs ───────────────────────────────────────────────────
- * La plateforme appelle Anthropic ou Google selon la clé présente, ou Claude
- * Code installé sur le poste quand `SSI_PROVIDER=claude-code`. Le choix se
+ * ── Quatre fournisseurs ──────────────────────────────────────────────────
+ * La plateforme appelle Anthropic ou Google selon la clé présente, Claude
+ * Code installé sur le poste quand `SSI_PROVIDER=claude-code`, ou un modèle
+ * servi en local (Ollama, llama.cpp) quand `SSI_PROVIDER=local`. Le choix se
  * fait dans `dataSources.ts` (`provider()`), pas ici.
  *
  * ── Le cache de prompt (Anthropic) ──────────────────────────────────────
@@ -70,6 +72,9 @@ export async function callAgent(
   }
   if (provider === "claude-code") {
     return callThroughClaudeCode(agent, input, turns);
+  }
+  if (provider === "local") {
+    return callThroughLocalModel(agent, input, turns);
   }
   return callAnthropic(agent, input, turns);
 }
@@ -162,13 +167,33 @@ async function callThroughClaudeCode(
   input: AgentInput,
   turns: ModelTurn[],
 ): Promise<ModelCall> {
+  return callClaudeCode({ ...singleMessage(input, turns), model: modelFor(agent) });
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+//  Modèle servi en local (Ollama, llama.cpp)
+// ─────────────────────────────────────────────────────────────────────────
+
+/**
+ * Même découpage. `modelFor` rend un libellé lisible quand aucun modèle local
+ * n'est déclaré, pour l'affichage ; l'appel, lui, exige le vrai.
+ */
+async function callThroughLocalModel(
+  agent: AgentDefinition,
+  input: AgentInput,
+  turns: ModelTurn[],
+): Promise<ModelCall> {
+  const pin = process.env.SSI_MODEL ?? process.env.ANTHROPIC_MODEL;
+  return callLocalModel({ ...singleMessage(input, turns), model: pin ?? localModelFor(agent.model) });
+}
+
+/** Système d'un côté ; entrée et tours de conversation nommés de l'autre. */
+function singleMessage(input: AgentInput, turns: ModelTurn[]): { system: string; prompt: string } {
   const conversation = turns.map((turn) =>
     turn.role === "user" ? `## Projeteur\n\n${turn.content}` : `## Ta réponse précédente\n\n${turn.content}`,
   );
-
-  return callClaudeCode({
+  return {
     system: [input.project, input.agent].join("\n\n---\n\n"),
     prompt: [input.upstream, ...conversation].join("\n\n"),
-    model: modelFor(agent),
-  });
+  };
 }

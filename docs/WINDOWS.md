@@ -83,6 +83,10 @@ répondre, et c'est la plateforme qui écrit les sorties et le journal. Vérifie
 `claude` répond dans un terminal PowerShell. Si l'exécutable n'est pas dans le `PATH`, ou
 s'il a été installé par npm (`claude.cmd`), donnez son chemin complet dans `SSI_CLAUDE_BIN`.
 
+**Avec un modèle local.** Pour faire répondre les agents par un modèle servi sur un autre
+ordinateur du réseau (Ollama sur un Mac), suivez `docs/MODELE-LOCAL.md` : réglage de la
+fenêtre de contexte, tunnel SSH et variables `SSI_LOCAL_*`.
+
 ## 5. Installer et lancer
 
 ```powershell

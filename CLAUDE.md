@@ -248,6 +248,7 @@ filtre serait oublié un jour.
 | Dossier de traçabilité | `platform/src/lib/dossier.ts` + `app/dossier/` + `api/dossier/` |
 | Appel au modèle, cache et paliers | `platform/src/lib/model.ts` |
 | Appel par Claude Code installé sur le poste | `platform/src/lib/claudeCode.ts` |
+| Appel à un modèle local (Ollama, llama.cpp) | `platform/src/lib/localModel.ts` + `docs/MODELE-LOCAL.md` |
 | Extraction des PDF projet et fiches techniques | `platform/src/lib/documents.ts` |
 | Découpage par article | `platform/src/lib/sections.ts` |
 | Consommation du modèle | `platform/src/lib/usage.ts` |
@@ -387,6 +388,12 @@ SSI_PROVIDER=claude-code npm run dev
 `claudeCode.ts` lance `claude -p` sans outil, sans réglage ni serveur MCP, dans un dossier
 vide : l'agent rend sa réponse comme par l'API, et la plateforme l'écrit par le runner.
 Les jetons et le modèle réellement utilisé vont à `_usage.json` comme pour un appel API.
+
+Avec `SSI_PROVIDER=local`, les agents appellent un modèle servi en local (Ollama,
+llama.cpp) — voir `docs/MODELE-LOCAL.md`. **Un serveur local tronque une entrée trop longue
+sans le dire** : `localModel.ts` refuse d'envoyer ce qui ne tient pas dans
+`SSI_LOCAL_CONTEXT`, et refuse une réponse dont l'entrée a visiblement été coupée. Ne
+retirez pas ces deux contrôles : une réponse sur une entrée tronquée a l'air complète.
 
 En mode démonstration, la chaîne complète doit se dérouler de l'Agent 1 à l'Agent 11, qui rend
 `NOT_READY` sur un écart volontaire du jeu de données (un indicateur d'action manquant dans le

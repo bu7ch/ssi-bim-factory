@@ -8,6 +8,7 @@ import { loadAgents } from "@/lib/agents";
 import { EXTRACTED_FILES, readAgentDocuments } from "@/lib/documents";
 import { readOutputs } from "@/lib/outputs";
 import { readModelInputs } from "@/lib/bridge";
+import { localModelFor } from "@/lib/localModel";
 import { readProjectContext } from "@/lib/projects";
 
 /**
@@ -20,30 +21,32 @@ import { readProjectContext } from "@/lib/projects";
  * sorties amont validées.
  */
 
-export type Provider = "anthropic" | "google" | "claude-code";
+export type Provider = "anthropic" | "google" | "claude-code" | "local";
 
 /**
  * Fournisseur retenu. `SSI_PROVIDER=claude-code` fait passer les agents par
- * Claude Code installé sur le poste, sans clé : c'est un choix explicite, la
- * plateforme ne peut pas savoir seule qu'un compte y est connecté. Sinon le
+ * Claude Code installé sur le poste, sans clé, et `SSI_PROVIDER=local` par un
+ * modèle servi en local (Ollama, llama.cpp). C'est un choix explicite : la
+ * plateforme ne peut pas savoir seule qu'un compte ou un serveur l'attend. Sinon le
  * fournisseur se déduit de la clé présente, Google l'emportant quand les deux
  * existent.
  */
 export function provider(): Provider {
   if (process.env.SSI_PROVIDER === "claude-code") return "claude-code";
+  if (process.env.SSI_PROVIDER === "local") return "local";
   if (process.env.GOOGLE_GENERATIVE_AI_API_KEY) return "google";
   return "anthropic";
 }
 
 export function isDemoMode(): boolean {
   if (process.env.SSI_DEMO_MODE === "1") return true;
-  if (provider() === "claude-code") return false;
+  if (provider() === "claude-code" || provider() === "local") return false;
   return !process.env.ANTHROPIC_API_KEY && !process.env.GOOGLE_GENERATIVE_AI_API_KEY;
 }
 
 export function demoReason(): string {
   if (process.env.SSI_DEMO_MODE === "1") return "SSI_DEMO_MODE=1 dans .env.local";
-  return "aucune clé API dans .env.local (ANTHROPIC_API_KEY ou GOOGLE_GENERATIVE_AI_API_KEY), et SSI_PROVIDER=claude-code non renseigné";
+  return "aucune clé API dans .env.local (ANTHROPIC_API_KEY ou GOOGLE_GENERATIVE_AI_API_KEY), et SSI_PROVIDER (claude-code ou local) non renseigné";
 }
 
 /**
@@ -86,6 +89,14 @@ export function modelFor(agent: AgentDefinition): string {
   if (pin) return pin;
 
   const current = provider();
+  if (current === "local") {
+    // Affiché sur la page de l'agent : un modèle manquant s'y lit, l'appel le refusera.
+    try {
+      return localModelFor(agent.model);
+    } catch {
+      return `aucun modèle local pour le palier « ${agent.model} »`;
+    }
+  }
   const tiers =
     current === "google" ? GOOGLE_TIERS : current === "claude-code" ? CLAUDE_CODE_TIERS : ANTHROPIC_TIERS;
   return tiers[agent.model] ?? agent.model;
