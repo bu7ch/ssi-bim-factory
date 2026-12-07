@@ -54,7 +54,9 @@ export interface JournalEntry {
     | "skipped"
     | "unskipped"
     /** Spécification exécutée dans la maquette par le pont pyRevit. */
-    | "executed";
+    | "executed"
+    /** Relevé de l'extension Revit importé à destination de cet agent. */
+    | "imported";
   by: string;
   detail?: string;
 }

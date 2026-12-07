@@ -259,6 +259,7 @@ filtre serait oublié un jour.
 | Script d'audit de l'Agent 11 | `platform/src/lib/conformity.ts` |
 | Lecture du rapport d'audit | `platform/src/lib/audit.ts` + `app/audit/` |
 | Pont vers Revit, côté plateforme | `platform/src/lib/bridge.ts` + `components/RevitBridge.tsx` |
+| Imports des relevés de l'extension SSI Partners | `platform/src/lib/imports.ts` (`EXTENSION_EXPORTS`) + `importFromExtension` dans `runner.ts` |
 | Pont vers Revit, côté maquette | `bridge-scripts/pyrevit-extension/SSI.extension/` |
 | Calcul d'implantation (sans Revit) | `…/lib/ssi_bridge/geometry.py` |
 | Repères posés par le pont | `…/lib/ssi_bridge/model.py` |

@@ -57,7 +57,10 @@ exécutent.
 **Lot 0 — Extraction PDF (CCTP, CCFSSI, fiches techniques).** Fait le 04/12/2026 : `sections.ts`,
 `documents.ts`, champ `reads:` des prompts. Indépendant de l'extension.
 
-**Lot 1 — Socle d'import (TDD).** `platform/src/lib/imports.ts`. Décision du 04/12/2026 :
+**Lot 1 — Socle d'import (TDD).** Fait le 07/12/2026, sans interface : `imports.ts`, `importFromExtension`
+(`runner.ts`), caducité par import (`staleImports` dans `workflow.ts`), section « Maquettes Revit »
+de `project.md`. Le nom du sous-dossier d'Audit données reste à relever : son import par le poste
+est refusé d'ici là. `platform/src/lib/imports.ts`. Décision du 04/12/2026 :
 **lecture directe des dossiers du poste**, téléversement en secours. Les deux passent par la même
 fonction d'import ; un téléversement est journalisé « origine non vérifiée ». `project.md` déclare
 le ou les titres de maquette **et** leur dossier (Chemins SSI et Audit données écrivent à côté de

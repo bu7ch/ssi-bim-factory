@@ -12,6 +12,7 @@ import {
   runComposition,
 } from "@/lib/deliverables";
 import { extractSpec, injectResults, runCalculation } from "@/lib/calculator";
+import { EXTENSION_EXPORTS, type ImportRecord, type StoreImportOptions, storeImport } from "@/lib/imports";
 import { buildAgentInput, demoResponse, isDemoMode } from "@/lib/dataSources";
 import { callAgent } from "@/lib/model";
 import {
@@ -563,6 +564,48 @@ export async function executeInRevit(
     ...status,
     journal: [...status.journal, journalEntry("executed", actor, detail)],
   });
+
+  return outcome;
+}
+
+/**
+ * Importe un relevé de l'extension Revit, et le journalise chez chaque agent
+ * qui le reçoit.
+ *
+ * Comme une exécution Revit, un import **ne touche pas**
+ * `ready_for_next_agent` : il ne produit aucun livrable. Il change en revanche
+ * une entrée de l'agent — une validation antérieure devient caduque, et
+ * `workflow.ts` le signale à partir de l'horodatage de l'import.
+ */
+export async function importFromExtension(
+  options: StoreImportOptions,
+): Promise<{ record: ImportRecord; created: boolean }> {
+  const actor = options.actor ?? DEFAULT_ACTOR;
+  const declared = EXTENSION_EXPORTS[options.exportId];
+  if (!declared) throw new Error(`Export inconnu : ${options.exportId}.`);
+
+  const outcome = await storeImport({ ...options, actor });
+  if (!outcome.created) return outcome;
+
+  const { record } = outcome;
+  const detail = [
+    `${declared.button} — maquette « ${record.model} » — import ${record.id}`,
+    `sha256 ${record.sha256.slice(0, 12)}`,
+    record.verified ? `pris sur le poste : ${record.source}` : "téléversé, origine non vérifiée",
+    `extension ${record.extension_version ?? "version non relevée"}`,
+  ]
+    .join(" — ")
+    .slice(0, 300);
+
+  for (const slug of declared.agents) {
+    const agent = await getAgent(slug);
+    const status =
+      (await readStatus(options.clientId, options.projectId, agent)) ?? emptyStatus(agent.slug);
+    await writeStatus(options.clientId, options.projectId, agent, {
+      ...status,
+      journal: [...status.journal, journalEntry("imported", actor, detail)],
+    });
+  }
 
   return outcome;
 }

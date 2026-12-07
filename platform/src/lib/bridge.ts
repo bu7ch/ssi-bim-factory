@@ -531,15 +531,23 @@ async function resolveSpec(
 
 /**
  * Ce que la maquette a rapporté pour cet agent, prêt à être injecté dans son
- * prompt. `null` si le script correspondant n'a jamais tourné.
+ * prompt. Une liste : un agent peut recevoir plusieurs relevés — celui du pont
+ * et ceux de l'extension Revit, une fois leurs lecteurs branchés. Vide si
+ * rien n'a encore été relevé.
  */
-export async function readModelInput(
+export interface ModelInput {
+  label: string;
+  file: string;
+  payload: string;
+}
+
+export async function readModelInputs(
   clientId: string,
   projectId: string,
   slug: string,
-): Promise<{ label: string; file: string; payload: string } | null> {
+): Promise<ModelInput[]> {
   const declared = MODEL_INPUTS[slug];
-  if (!declared) return null;
+  if (!declared) return [];
 
   try {
     const raw = await fs.readFile(
@@ -548,13 +556,9 @@ export async function readModelInput(
     );
     // Recompacté comme les sorties d'agents : l'indentation est un tiers de la
     // masse sur un inventaire de plusieurs centaines de tronçons.
-    return {
-      label: declared.label,
-      file: declared.file,
-      payload: JSON.stringify(JSON.parse(raw)),
-    };
+    return [{ label: declared.label, file: declared.file, payload: JSON.stringify(JSON.parse(raw)) }];
   } catch {
-    return null;
+    return [];
   }
 }
 

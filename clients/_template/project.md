@@ -42,6 +42,22 @@ boucle, plages réservées) vont dans `constructor-rules.md`, pas ici.
   platform/src/config/brand.ts pour ce projet uniquement.
 -->
 
+## Maquettes Revit
+
+<!--
+  Titre de chaque maquette SSI du projet, tel que Revit l'affiche, et le
+  dossier où le fichier est enregistré. Les relevés de l'extension Revit sont
+  nommés par ce titre : c'est lui qui les rattache à ce projet. Le dossier
+  sert aux relevés écrits à côté de la maquette (Chemins SSI, Audit données).
+  Une ligne par maquette, par exemple :
+
+    `PARA4_SSI_R26` — dossier : `\\nas\affaires\PARA4\Revit`
+
+  précédée d'un tiret.
+-->
+
+TODO — aucune maquette déclarée.
+
 ## Contraintes majeures
 
 TODO — certifications visées, exigences de disponibilité ou de redondance,

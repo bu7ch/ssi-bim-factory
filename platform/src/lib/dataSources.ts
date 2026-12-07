@@ -7,7 +7,7 @@ import type { AgentDefinition } from "@/lib/agents";
 import { loadAgents } from "@/lib/agents";
 import { EXTRACTED_FILES, readAgentDocuments } from "@/lib/documents";
 import { readOutputs } from "@/lib/outputs";
-import { readModelInput } from "@/lib/bridge";
+import { readModelInputs } from "@/lib/bridge";
 import { readProjectContext } from "@/lib/projects";
 
 /**
@@ -183,7 +183,7 @@ export async function buildAgentInput(
   // Ce que la maquette rapporte à cet agent. L'Agent 6 en dépend : il n'a pas
   // à supposer un cheminement dans un bâtiment qu'il ne voit pas. Absent, il
   // le dira lui-même — mieux vaut un agent qui refuse qu'un agent qui invente.
-  const fromModel = await readModelInput(clientId, projectId, agent.slug);
+  const fromModel = await readModelInputs(clientId, projectId, agent.slug);
 
   // Une sous-étape autre que la première travaille sur ce que l'agent a
   // lui-même produit au tour précédent. Sans cela, la phase B de l'Agent 6
@@ -249,14 +249,14 @@ export async function buildAgentInput(
       upstream.length > 0
         ? ["# Sorties validées des agents amont", "", upstreamBlocks].join("\n")
         : "# Aucun agent amont — tu es le point d'entrée de la chaîne.",
-      ...(fromModel
+      ...(fromModel.length > 0
         ? [
             "",
-            "# Relevé de la maquette",
+            fromModel.length > 1 ? "# Relevés de la maquette" : "# Relevé de la maquette",
             "",
-            `### ${fromModel.label} (${fromModel.file})`,
-            "",
-            `\`\`\`json\n${fromModel.payload}\n\`\`\``,
+            fromModel
+              .map((input) => `### ${input.label} (${input.file})\n\n\`\`\`json\n${input.payload}\n\`\`\``)
+              .join("\n\n"),
           ]
         : []),
       ...(own.length > 0

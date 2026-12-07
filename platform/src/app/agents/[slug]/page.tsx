@@ -10,6 +10,7 @@ import { VigilanceGate } from "@/components/VigilanceGate";
 import { StateBadge } from "@/components/StateBadge";
 import { ACTIVE_SLUGS, PRETTY_NAMES, getAgent, isAgentSlug } from "@/lib/agents";
 import { bridgeOperationStates } from "@/lib/bridge";
+import { EXTENSION_EXPORTS } from "@/lib/imports";
 import { readConversation } from "@/lib/chat";
 import { traceSize } from "@/lib/outputs";
 import { readHistory } from "@/lib/history";
@@ -112,6 +113,22 @@ export default async function AgentPage({
               écart de {shortName(dependency)} →
             </Link>
           ))}
+        </p>
+      ) : null}
+
+      {node.staleImports.length > 0 ? (
+        <p className="plaque arete flex flex-wrap items-baseline gap-x-2 gap-y-1 border px-4 py-3 text-sm">
+          <span aria-hidden className="voyant text-derangement self-center" />
+          <span className="gravure text-derangement-ink dark:text-derangement text-xs">
+            Validation caduque
+          </span>
+          <span className="faible">
+            Nouveau relevé importé après votre validation :{" "}
+            {node.staleImports
+              .map((exportId) => EXTENSION_EXPORTS[exportId]?.button ?? exportId)
+              .join(", ")}
+            . Relancez l&apos;agent ou confirmez que sa sortie tient toujours.
+          </span>
         </p>
       ) : null}
 

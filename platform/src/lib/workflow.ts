@@ -2,6 +2,7 @@ import "server-only";
 
 import type { AgentDefinition, AgentSlug } from "@/lib/agents";
 import { loadAgents } from "@/lib/agents";
+import { EXTENSION_EXPORTS, type ImportRecord, latestImports } from "@/lib/imports";
 import {
   type AgentStatus,
   type OutputFile,
@@ -53,6 +54,12 @@ export interface AgentNode {
    * que rien ne l'ait invalidée. C'est le cas que la chaîne ne voyait pas.
    */
   staleBy: AgentSlug[];
+  /**
+   * Relevés de l'extension Revit importés après la validation de celui-ci :
+   * même caducité que `staleBy`, mais l'entrée qui a bougé vient de la
+   * maquette et non d'un agent amont.
+   */
+  staleImports: string[];
   /** Décisions signalées par l'agent et pas encore tranchées par le projeteur. */
   vigilancePending: number;
   /** Agents aval qui attendent cette sortie. */
@@ -93,6 +100,7 @@ export async function buildWorkflow(
   projectId: string,
 ): Promise<WorkflowSnapshot> {
   const agents = await loadAgents();
+  const imports = await latestImports(clientId, projectId);
 
   const raw = await Promise.all(
     agents.map(async (agent) => {
@@ -146,6 +154,7 @@ export async function buildWorkflow(
             : "blocked";
 
     const staleBy = staleDependencies(agent, status, validated, producedAt);
+    const staleImports = staleImportsOf(agent, status, validated, imports);
 
     return {
       agent,
@@ -154,18 +163,19 @@ export async function buildWorkflow(
       files,
       blockedBy,
       staleBy,
+      staleImports,
       vigilancePending: pendingCount(vigilance),
       unlocks: dependents.get(agent.slug) ?? [],
       canRun: dependenciesMet,
       viaOverride,
-      reason: explain(state, blockedBy, staleBy, pendingCount(vigilance), viaOverride, status),
+      reason: explain(state, blockedBy, staleBy, staleImports, pendingCount(vigilance), viaOverride, status),
       summary: summarize(agent.slug, files),
     };
   });
 
   const count = (state: WorkflowState) => nodes.filter((node) => node.state === state).length;
   const validated = count("validated");
-  const stale = nodes.filter((node) => node.staleBy.length > 0).length;
+  const stale = nodes.filter((node) => node.staleBy.length > 0 || node.staleImports.length > 0).length;
 
   return {
     clientId,
@@ -207,10 +217,29 @@ function staleDependencies(
   });
 }
 
+/** Même règle que `staleDependencies`, appliquée aux relevés importés. */
+function staleImportsOf(
+  agent: AgentDefinition,
+  status: AgentStatus | null,
+  validated: boolean,
+  imports: Map<string, ImportRecord>,
+): string[] {
+  const validatedAt = status?.validated_at;
+  if (!validated || !validatedAt) return [];
+
+  return Object.entries(EXTENSION_EXPORTS)
+    .filter(([exportId, declared]) => {
+      const record = imports.get(exportId);
+      return declared.agents.includes(agent.slug) && record !== undefined && record.imported_at > validatedAt;
+    })
+    .map(([exportId]) => exportId);
+}
+
 function explain(
   state: WorkflowState,
   blockedBy: AgentSlug[],
   staleBy: AgentSlug[],
+  staleImports: string[],
   vigilancePending: number,
   viaOverride: boolean,
   status: AgentStatus | null,
@@ -241,6 +270,13 @@ function explain(
         return (
           `Validé le ${at ?? "?"}, mais ${upstream} ${staleBy.length > 1 ? "ont été réexécutés" : "a été réexécuté"} depuis : ` +
           `comparez les versions avant de vous appuyer sur cette sortie.`
+        );
+      }
+      if (staleImports.length > 0) {
+        const labels = staleImports.map((exportId) => EXTENSION_EXPORTS[exportId]?.button ?? exportId).join(", ");
+        return (
+          `Validé le ${at ?? "?"}, mais un nouveau relevé a été importé depuis (${labels}) : ` +
+          `relancez l'agent ou confirmez que sa sortie tient toujours.`
         );
       }
       return at ? `Validé le ${at}.` : "Validé.";

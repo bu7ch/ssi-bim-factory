@@ -1,3 +1,4 @@
+import os from "node:os";
 import path from "node:path";
 import "server-only";
 
@@ -10,6 +11,17 @@ export function repoRoot(): string {
   const override = process.env.SSI_REPO_ROOT;
   if (override) return path.resolve(override);
   return path.resolve(process.cwd(), "..");
+}
+
+/**
+ * The workstation's Documents folder, where Revit add-ins write their exports.
+ * The platform runs on the same workstation as Revit; set SSI_DOCUMENTS_DIR
+ * when Documents is redirected (OneDrive, roaming profile).
+ */
+export function workstationDocumentsDir(): string {
+  const override = process.env.SSI_DOCUMENTS_DIR;
+  if (override) return path.resolve(override);
+  return path.join(os.homedir(), "Documents");
 }
 
 export function agentsDir(): string {
