@@ -20,22 +20,30 @@ import { readProjectContext } from "@/lib/projects";
  * sorties amont validées.
  */
 
-export type Provider = "anthropic" | "google";
+export type Provider = "anthropic" | "google" | "claude-code";
 
-/** Fournisseur retenu, déduit de la clé présente. Google l'emporte quand les deux existent. */
+/**
+ * Fournisseur retenu. `SSI_PROVIDER=claude-code` fait passer les agents par
+ * Claude Code installé sur le poste, sans clé : c'est un choix explicite, la
+ * plateforme ne peut pas savoir seule qu'un compte y est connecté. Sinon le
+ * fournisseur se déduit de la clé présente, Google l'emportant quand les deux
+ * existent.
+ */
 export function provider(): Provider {
+  if (process.env.SSI_PROVIDER === "claude-code") return "claude-code";
   if (process.env.GOOGLE_GENERATIVE_AI_API_KEY) return "google";
   return "anthropic";
 }
 
 export function isDemoMode(): boolean {
   if (process.env.SSI_DEMO_MODE === "1") return true;
+  if (provider() === "claude-code") return false;
   return !process.env.ANTHROPIC_API_KEY && !process.env.GOOGLE_GENERATIVE_AI_API_KEY;
 }
 
 export function demoReason(): string {
   if (process.env.SSI_DEMO_MODE === "1") return "SSI_DEMO_MODE=1 dans .env.local";
-  return "aucune clé API dans .env.local (ANTHROPIC_API_KEY ou GOOGLE_GENERATIVE_AI_API_KEY)";
+  return "aucune clé API dans .env.local (ANTHROPIC_API_KEY ou GOOGLE_GENERATIVE_AI_API_KEY), et SSI_PROVIDER=claude-code non renseigné";
 }
 
 /**
@@ -50,6 +58,13 @@ const ANTHROPIC_TIERS: Record<string, string> = {
   opus: "claude-opus-4-5",
   sonnet: "claude-sonnet-4-5",
   haiku: "claude-haiku-4-5",
+};
+
+/** Claude Code résout lui-même ses alias vers la dernière génération. */
+const CLAUDE_CODE_TIERS: Record<string, string> = {
+  opus: "opus",
+  sonnet: "sonnet",
+  haiku: "haiku",
 };
 
 const GOOGLE_TIERS: Record<string, string> = {
@@ -70,7 +85,9 @@ export function modelFor(agent: AgentDefinition): string {
   const pin = process.env.SSI_MODEL ?? process.env.ANTHROPIC_MODEL;
   if (pin) return pin;
 
-  const tiers = provider() === "google" ? GOOGLE_TIERS : ANTHROPIC_TIERS;
+  const current = provider();
+  const tiers =
+    current === "google" ? GOOGLE_TIERS : current === "claude-code" ? CLAUDE_CODE_TIERS : ANTHROPIC_TIERS;
   return tiers[agent.model] ?? agent.model;
 }
 

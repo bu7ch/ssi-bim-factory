@@ -247,6 +247,7 @@ filtre serait oublié un jour.
 | Points de vigilance | `platform/src/lib/vigilance.ts` + `components/VigilanceGate.tsx` |
 | Dossier de traçabilité | `platform/src/lib/dossier.ts` + `app/dossier/` + `api/dossier/` |
 | Appel au modèle, cache et paliers | `platform/src/lib/model.ts` |
+| Appel par Claude Code installé sur le poste | `platform/src/lib/claudeCode.ts` |
 | Extraction des PDF projet et fiches techniques | `platform/src/lib/documents.ts` |
 | Découpage par article | `platform/src/lib/sections.ts` |
 | Consommation du modèle | `platform/src/lib/usage.ts` |
@@ -376,6 +377,16 @@ SSI_DEMO_MODE=1 npm run dev
 
 Les variables d'environnement du shell l'emportent sur `.env.local`, donc rien n'est à
 modifier sur le disque. Le bandeau « Mode démonstration » en haut de page confirme l'état.
+
+Sur un poste où Claude Code est installé et connecté, les agents tournent sans clé :
+
+```bash
+SSI_PROVIDER=claude-code npm run dev
+```
+
+`claudeCode.ts` lance `claude -p` sans outil, sans réglage ni serveur MCP, dans un dossier
+vide : l'agent rend sa réponse comme par l'API, et la plateforme l'écrit par le runner.
+Les jetons et le modèle réellement utilisé vont à `_usage.json` comme pour un appel API.
 
 En mode démonstration, la chaîne complète doit se dérouler de l'Agent 1 à l'Agent 11, qui rend
 `NOT_READY` sur un écart volontaire du jeu de données (un indicateur d'action manquant dans le

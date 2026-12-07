@@ -1,14 +1,16 @@
 import "server-only";
 
 import type { AgentDefinition } from "@/lib/agents";
+import { callClaudeCode } from "@/lib/claudeCode";
 import { type AgentInput, modelFor, provider as providerName } from "@/lib/dataSources";
 
 /**
  * Appel au modèle, en un seul endroit pour l'exécution et pour le chat.
  *
- * ── Deux fournisseurs ────────────────────────────────────────────────────
- * La plateforme appelle Anthropic ou Google selon la clé présente. Le choix
- * se fait au démarrage dans `dataSources.ts` (`provider()`), pas ici.
+ * ── Trois fournisseurs ───────────────────────────────────────────────────
+ * La plateforme appelle Anthropic ou Google selon la clé présente, ou Claude
+ * Code installé sur le poste quand `SSI_PROVIDER=claude-code`. Le choix se
+ * fait dans `dataSources.ts` (`provider()`), pas ici.
  *
  * ── Le cache de prompt (Anthropic) ──────────────────────────────────────
  * Anthropic ne met en cache qu'un **préfixe** : tout ce qui précède un point
@@ -65,6 +67,9 @@ export async function callAgent(
 
   if (provider === "google") {
     return callGoogle(agent, input, turns);
+  }
+  if (provider === "claude-code") {
+    return callThroughClaudeCode(agent, input, turns);
   }
   return callAnthropic(agent, input, turns);
 }
@@ -141,4 +146,29 @@ async function callGoogle(
     cache_read_tokens: 0,
     cache_write_tokens: 0,
   };
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+//  Claude Code installé sur le poste
+// ─────────────────────────────────────────────────────────────────────────
+
+/**
+ * Même découpage que l'API : contexte projet et prompt de l'agent en système,
+ * sorties amont en entrée. Les tours de conversation du chat suivent, nommés,
+ * puisque `claude -p` ne reçoit qu'un seul message.
+ */
+async function callThroughClaudeCode(
+  agent: AgentDefinition,
+  input: AgentInput,
+  turns: ModelTurn[],
+): Promise<ModelCall> {
+  const conversation = turns.map((turn) =>
+    turn.role === "user" ? `## Projeteur\n\n${turn.content}` : `## Ta réponse précédente\n\n${turn.content}`,
+  );
+
+  return callClaudeCode({
+    system: [input.project, input.agent].join("\n\n---\n\n"),
+    prompt: [input.upstream, ...conversation].join("\n\n"),
+    model: modelFor(agent),
+  });
 }

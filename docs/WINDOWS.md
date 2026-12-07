@@ -76,6 +76,13 @@ notepad .env.local
 
 Renseignez `ANTHROPIC_API_KEY=sk-ant-…` et enregistrez. `.env.local` est ignoré par git.
 
+**Sans clé, avec Claude Code.** Si Claude Code est installé sur le poste et connecté à un
+compte, renseignez plutôt `SSI_PROVIDER=claude-code` dans `.env.local`. Chaque exécution
+d'agent lance `claude -p` en mode non interactif, sans aucun outil : l'agent ne fait que
+répondre, et c'est la plateforme qui écrit les sorties et le journal. Vérifiez d'abord que
+`claude` répond dans un terminal PowerShell. Si l'exécutable n'est pas dans le `PATH`, ou
+s'il a été installé par npm (`claude.cmd`), donnez son chemin complet dans `SSI_CLAUDE_BIN`.
+
 ## 5. Installer et lancer
 
 ```powershell
