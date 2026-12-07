@@ -1,0 +1,162 @@
+{
+  "sheets": [],
+  "view_templates": [
+    {
+      "id": "BYES_SSI_Plan zoning",
+      "applies_to": [
+        "Zoning"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan SDI",
+      "applies_to": [
+        "SDI"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan SMSI",
+      "applies_to": [
+        "SMSI"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan extinction",
+      "applies_to": [
+        "Extinction"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan détection par aspiration",
+      "applies_to": [
+        "Aspiration"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan câblage",
+      "applies_to": [
+        "Cablage"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan synthèse",
+      "applies_to": [
+        "Synthese"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    },
+    {
+      "id": "BYES_SSI_Plan DOE",
+      "applies_to": [
+        "DOE"
+      ],
+      "graphic_overrides_source": null,
+      "graphic_overrides_note": "La convention ne définit aucun réglage graphique SSI : gabarit à paramétrer par le projeteur.",
+      "naming_convention_source": "bim-convention.md §5 — [Entreprise]_[Discipline]_[Description], discipline en toutes lettres par analogie avec ENT_CVC_ / ENT_ELE_"
+    }
+  ],
+  "filters": [
+    {
+      "id": "BYES_Zones de détection SSI",
+      "rule": "parameter=BYES_Zone_Detection",
+      "categories": null,
+      "description": "Filtre par zone de détection. Paramètre partagé attendu de l'Agent 3 ; nom à confirmer, il n'existe pas encore au projet."
+    },
+    {
+      "id": "BYES_SSI PAR14.01",
+      "rule": "parameter=BYES_Phase equals PAR14.01",
+      "categories": null,
+      "description": "Éléments SSI de la phase PAR14.01. BYES_Phase existe au projet (convention §7.3.5)."
+    },
+    {
+      "id": "BYES_SSI PAR14.02",
+      "rule": "parameter=BYES_Phase equals PAR14.02",
+      "categories": null,
+      "description": "Éléments SSI de la phase PAR14.02. BYES_Phase existe au projet (convention §7.3.5)."
+    },
+    {
+      "id": "BYES_SSI PAR14.03",
+      "rule": "parameter=BYES_Phase equals PAR14.03",
+      "categories": null,
+      "description": "Éléments SSI de la phase PAR14.03. BYES_Phase existe au projet (convention §7.3.5)."
+    },
+    {
+      "id": "BYES_SSI PAR14.04",
+      "rule": "parameter=BYES_Phase equals PAR14.04",
+      "categories": null,
+      "description": "Éléments SSI de la phase PAR14.04. BYES_Phase existe au projet (convention §7.3.5)."
+    },
+    {
+      "id": "BYES_SSI PAR14.05",
+      "rule": "parameter=BYES_Phase equals PAR14.05",
+      "categories": null,
+      "description": "Éléments SSI de la phase PAR14.05. BYES_Phase existe au projet (convention §7.3.5)."
+    }
+  ],
+  "warnings": [
+    {
+      "statement": "Aucune feuille ni nomenclature n'est proposée : deliverables-list.json est le gabarit, sans aucun livrable renseigné, et aucune liste de familles n'est fournie. Les vues sont proposées comme vues de travail, sans numéro de plan, sans échelle et sans état.",
+      "impact": "La sortie n'est pas exécutable dans Revit en l'état. Dès que la liste des livrables est fournie, chaque vue reçoit son numéro de plan, son échelle et son état, et les feuilles et nomenclatures sont créées."
+    },
+    {
+      "statement": "Aucun nom de fichier n'est proposé pour la maquette SSI : la Volume Strategy d'exemple de la convention (§7.2) n'attribue ni originateur, ni type, ni rôle, ni numéro au lot SSI. L'indice du CCTP SSI (rôle E, plage 64000) n'est pas retenu comme règle.",
+      "impact": "Le nom de la maquette SSI et toutes les références de fichiers restent à fixer par le BIM Manager de Bouygues E&S. S'il retient le rôle E, la plage 64000 devient celle des numéros de plans SSI."
+    },
+    {
+      "statement": "Les noms définitifs des vues sont laissés en motif, la lettre de discipline SSI n'étant pas définie par la convention (A et M seulement en exemple). Les vues de travail portent un nom provisoire BYES_SSI_{Thème}_{Niveau}.",
+      "impact": "Toutes les vues insérées en feuilles devront être renommées une fois la lettre connue ; aucune n'est encore posée sur une feuille, donc rien n'est à défaire."
+    },
+    {
+      "statement": "Les gabarits de vue sont nommés BYES_SSI_{Description}, avec la discipline en toutes lettres par analogie avec les exemples français de la convention (ENT_CVC_, ENT_ELE_). Un gabarit par thème, commun à tous les niveaux.",
+      "impact": "Si le BIM Manager retient une lettre (ENT_M_ dans les exemples anglais) ou des gabarits propres à un niveau (plage de vue), les 8 gabarits sont à renommer avec le niveau en suffixe."
+    },
+    {
+      "statement": "Le préfixe BYES_ est appliqué aux gabarits, filtres et paramètres : il suppose que le lot SSI est modélisé pour le compte de Bouygues Energies & Services.",
+      "impact": "Si l'entreprise SSI a son propre code, chaque gabarit, filtre et paramètre partagé SSI change de nom, y compris ceux déjà écrits dans la maquette."
+    },
+    {
+      "statement": "Découpage retenu par niveau (00, 01, 02), pas par bloc ni par phase. Les cinq phases sont distinguées par des filtres sur BYES_Phase (PAR14.01 à PAR14.05) appliqués à toutes les vues.",
+      "impact": "Si les livrables sont attendus par bloc DT01 à DT05, chaque vue de niveau devra être découpée en vues dépendantes par bloc, selon les zones de cadrage communes à définir (convention §7.3.3)."
+    },
+    {
+      "statement": "Pas de vue de détection par aspiration au niveau 02 : le CCFSSI (§1.2) ne place de salles informatiques qu'au RDC et au R+1, et le CCTP n'y prévoit de DFA qu'en salle serveur.",
+      "impact": "Si des locaux du R+2 reçoivent une DFA, une vue V-ASP-02 et son gabarit sont à ajouter."
+    },
+    {
+      "statement": "Aucune vue n'est proposée pour la terrasse technique, la convention ayant deux niveaux de toiture (R01, R02) sans dire lequel porte les installations techniques.",
+      "impact": "Si des équipements SSI sont posés en terrasse (commandes de désenfumage, DENFC, détection), les vues SMSI et câblage du niveau de toiture concerné sont à ajouter."
+    },
+    {
+      "statement": "Les filtres portent une règle sur un paramètre mais aucune catégorie Revit, que le schéma de sortie ne prévoit pas. Le paramètre BYES_Zone_Detection n'existe pas encore au projet.",
+      "impact": "Le pont refusera de créer ces filtres tant que les catégories ne sont pas précisées ; le nom du paramètre de zone doit être aligné sur celui que l'Agent 3 écrira."
+    }
+  ],
+  "qa_report": {
+    "ready_for_next_agent": false,
+    "executable_in_revit": false,
+    "blocking_inputs": [
+      "deliverables-list.json non renseigné",
+      "liste des familles Revit absente",
+      "code de fichier SSI absent de la convention"
+    ]
+  }
+}

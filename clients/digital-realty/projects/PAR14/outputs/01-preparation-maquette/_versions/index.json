@@ -1,0 +1,26 @@
+[
+  {
+    "version": 1,
+    "at": "2026-12-07T12:59:13.196Z",
+    "source": "live",
+    "by": "claude-code",
+    "step": null,
+    "detail": "mode réel — Réponse rédigée par Claude Opus 5.5 dans Claude Code (développement, hors API). Résumé : la convention BIM de PAR14 (extrait bim-convention.md) est exploitable pour les niveaux, le format des noms de ",
+    "files": [
+      "_agent_response.md",
+      "project_tree.json",
+      "schedules.json",
+      "sheets.json",
+      "views.json"
+    ],
+    "blobs": {
+      "_agent_response.md": "55fe29618091f41a755ed140821993f8b4d8f6e02fa0406cb5156d55ebc0ed93",
+      "project_tree.json": "2c9512952077e1cf0ab89e281c5f4bbdd693f4b5a87d264dcb6ee21bc62cdd85",
+      "schedules.json": "52eb7d58af9bf6ec89fff0e58d04ba3c5dd6da32bd981579bf9cb954118c87b9",
+      "sheets.json": "ab397ac7ca71f08a09f3261962b0d04b821ac4338a70601691c75f83f306088e",
+      "views.json": "faea0e5f6c593fb4fde3e2f44b26cb149ab5003db9bb4cd292fedcfe716b0196"
+    },
+    "validated_at": null,
+    "validated_by": null
+  }
+]
